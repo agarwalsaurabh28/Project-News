@@ -1,81 +1,224 @@
 [
     {
         "source": {
-            "id": null,
-            "name": "BBC News"
-        },
-        "author": null,
-        "title": "DWP confirms confirms cyber attack forced it to take pension and benefits systems offline - BBC",
-        "description": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
-        "url": "https://www.bbc.com/news/articles/cmlyeqd14d7qo",
-        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/f133/live/a42ff670-eb4a-11f1-867f-2ba50c8646d5.jpg",
-        "publishedAt": "2026-11-28T19:51:04Z",
-        "content": "On Saturday, McFadden, who was alerted to the incident overnight between Thursday and Friday morning, said: \"It's right that we took our time to try and identify what happened.\""
-    },
-    {
-        "source": {
             "id": "the-washington-post",
             "name": "The Washington Post"
         },
-        "author": "Elizabeth Dwoskin, Nitasha Tiku, Natalie Allison",
-        "title": "\u2018Triggered\u2019 tech leaders wanted Jensen Huang back. They called JD Vance. - The Washington Post",
-        "description": "A group of tech leaders who felt top CEOs had been wronged mobilized to fight back when Jensen Huang was forced to step down -- and took their case all the way to the White House.",
-        "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/DBJYQVFK6FASXNN53DBMY3GGHE.jpg&w=1440",
-        "publishedAt": "2026-11-28T18:00:00Z",
-        "content": "As news of Nvidia chief executive Jensen Huangs resignation ricocheted through Silicon Valley this month, an unlikely figure became particularly animated: Travis Kalanick, the co-founder and onetime \u2026 [+11 chars]"
+        "author": "Katherine Doyle, Pranshu Verma, Cat Zakrzewski",
+        "title": "Jensen Huang faces high-risk testimony. Here\u2019s who\u2019s helping him win over lawmakers. - The Washington Post",
+        "description": "The Nvidia CEO, who has never publicly testified before Congress, will field questions this week as multiple investigations look into his personal and business conduct.",
+        "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/J3W3ZJ7Y5NGQLLXWT7VG3UICDE.jpg&w=1440",
+        "publishedAt": "2026-11-30T02:21:05Z",
+        "content": "When Washington lawyers prepare powerful chief executives to testify before Congress, they assign members of their teams to impersonate lawmakers, studying their mannerisms and questioning styles. So\u2026 [+238 chars]"
     },
     {
         "source": {
-            "id": "nbc-news",
-            "name": "NBC News"
+            "id": null,
+            "name": "Daily Beast"
         },
-        "author": "Ashley Morris",
-        "title": "You need to replace your sneakers every 6 months \u2014 37+ Black Friday sneaker deals to shop now - NBC News",
-        "description": "Find the best 2025 Black Friday deals on shoes and sneakers from brands like Nike, On, and more.",
-        "url": "https://www.nbcnews.com/select/shopping/black-friday-sneaker-deals-2026-rcna611438",
-        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261127-BF-sneaker-deals-dj-social-V1-104a50.jpg",
-        "publishedAt": "2026-11-28T17:55:08Z",
-        "content": "Black Friday is officially here, and retailers are offering notable dealson sneakers and footwearduring the event. Some of the top deals right now include discounts on running and walking shoes like \u2026 [+8792 chars]"
+        "author": "Katie Francis",
+        "title": "Musk Fuels Romance Speculation With Mar-a-Lago Outing - The Daily Beast",
+        "description": "The tech billionaire\u2019s latest public appearance has set tongues wagging about his complicated love life.",
+        "url": "https://www.thedailybeast.com/musk-fuels-romance-speculation-with-mar-a-lago-outing",
+        "urlToImage": "https://media.thedailybeast.com/resizer/v2/422MZ7TDWBBUHG6YURR4YWVHZA.JPG?auth=ba1449ad521c658507f91e29ddad4c7ede71f0d7bd187e1cd5236d55df3c6d91&width=1200&height=630&focal=850%2C479",
+        "publishedAt": "2026-11-30T01:27:00Z",
+        "content": "Tiffany Trump shared on X a group photo featuring the duo Sunday, as she celebrated spending time with the Best crew at Mar-a-Lago over Thanksgiving weekend.While one photo showed Musk, 55, with her \u2026 [+2405 chars]"
     },
     {
         "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
+            "id": null,
+            "name": "CNBC"
         },
-        "author": "The Associated Press",
-        "title": "United Fidelity Bank seized in biggest US bank failure since 2024 - AP News",
-        "description": "Federal regulators have seized and shut down United Fidelity Bank, marking the country's largest bank failure in over two years. The Federal Deposit Insurance Corp. says First Citizens Bank will take over all of United Fidelity's deposits and assets. The bank\u2026",
-        "url": "https://apnews.com/article/united-fidelity-bank-a01d066d778855d919761cc77e1b0b00",
-        "urlToImage": "https://dims.apnews.com/dims4/default/4240b63/2147483647/strip/true/crop/4484x2990+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fb8%2F36%2F406121356b1b332c7849c29f4cd5%2F2904d915a1dc4b6187b9eed5394c0cdf",
-        "publishedAt": "2026-11-28T17:30:00Z",
-        "content": "Federal regulators seized and shut down United Fidelity Bank, saying the bank with branches in four states and the U.S. Virgin Islands was at risk of being unable to meet depositors demands. The move\u2026 [+1533 chars]"
+        "author": "Fred Imbert",
+        "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week\u2019s bounce: Live updates - CNBC",
+        "description": "The Nasdaq Composite surged 6.7% last week.",
+        "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108557499-1795526617938-108557499-17954511872026-11-23t162257z_1550746027_rc2ptoat6i37_rtrmadp_0_usa-stocks.jpg?v=1795526628&w=1920&h=1080",
+        "publishedAt": "2026-11-30T00:23:50Z",
+        "content": "Stock futures were mostly higher on Sunday night, following a strong week for investors as technology names recovered some ground. \r\nNasdaq-100 futures advanced 0.3%, while S&amp;P 500 futures gained\u2026 [+2501 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "New York Post"
         },
-        "author": "Ross O'Keefe",
-        "title": "Outrage as California energy giant says it has to hike bills by a whopping 60%: \u2018Huge blow\u2019 - New York Post",
-        "description": "NorCal natives are outraged as a California utility titan appears indifferent to the region\u2019s struggles by trying to hike rates nearly 60% in response to rising costs from wildfires.",
-        "url": "https://nypost.com/2026/11/28/us-news/pacific-power-wants-to-hike-rates-by-60-for-four-northern-california-counties/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/150281972.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-11-28T17:21:00Z",
-        "content": "A California utility titan has sparked fury by announcing plans to hike rates by nearly 60% in response to rising costs from wildfires.\r\nPacific Power says it will raise electricity rates by 57% for \u2026 [+3578 chars]"
+        "author": "Marina Pe\u00f1a",
+        "title": "Families urgently evacuated as massive cliff suddenly starts collapsing in California beach town - New York Post",
+        "description": "Residents of a Northern California coastal community have been forced to leave after powerful high tides eroded the land beneath their neighborhood. The 14 homes, located along 4th Ave. in the View\u2026",
+        "url": "https://nypost.com/2026/11/29/us-news/14-pacifica-homes-evacuated-as-powerful-tides-erode-california-coastline/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/comp-8-2.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-11-29T23:13:00Z",
+        "content": "Residents of a Northern California coastal community have been forced to leave after powerful high tides eroded the land beneath their neighborhood.\r\nThe 14 homes, located along 4th Ave. in the Viewp\u2026 [+2474 chars]"
     },
     {
         "source": {
-            "id": "fox-news",
-            "name": "Fox News"
+            "id": null,
+            "name": "CNBC"
         },
-        "author": "Fox News",
-        "title": "Airline wars heat up as economy seats continue to shrink \u2014 here\u2019s what you need to know - New York Post",
-        "description": "Flyers have less patience for declining etiquette and armrest disputes, a recent survey from The Points Guy and YouGov reported.",
-        "url": "https://www.foxnews.com/travel/flight-passengers-clash-armrest-space-shrinking-economy-seats-leave-almost-no-room",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/crop-42197831.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-11-28T16:29:00Z",
-        "content": "As economy seats shrink to 17 inches across on some airplanes, flight passengers are clashing over armrests, policies and the space available to them.\r\nFlyers have less patience for declining etiquet\u2026 [+4642 chars]"
+        "author": "Arjun Kharpal",
+        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access - CNBC",
+        "description": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+        "publishedAt": "2026-11-29T23:03:44Z",
+        "content": "Additional U.S. chip curbs are likely to widen the gap between Chinese and American artificial intelligence models, just when companies in the world's second-largest economy were seen as catching up.\u2026 [+4293 chars]"
+    },
+    {
+        "source": {
+            "id": "the-washington-post",
+            "name": "The Washington Post"
+        },
+        "author": "Taz Ali",
+        "title": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024 - The Washington Post",
+        "description": "First Citizens Bank will assume the failed lender's deposits and assets, with 22 branches expected to reopen Monday.",
+        "url": "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/WHPRTCE2IAIPABTJGPUSPVO62U.JPG&w=1440",
+        "publishedAt": "2026-11-29T22:32:34Z",
+        "content": "Federal regulators have seized and closed United Fidelity Bank, marking the countrys largest bank failure in more than two years.\r\nThe Office of the Comptroller of the Currency said in a news release\u2026 [+258 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Carrie McCabe",
+        "title": "Walmart Cyber Monday Deals are here: Save big on Dyson, Shark, Ninja and more - Yahoo",
+        "description": "Major markdowns include a cordless vacuum for $47, a Crock-Pot for $32 and pillows for just $5.",
+        "url": "https://shopping.yahoo.com/deals/breaking-news/article/walmart-cyber-monday-deals-are-here-save-big-on-dyson-shark-ninja-and-more-113000933.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d26bf210b6f795987ad27165a60b3af486d489d01b5409197babbe08154d2ceb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F3x3-square-2_3921.png",
+        "publishedAt": "2026-11-29T22:11:44Z",
+        "content": "Sponsored by Walmart\r\nStill have a few things on your list after Black Friday? No worries: Cyber Monday deals are coming in strong, and Walmart's epic deals event is another chance to save. As shoppi\u2026 [+21106 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Anand Krishnamoorthy",
+        "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
+        "description": "Asian stocks climbed alongside US equity-index futures as the rebound in the artificial-intelligence trade gathered momentum, helping global equities build on their best week in three years.",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ii2crcxSu520/v0/1200x800.jpg",
+        "publishedAt": "2026-11-29T22:03:00Z",
+        "content": "Asian stocks climbed alongside US equity-index futures as the rebound in the artificial-intelligence trade gathered momentum, helping global equities build on their best week in three years.\r\nMSCI In\u2026 [+275 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "The Colorado Sun"
+        },
+        "author": "Jesse Paul",
+        "title": "3 killed, 1 wounded in shooting at McDonald\u2019s in southwestern Colorado; suspect also dead - The Colorado Sun",
+        "description": "The Cortez Police Department says 24-year-old Isaiah Cordova fatally shot 18-year-old John Haselroth; 20-year-old Esperanza Martinez; and 18-year-old Dakota Townsend",
+        "url": "https://coloradosun.com/2026/11/29/cortez-mcdonalds-mass-shooting/",
+        "urlToImage": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2019/09/DSCF6159.jpg",
+        "publishedAt": "2026-11-29T21:45:26Z",
+        "content": "A man fatally shot three people at a McDonalds in southwestern Colorado early Sunday before being found dead, according to police. Another person was also wounded in the shooting.\u00a0\r\nThe Cortez Police\u2026 [+1959 chars]"
+    },
+    {
+        "source": {
+            "id": "the-hill",
+            "name": "The Hill"
+        },
+        "author": "Ryan Mancini",
+        "title": "GOP rep calls Huang scandal \u2018counterintelligence embarrassment\u2019 - The Hill",
+        "description": "Rep. Brian Fitzpatrick (R-Pa.) on Sunday said the scandal involving Nvidia CEO Jensen Huang, who admitted to having an extramarital affair with an executive alleged to be a Chinese spy, has been a \u201ccounterintelligence embarrassment\u201d for the U.S. Fitzpatrick t\u2026",
+        "url": "https://thehill.com/homenews/house/6247302-gop-rep-calls-huang-scandal-counterintelligence-embarrassment/",
+        "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/06/fitzpatrickbrian_060326gn03_w.jpg?w=1280",
+        "publishedAt": "2026-11-29T21:37:00Z",
+        "content": "Skip to content\r\nRep. Brian Fitzpatrick (R-Pa.) on Sunday said the scandal involving Nvidia CEO Jensen Huang, who admitted to having an extramarital affair with an executive alleged to be a Chinese s\u2026 [+2778 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Abcnews.com"
+        },
+        "author": "The Associated Press",
+        "title": "Major OPEC+ members end meeting without disclosing 2027 production targets - ABC News - Breaking News, Latest News and Videos",
+        "description": "Major oil-exporting countries express concerns about energy flow interruptions.",
+        "url": "https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175",
+        "urlToImage": "https://i.abcnewsfe.com/a/2e553688-0488-4070-97a2-b2b5a58a746d/wirestory_e5c80bd54ebd8c28e051ccdc209a0baa_16x9.jpg?w=1600",
+        "publishedAt": "2026-11-29T21:32:48Z",
+        "content": "Seven major oil-exporting countries warned Sunday of ongoing interruptions to worldwide energy flows but didn't immediately specify their production plans for 2027.\r\nMembers of the OPEC+ subgroup Sau\u2026 [+2286 chars]"
+    },
+    {
+        "source": {
+            "id": "techcrunch",
+            "name": "TechCrunch"
+        },
+        "author": "Anthony Ha",
+        "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates - TechCrunch",
+        "description": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+        "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+        "urlToImage": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
+        "publishedAt": "2026-11-29T21:29:31Z",
+        "content": "A hedge fund manager in his late twenties was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates, allowing him to later ask an AI chatbot for feedback.\r\nThats one \u2026 [+2039 chars]"
+    },
+    {
+        "source": {
+            "id": "nbc-news",
+            "name": "NBC News"
+        },
+        "author": "Alexandra Marquez",
+        "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings - NBC News",
+        "description": "Rep. Ro Khanna said he plans to question Nvidia CEO Jensen Huang regarding AI chips that were allegedly smuggled into China when he appears to testify before Senate and House committees this week following his firing and subsequent reinstatement to his post e\u2026",
+        "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261116-3x2-huang-sjr-1352-6782b0.jpg",
+        "publishedAt": "2026-11-29T20:56:15Z",
+        "content": "Rep. Ro Khanna, D-Calif., said Sunday that he plans to question Nvidia leader Jensen Huang on AI chips that were allegedly smuggled into China when the CEO appears before Senate and House committees \u2026 [+5962 chars]"
+    },
+    {
+        "source": {
+            "id": "msnbc",
+            "name": "MS Now"
+        },
+        "author": "Jonathan Nicholson",
+        "title": "Top White House economist casts doubt on administration\u2019s own numbers - MS NOW",
+        "description": "Kevin Hassett said Sunday he backed President Donald Trump\u2019s call for investigating government number crunchers who compile economic reports.",
+        "url": "https://www.ms.now/news/kevin-hassett-gdp-revisions-trump-probe",
+        "urlToImage": "https://www.ms.now/wp-content/uploads/2026/11/20261129-hassett-trump-gdp-afp-jn.jpg?w=1200&h=630&crop=1",
+        "publishedAt": "2026-11-29T20:54:27Z",
+        "content": "Kevin Hassett, the top White House economic adviser, said Sunday that partisan patterns in the government\u2019s economic data justified President Donald Trump\u2019s call to investigate the federal workers wh\u2026 [+2329 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "KXAN.com"
+        },
+        "author": "Madison Myers",
+        "title": "Austin airport ground stop causes flight delays during busy Thanksgiving travel day - KXAN Austin",
+        "description": "A ground stop at Austin-Bergstrom International Airport caused flight delays Sunday afternoon as travelers returned home following the Thanksgiving holiday.",
+        "url": "https://www.kxan.com/news/local/austin/austin-airport/austin-airport-ground-stop-causes-flight-delays-during-busy-thanksgiving-travel-day/",
+        "urlToImage": "https://www.kxan.com/wp-content/uploads/sites/40/2026/11/AUS-ground-stop.jpg?w=1280",
+        "publishedAt": "2026-11-29T20:51:53Z",
+        "content": "AUSTIN (KXAN) \u2013 A ground stop at Austin-Bergstrom International Airport caused flight delays Sunday afternoon as travelers returned home following the Thanksgiving holiday.\r\nFederal Aviation Administ\u2026 [+1987 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Ryan J. Foley",
+        "title": "A new law aims to help retirees decide when to claim Social Security benefits. Here's what to know - AP News",
+        "description": "President Donald Trump has signed into law a bill that aims to help Social Security recipients understand they can get larger monthly benefits by waiting longer to claim them. The law does not make any changes to Social Security eligibility, the retirement ag\u2026",
+        "url": "https://apnews.com/article/social-security-retirement-age-benefits-law-trump-ffe83501d1c00042c728e2bcd30be476",
+        "urlToImage": "https://dims.apnews.com/dims4/default/e0d9baf/2147483647/strip/true/crop/4950x2785+0+0/resize/1200x675!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F0f%2F34%2F90fd0a94da0b43cb99b3f2b367c8%2F4397bc2d9efe4fad9cf47aab362e7ada",
+        "publishedAt": "2026-11-29T20:16:00Z",
+        "content": "IOWA CITY, Iowa (AP) President Donald Trump has signed into law a bill that aims to help Social Security recipients understand they can get larger monthly benefits by waiting longer to claim them.\r\nT\u2026 [+4161 chars]"
+    },
+    {
+        "source": {
+            "id": "fortune",
+            "name": "Fortune"
+        },
+        "author": "Ashley Lutz",
+        "title": "A 25-year-old AI investor lost $30 billion betting on AI. His advice for his sisters: study the classics - Fortune",
+        "description": "Leopold Aschenbrenner, whose hedge fund lost an estimated $30 billion in July, says AI could bring the kind of upheaval Edmund Burke warned about.",
+        "url": "https://fortune.com/2026/11/29/leopold-aschenbrenner-ai-white-collar-jobs-study-classics/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/11/leopold-aschenbrenner.png?resize=1200,600",
+        "publishedAt": "2026-11-29T19:41:00Z",
+        "content": "Leopold Aschenbrenner has bet billions of dollars that artificial intelligence will remake the economy faster than almost anyone expects. But for his two younger sisters, who are still in school, he \u2026 [+3841 chars]"
     },
     {
         "source": {
@@ -83,167 +226,37 @@
             "name": "Forbes"
         },
         "author": "Forbes",
-        "title": "\u2018GTA 6\u2019 Has Two Main, Mirrored Endgame Problems - Forbes",
+        "title": "Democrats Will Try To Close Major Tax Loophole Used By Wealthiest Billionaires, Report Says - Forbes",
         "description": null,
-        "url": "https://www.forbes.com/sites/paultassi/2026/11/28/gta-6-has-two-main-mirrored-endgame-problems/",
+        "url": "https://www.forbes.com/sites/zacharyfolk/2026/11/29/democrats-will-try-to-close-major-tax-loophole-used-by-wealthiest-billionaires-report-says/",
         "urlToImage": null,
-        "publishedAt": "2026-11-28T15:52:23Z",
+        "publishedAt": "2026-11-29T19:12:32Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Brian Sozzi",
-        "title": "Black Friday's hottest new shopper? Artificial intelligence. - Yahoo Finance",
-        "description": "It's the year of AI agent shopping!",
-        "url": "https://finance.yahoo.com/markets/stocks/article/black-fridays-hottest-new-shopper-artificial-intelligence-153655882.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/e6c04a4986d5e7512f8847f826e4fd6f99d5ca86e581f254bcc43f1f12c2dc3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2F11d127d7-29d1-42c4-b3ff-8ace0380820b",
-        "publishedAt": "2026-11-28T15:36:55Z",
-        "content": "PacSun CEO Brieane Olson says the holiday season has started well for the teen apparel chain, in part because of shoppers tapping into the power of artificial intelligence.\r\n\"We are seeing higher con\u2026 [+2267 chars]"
-    },
-    {
-        "source": {
-            "id": "politico",
-            "name": "Politico"
-        },
-        "author": "Nick Reisman, Marie J. French",
-        "title": "An AI tightrope looms for Hochul - Politico",
-        "description": "The governor is navigating economic growth and voter rage at AI, including its most visible manifestation \u2014 data centers.",
-        "url": "https://www.politico.com/news/2026/11/28/an-ai-tightrope-looms-for-hochul-01183880",
-        "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F28%2F2d%2F689cb00c43498d51e2d2b9c9bf11%2Felection-2-26-trump-new-york-378.jpg",
-        "publishedAt": "2026-11-28T15:00:00Z",
-        "content": "ALBANY, New York Gov. Kathy Hochul must soon make consequential decisions about the future of artificial intelligence just as Americans take an increasingly dark view of the technology and New York r\u2026 [+708 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Annie Nova",
-        "title": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn - CNBC",
-        "description": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-        "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108366791-1790167959009-Untitled-4.jpg?v=1790167986&w=1920&h=1080",
-        "publishedAt": "2026-11-28T14:30:01Z",
-        "content": "President Donald Trump and Secretary of Education Linda McMahon during an event in the Rose Garden of the White House in Washington, Aug. 24, 2026.\r\nEarlier this year, Nicholas Yund was months away f\u2026 [+5361 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Sean Williams",
-        "title": "We May Be Witnessing Wall Street's 2 Biggest Bubbles Bursting Simultaneously - The Motley Fool",
-        "description": "The stock market\u2019s No. 1 catalyst and its $1.5 trillion risk-measuring powder keg appear ready to pop.",
-        "url": "https://www.fool.com/investing/2026/11/28/we-may-be-witnessing-wall-street-2-biggest-bubbles-bursting-simultaneously/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe20edaced3db63b8ee5dfa413536223b0f982558-1280x834.jpg&w=1200&op=resize",
-        "publishedAt": "2026-11-28T14:06:02Z",
-        "content": "The stock markets No. 1 catalyst and its $1.5 trillion risk-measuring powder keg appear ready to pop.\r\nBySean WilliamsNov 28, 2026 at 9:06AM EST\r\nKey Points\r\n<ul><li>The Dow Jones Industrial Average,\u2026 [+7512 chars]"
-    },
-    {
-        "source": {
-            "id": "al-jazeera-english",
-            "name": "Al Jazeera English"
-        },
-        "author": "Heba Habib",
-        "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation - Al Jazeera",
-        "description": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-        "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation",
-        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-27T084023Z_1981778991_RC2KVS9E178Z_RTRMADP_3_NORSE-ATLANTIC-LIQUIDITY-1795868147_9dd6c1-1795868228.jpg?resize=1200%2C630&quality=80",
-        "publishedAt": "2026-11-28T12:59:29Z",
-        "content": "The Norwegian airline Norse Atlantic has filed for bankruptcy for its main operating unit, cancelling all flights and halting ticket sales, as soaring jet fuel prices triggered by the United States-I\u2026 [+11690 chars]"
-    },
-    {
-        "source": {
-            "id": "the-wall-street-journal",
-            "name": "The Wall Street Journal"
-        },
-        "author": "Cristina Lourosa-Ricardo",
-        "title": "Baby Boomers Aren\u2019t Slowing Down in Retirement - WSJ",
-        "description": "Plus, the cybersecurity mistakes we keep repeating, what we lose with remote work and the season\u2019s new movies and shows",
-        "url": "https://www.wsj.com/lifestyle/baby-boomers-not-slowing-down-retirement-7f4058d7",
-        "urlToImage": "https://images.wsj.net/im-53330246/social",
-        "publishedAt": "2026-11-28T12:50:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "KXAN.com"
-        },
-        "author": "KXAN Austin",
-        "title": "Driver arrested after deadly crash involving bicyclist in north Austin - KXAN Austin",
-        "description": null,
-        "url": "https://www.kxan.com/news/local/austin/driver-arrested-after-deadly-crash-involving-bicyclist-in-north-austin/",
-        "urlToImage": null,
-        "publishedAt": "2026-11-28T12:27:31Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "usa-today",
-            "name": "USA Today"
-        },
-        "author": "Charles Singh",
-        "title": "I tested nearly 30 vehicles. These are the best SUVs of 2026 - USA Today",
-        "description": "After testing nearly 30 vehicles, I picked the best SUVs of 2026 across five segments, from affordable small SUVs to three-row family haulers.",
-        "url": "https://www.usatoday.com/story/cars/research/2026/11/28/best-suvs-2026-ranked-by-segment/92960255007/",
-        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/11/25/PNAS/92962658007-ford-expedition.jpg?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
-        "publishedAt": "2026-11-28T12:01:00Z",
-        "content": "Do you agree with our picks for the best SUVs of the year? Did we leave any models out? Email Charles Singh at CSingh@Gannett.com. We want to hear from you and value your feedback!\r\nIn July, we ranke\u2026 [+4718 chars]"
-    },
-    {
-        "source": {
-            "id": "usa-today",
-            "name": "USA Today"
-        },
-        "author": "Charles Singh",
-        "title": "5 sedans I'd buy if I planned to keep my next car for 10 years - USA Today",
-        "description": "New cars cost over $50,000, so longevity matters. These are five reliable sedans I'd buy if I planned to keep my next car for a decade.",
-        "url": "https://www.usatoday.com/story/cars/shopping/best/2026/11/28/reliable-sedans-long-term-ownership/92945537007/",
-        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2025/12/15/PNAS/87776453007-2026-toyota-camery.jpg?crop=1919,1079,x0,y0&width=1919&height=1079&format=pjpg&auto=webp",
-        "publishedAt": "2026-11-28T12:01:00Z",
-        "content": "<ul><li>Toyota and Honda models dominate the list of most durable sedans, including the Civic, Prius, Camry Hybrid, and Accord Hybrid.</li><li>Hybrid powertrains, like those in the Toyota Prius and H\u2026 [+2967 chars]"
-    },
-    {
-        "source": {
-            "id": "politico",
-            "name": "Politico"
-        },
-        "author": "Kylie Williams",
-        "title": "Donalds pursues Florida nuclear power revival despite industry headwinds - Politico",
-        "description": "Florida\u2019s utility companies don\u2019t currently plan to build any advanced nuclear energy in the next decade.",
-        "url": "https://www.politico.com/news/2026/11/28/donalds-florida-nuclear-energy-01183823",
-        "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F43%2F86%2F0189fb7244b4972815d79d564843%2Felection-2-26-florida-governor-23674.jpg",
-        "publishedAt": "2026-11-28T12:00:00Z",
-        "content": "TALLAHASSEE, Florida GOP Gov.-elect Byron Donalds hopes to jump-start a Sunshine State nuclear power renaissance are running into reality: The technology he supports is likely a decade away from powe\u2026 [+1155 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Sean Williams",
-        "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump - The Motley Fool",
-        "description": "A unique event should allow tens of millions of retirees to retain more of next year\u2019s cost-of-living adjustment (COLA).",
-        "url": "https://www.fool.com/retirement/2026/11/28/first-time-in-4-years-35-million-social-security-retirees-receive-rare-bonus-courtesy-of-donald-trump/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc7dd089bc6965bad61ce394f47a6bd8c9723c975-2048x1365.jpg&w=1200&op=resize",
-        "publishedAt": "2026-11-28T11:36:02Z",
-        "content": "A unique event should allow tens of millions of retirees to retain more of next years cost-of-living adjustment (COLA).\r\nBySean WilliamsNov 28, 2026 at 6:36AM EST\r\nKey Points\r\n<ul><li>Social Security\u2026 [+6598 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "BBC News"
+            "name": "PBS"
         },
         "author": null,
-        "title": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
-        "description": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-        "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
-        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg",
-        "publishedAt": "2026-11-28T11:35:34Z",
-        "content": "Along with OpenAI, and two former Apple employees, Apple is also suing io Products, the design startup founded by Sir Jony Ive, a long-time Apple executive who designed the iMac, iPod, iPhone and iPa\u2026 [+1 chars]"
+        "title": "Restrictions on hemp-based THC drinks and gummies are coming. Here's what to know - PBS",
+        "description": "For years THC edibles and drinks have been sold in many states where marijuana remains illegal by taking advantage of the federal definition of hemp. But last year Congress closed that loophole and changes are set to take effect Dec. 11.",
+        "url": "https://www.pbs.org/newshour/health/restrictions-on-hemp-based-thc-drinks-and-gummies-are-coming-heres-what-to-know",
+        "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/11/2022-02-05T000000Z_1650498588_RC2QDS9O6C87_RTRMADP_3_USA-CANNABIS-1024x683.jpg",
+        "publishedAt": "2026-11-29T19:06:00Z",
+        "content": "This article originally appeared on PolitiFact.\r\nFor the past few years, consumers could purchase intoxicating THC drinks and gummies, even in many states where marijuana remains illegal or restricte\u2026 [+5323 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CyberScoop"
+        },
+        "author": "Greg Otto",
+        "title": "Cryptographers form review group in the midst of rumors over encryption discoveries - CyberScoop",
+        "description": "Researchers formed the Cryptography Incident Review Group to assess cryptanalytic advances amid online rumors of AI breakthroughs in breaking encryption.",
+        "url": "http://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+        "urlToImage": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2283773201.jpg",
+        "publishedAt": "2026-11-29T18:53:52Z",
+        "content": "Skip to main content\r\nGet our latest cybersecurity news first on Google.\r\nClick here!\r\nClose\r\nCryptography Incident Review Groups launch follows online speculation about possible AI advances in encry\u2026 [+3347 chars]"
     }
 ]
