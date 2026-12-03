@@ -1,210 +1,249 @@
 [
     {
         "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
+            "id": null,
+            "name": "Yahoo Entertainment"
         },
-        "author": "Elaine Lai",
-        "title": "World markets are mixed after technology stocks led gains on Wall Street - AP News",
-        "description": "World shares are mixed after technology stocks drove gains on Wall Street. U.S. futures edged higher. Oil prices rose more than 1% as attacks resumed in the Strait of Hormuz. Benchmarks in Germany, France and Britain climbed in early trading Tuesday. In Asia,\u2026",
-        "url": "https://apnews.com/article/stock-markets-ai-earnings-oil-8350c15ef1bf5669e44ec0e4163d64f9",
-        "urlToImage": "https://dims.apnews.com/dims4/default/582a35e/2147483647/strip/true/crop/5915x3943+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe3%2F31%2F40f87371ca8974623dcefd709f3b%2F55cbd09318fa4eb08d8c5fe689207735",
-        "publishedAt": "2026-12-01T09:35:00Z",
-        "content": "HONG KONG (AP) World shares were mixed Tuesday after technology stocks drove gains on Wall Street, while U.S. futures edged higher.\r\nOil prices rose more than 1% as attacks resumed in the Strait of H\u2026 [+3420 chars]"
+        "author": "Yahoo Finance",
+        "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others - Yahoo Finance",
+        "description": "The latest reactions to Warren Buffett's passing",
+        "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/f9169ac5b6d8742e98bb86af72f0dc9908b4d3b58ab360370905f50138b24d99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-images%2F2020-02%2Faaf4ea60-54b6-11ea-bf77-bcb97c0bd5ba",
+        "publishedAt": "2026-12-02T14:00:18Z",
+        "content": "Berkshire Hathaway CEO Warren Buffett was widely viewed as the greatest investor of all time. He was also quite the philosopher, Yahoo Finance's Clara Colbert noted.\r\nThrough his letters, essays, op-\u2026 [+1052 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Financial Times"
+            "name": "WDIV ClickOnDetroit"
         },
-        "author": null,
-        "title": "OpenAI investor doubts grow over valuation and cash needs - Financial Times",
-        "description": "ChatGPT maker has struggled to complete funding round even after scaling back price tag and fundraising target",
-        "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6\\\\u003d1",
-        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ff46d35ce-71c7-4a6c-a8da-146ab343c183.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-        "publishedAt": "2026-12-01T05:09:53Z",
-        "content": "Get 2 months free with an annual subscription at was $59.88now $49.\r\nAccess to eight surprising articles a day, hand-picked by FT editors. For seamless reading, access content via the FT Edit page on\u2026 [+42 chars]"
+        "author": "Jenny Sherman",
+        "title": "Ford recalls over 700,000 vehicles over lethal carbon monoxide risk - ClickOnDetroit | WDIV Local 4",
+        "description": "Ford Motor Company is voluntarily recalling more than 700,000 vehicles over a critical carbon monoxide risk that has been linked to at least two deaths.",
+        "url": "https://www.clickondetroit.com/news/local/2026/12/02/ford-recalls-over-700000-vehicles-over-lethal-carbon-monoxide-risk/",
+        "urlToImage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/PE6ET3NR3BHEXI4YRJIIYQTEVU.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "publishedAt": "2026-12-02T13:29:38Z",
+        "content": "Ford Motor Company is voluntarily recalling more than 700,000 vehicles over a critical carbon monoxide risk potentially linked to at least two consumer deaths.\r\nThe recall applies to Ford Escapes wit\u2026 [+1606 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "CNBC",
+        "title": "Private companies added 76,000 jobs in November, close to expectations - CNBC",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZTOTF1MWRsOThGOFRhM0ZHSC1zb1ZyU3R6ZlNHY3E4bV90NTk5akdtOTBYa2JpcDFQcHVoamJNQW5ISTc5R1hmeTJBQVFCRUFNNEVxLW42NDlCSlBYNXpXekN2YTlUUDdpb2dnSVg2Y3dSR0F0UGhHMXJaOHd0dUJkcTlIS2x4bF9ucDlDZTAwak41OE45U0F3NVcyWmREMXp3Q0M5NznSAa4BQVVfeXFMTklSdVA0aWZwYXNDWDJhZ2NHNFgwUXBfeDg5S3dZVFZTMEVmSDg3ZDZfVXdJMnVocnFZZF94QmhqSGk2dTF0d0twR0pCb3p1dUJMei0yN0JtSWk0QmhObDlEd28yVG1CcDRjWVc3RkhjSmZNVHBJSzdOWFhlRm5hZXZ3YWpRcmdKYkFvNmpxVWlmNHhrY3prOWVlZTVUTFR5a3ZnZGpmUDFNYjlkZXNR?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-02T13:15:01Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "DW (English)"
+        },
+        "author": "Karl Sexton, Elizabeth Schumacher",
+        "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
+        "description": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
+        "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
+        "urlToImage": "https://static.dw.com/image/80104681_6.jpg",
+        "publishedAt": "2026-12-02T11:37:30Z",
+        "content": "US automaker Ford Motor Company is expected to end vehicle production at its Cologne facility by 2028, the firm confirmed on Tuesday.\r\nThe decision will\u00a0put 2,300 jobs at risk. It also marks another \u2026 [+4589 chars]"
     },
     {
         "source": {
             "id": "axios",
             "name": "Axios"
         },
-        "author": "Andrew Solender, Maria Curi",
-        "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing - Axios",
-        "description": "Multiple Democratic sources said their party had no hand in the decision.",
-        "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop",
-        "urlToImage": "https://images.axios.com/SuSTKGMERc6jFP0QMGy5-7GxU_0=/0x365:4096x2669/1366x768/2026/11/30/1796062866182.jpeg",
-        "publishedAt": "2026-12-01T02:44:32Z",
-        "content": "House Republicans have excised the Intelligence Committee from Tuesday's closed-door briefing with recently re-installed Nvidia CEO Jensen Huang, multiple lawmakers familiar with the matter tell Axio\u2026 [+1957 chars]"
+        "author": "Adriel Bettelheim",
+        "title": "Trump's roadmap to paying for medical AI - Axios",
+        "description": "Guaranteed reimbursements could not only boost adoption of AI-enabled devices, but reconfigure how care is delivered.",
+        "url": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
+        "urlToImage": "https://images.axios.com/F1k-Q_hXGFcE1MzjpBkTtbVlnZQ=/0x0:1920x1080/1366x768/2026/12/01/1796151545124.jpg",
+        "publishedAt": "2026-12-02T11:18:46Z",
+        "content": "<ul><li>But paying for more automation could raise thorny questions about who's liable for mistakes and who actually gets paid.</li></ul>Driving the news: The Centers for Medicare and Medicaid Servic\u2026 [+3459 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
+            "name": "Yahoo Entertainment"
         },
-        "author": "Shikhar Gupta",
-        "title": "Nvidia names new compliance chief role reporting to Jensen Huang - CNBC",
-        "description": "Nvidia said its new chief compliance officer will report directly to CEO Jensen Huang as the chipmaker strengthens oversight of export control.",
-        "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108559274-1795616819098-gettyimages-2306584360-vcg111684383907.jpeg?v=1795616838&w=1920&h=1080",
-        "publishedAt": "2026-12-01T02:39:00Z",
-        "content": "Nvidia's new chief compliance officer, who will oversee export controls, is set to report to recently reinstated CEO Jensen Huang as he prepares to face questions from Congress about the company's Ch\u2026 [+3791 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Internet"
-        },
-        "author": "The Hacker News",
-        "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical - The Hacker News",
-        "description": "Anthropic's Claude discovers a theoretical quantum attack on structured lattices, but current ML-KEM and ML-DSA standards remain secure against it.",
-        "url": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
-        "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png",
-        "publishedAt": "2026-12-01T02:29:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "WMTW Portland"
-        },
-        "author": null,
-        "title": "Final hours of Cyber Monday. The headline deals you need to know about - WMTW",
-        "description": "Cyber Monday sales are giving shoppers one last chance at record low prices. Use our guide to help you find the best deals.",
-        "url": "https://www.wmtw.com/article/cyber-monday-2026-sales-guide/74561105",
-        "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/4d8eef4e-89f9-4ab7-9d3c-9a8893052163.jpg?crop=1.00xw%3A0.861xh%3B0%2C0&resize=1200%3A*",
-        "publishedAt": "2026-12-01T01:01:00Z",
-        "content": "Top Cyber Monday deals to know: Energizer AA and AAA Batteries, 48 Count - $21.84 | Beats Studio Pro wireless headphones - $149 | BLUEAIR Blue Pure 511i Max - $89.99 | Shark NeverChange Air Purifier \u2026 [+13592 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Madlin Mekelburg",
-        "title": "Apple Alleges 481 Secrets Stolen by OpenAI Are \u2018Tip\u2019 of Iceberg - Bloomberg.com",
-        "description": "Apple Inc. has identified at least 481 trade secrets that it alleges were stolen in a talent raid by OpenAI \u2014 with the AI company\u2019s hardware chief taking a key role in the alleged heist.",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/apple-alleges-481-secrets-stolen-by-openai-are-tip-of-iceberg",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8WxrQ8yhxZM/v0/1200x800.jpg",
-        "publishedAt": "2026-12-01T00:51:00Z",
-        "content": "Apple Inc. has identified at least 481 trade secrets that it alleges were stolen in a talent raid by OpenAI with the AI companys hardware chief taking a key role in the alleged heist.\r\nApple is seeki\u2026 [+263 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Anand Krishnamoorthy",
-        "title": "Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap - Bloomberg.com",
-        "description": "Stocks advanced as sustained demand for technology shares gave the artificial intelligence trade a strong start to December, signaling renewed investor confidence in the sector\u2019s recovery. Oil climbed and Treasuries extended their losses.",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJq4eA6Ud76s/v0/1200x800.jpg",
-        "publishedAt": "2026-11-30T23:15:16Z",
-        "content": "Stocks advanced as sustained demand for technology shares gave the artificial intelligence trade a strong start to December, signaling renewed investor confidence in the sectors recovery. Oil climbed\u2026 [+355 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Forbes"
-        },
-        "author": "Forbes",
-        "title": "Trump Media Pays Off Nearly $900 Million In Debt With Bitcoin Financing And Cash Ahead Of Merger - Forbes",
-        "description": null,
-        "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/11/30/trump-media-pays-off-nearly-900-million-in-debt-with-bitcoin-financing-and-cash-ahead-of-merger/",
-        "urlToImage": null,
-        "publishedAt": "2026-11-30T22:53:09Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "ars-technica",
-            "name": "Ars Technica"
-        },
-        "author": "Jeremy Hsu",
-        "title": "China\u2019s new export rules may block US access to robotics hardware - Ars Technica",
-        "description": "US companies like Tesla still depend heavily on China\u2019s robotics supply chain.",
-        "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
-        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg",
-        "publishedAt": "2026-11-30T22:07:30Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Winston-Salem Journal"
-        },
-        "author": "JOHN HINTON Staff Reporter",
-        "title": "Police: 1 dead after jumping from bridge over Interstate 40 in Winston-Salem - Winston-Salem Journal",
-        "description": "Officers found the victim lying dead in the road beneath the bridge, Winston-Salem police said.",
-        "url": "https://journalnow.com/news/local/article_464dd066-8c67-469f-84bc-ea1c4f984a49.html",
-        "urlToImage": "https://bloximages.newyork1.vip.townnews.com/journalnow.com/content/tncms/assets/v3/editorial/4/64/464dd066-8c67-469f-84bc-ea1c4f984a49/6b0e050475142.preview.jpg?crop=1798%2C944%2C0%2C104&resize=1200%2C630&order=crop%2Cresize",
-        "publishedAt": "2026-11-30T22:00:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "11Alive.com WXIA"
-        },
-        "author": "11Alive.com",
-        "title": "Gov. Kemp suspends Georgia gas tax for nearly rest of year day before prices were set to rise - 11Alive.com",
-        "description": null,
-        "url": "https://www.11alive.com/article/traffic/gas-prices/gov-kemp-suspends-georgia-gas-tax-for-nearly-rest-of-year-before-prices-were-set-to-rise/85-38f3c0cd-3d18-45f4-85c3-c31b0e54fa6f",
-        "urlToImage": null,
-        "publishedAt": "2026-11-30T21:53:00Z",
-        "content": null
+        "author": "Jared Blikre",
+        "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day - Yahoo Finance",
+        "description": "After a losing November, a December that starts higher has finished higher every time since 1950.",
+        "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d85752a28c20240d2e655282ff7c0cbe4d3131f8e83d1ca5787fd7c5abe615cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F02ee7d81-4894-483b-a051-ecf5e725e7d8",
+        "publishedAt": "2026-12-02T11:00:00Z",
+        "content": "Stock bulls were handed the December opener they needed on Tuesday as the S&amp;P 500 (^GSPC) rose nearly 1% the day after closing out its worst November since 2008.\r\nHistory likes that combination. \u2026 [+2358 chars]"
     },
     {
         "source": {
             "id": "the-wall-street-journal",
             "name": "The Wall Street Journal"
         },
+        "author": "WSJ",
+        "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony - WSJ",
+        "description": null,
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026",
+        "urlToImage": null,
+        "publishedAt": "2026-12-02T10:54:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Ben Shimkus",
+        "title": "Jensen Huang's Latest Ride Shows His Taste for Very Fancy Cars - Business Insider",
+        "description": "Jensen Huang arrived in Washington, DC in a fancy Maybach sedan. It's not the first time we've seen him in a high-end Mercedes.",
+        "url": "https://www.businessinsider.com/jensen-huang-fancy-cars-mercedes-maybach-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b0f5135d6c5d341c9b4f1bb?width=1200&format=jpeg",
+        "publishedAt": "2026-12-02T10:39:00Z",
+        "content": "Jensen Huang arrived in Washington, DC, to face uncomfortable questions. At least his ride in the nation's capital was plenty comfy.\r\nAhead of a closed-door interview with lawmakers, the Nvidia CEO s\u2026 [+2231 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Arjun Kharpal",
+        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC",
+        "description": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
+        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
+        "publishedAt": "2026-12-02T10:11:12Z",
+        "content": "Nvidia CEO Jensen Huang (C) arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on Dec. 1, 2026 in Washington, D.C.\r\nJensen Huang acknowledge\u2026 [+3521 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "NPR"
+        },
+        "author": "Cory Turner",
+        "title": "Job hunting? Employers prefer critical-thinking skills to AI chops - NPR",
+        "description": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5509x3099+0+394/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F19%2F8ce326794ea6b6e3a32d1812ca4b%2Fgettyimages-2284068789.jpg",
+        "publishedAt": "2026-12-02T10:00:00Z",
+        "content": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools\u2026 [+5401 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "HuffPost"
+        },
         "author": null,
-        "title": "SpaceX and Tesla Gets Closer to a Merger | Markets P.M. for November 30 - WSJ",
-        "description": "Plus, tech stocks rally and equities rise",
-        "url": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e",
-        "urlToImage": "https://images.wsj.net/im-54544883/social",
-        "publishedAt": "2026-11-30T21:28:00Z",
+        "title": "\u2018How Could This Be?\u2019: Jimmy Kimmel Stunned By Trump\u2019s Most Shameless Excuse Yet - HuffPost",
+        "description": "The late-night host caught the president trying to pin a major scandal on his predecessor.",
+        "url": "https://www.huffpost.com/entry/jimmy-kimmel-trump-jensen-huang_n_6b0fa4dee4b06e99eba3d692",
+        "urlToImage": "https://img.huffingtonpost.com/asset/6b0fbc151800004288d9a0c9.jpeg?cache=XCWOQrqvEI&ops=1200_630",
+        "publishedAt": "2026-12-02T06:37:00Z",
+        "content": "Jimmy Kimmel on Tuesday was left baffled by President Donald Trumps latest attempt to defend Jensen Huang, the Nvidia CEO who was fired, then rehired, after an affair with a suspected Chinese spy. \r\n\u2026 [+1305 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "AP News",
+        "title": "Google faces lawsuit from parents over AI in schools - AP News",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVKNjRRSGdPTzI1bVJqUjM0Q1lsZDEtOTFfVE5FT3dxZmc0ajByaXRYajZWOVhuMjMxclR0SmxHOWNZNmtpV0x4U1Z4TExkcnFnNFp6M3FOakRMV015bDlpaFBMU1ZzS190UVZXMjJkVXRtN3A2RWd4QjhESkRvU29GM3d5OE1fMFA1bzdVcENVV2ZmaFE?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-02T06:07:00Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Financebuzz.com"
+            "name": "CNBC"
         },
-        "author": "Josh Koebert",
-        "title": "What Congress Is Considering for Social Security Should Have Retirees Paying Attention - FinanceBuzz",
-        "description": "Congress is debating Social Security's funding shortfall. See what possible fixes could mean for benefits, taxes, and your long-term retirement planning.",
-        "url": "https://financebuzz.com/congress-considering-social-security-change-for-retirees",
-        "urlToImage": "https://cdn.financebuzz.com/images/2025/08/22/social-security-administration-webpage-adobe.jpg",
-        "publishedAt": "2026-11-30T20:27:00Z",
-        "content": "If Social Security helps cover your groceries, housing, or prescriptions, talk in Washington about fixing the program can feel personal. The question is what any changes might mean for the income you\u2026 [+7752 chars]"
+        "author": "Sean Conlon, Jenny Lee, Paulina Likos",
+        "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates - CNBC",
+        "description": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+        "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080",
+        "publishedAt": "2026-12-02T05:20:17Z",
+        "content": "The Dow Jones Industrial Average rose on Wednesday, while the Nasdaq Composite fell as selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off Decemb\u2026 [+1240 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Kaitlyn Huamani",
+        "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
+        "description": "Nvidia CEO Jensen Huang is standing firm on selling chips to China. Huang released a statement Tuesday ahead of questioning by Congress. Huang believes selling to China keeps them reliant on U.S. technology, while bans could strengthen Chinese rivals. Huang's\u2026",
+        "url": "https://apnews.com/article/jensen-huang-nvidia-chips-congress-china-7669cddb52e33b19cbfdd82d795539e6",
+        "urlToImage": "https://dims.apnews.com/dims4/default/651f12c/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff2%2F5b%2F68610f5d991bdac41d3c952a40a9%2Ff8546fa62bf545e1b0a0562e699a78ff",
+        "publishedAt": "2026-12-02T05:00:00Z",
+        "content": "Even from the hot seat on Capitol Hill, Nvidia CEO Jensen Huang is doubling down on his position that Nvidia should be able to sell its chips to China. \r\nAhead of questioning by Congress this week, t\u2026 [+5112 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "WECT"
+            "name": "Fox Business"
         },
-        "author": "Jacee  Caldwell",
-        "title": "North Carolina\u2019s new e-bike law: What riders need to know - WECT",
-        "description": "North Carolina\u2019s new e-bike law defines three classes and allows local restrictions. Here\u2019s what riders need to know about the rules.",
-        "url": "https://www.wect.com/2026/11/30/north-carolinas-new-e-bike-law-what-riders-need-know/",
-        "urlToImage": "https://gray-wect-prod.gtv-cdn.com/resizer/v2/ELSZAPFVZVCGXEOXUYXTT3572I.jpg?auth=b685fa37fff614feff2671de880efe9ae14de5c6519e45f5e02f01bc44776684&width=1200&height=600&smart=true",
-        "publishedAt": "2026-11-30T20:21:00Z",
-        "content": "WILMINGTON, N.C. (WECT) - North Carolina riders will have a new set of e-bike rules to navigate starting Tuesday, Dec. 1.\r\nThe new state law establishes three classes of electric bicycles. The new cl\u2026 [+2687 chars]"
+        "author": null,
+        "title": "Uncrustables shortage risk grows as surging sandwich demand outpaces Smucker plants - FOX 13 Tampa Bay",
+        "description": "Demand for Uncrustables is outpacing supply as J.M. Smucker scales up production in Colorado and Kentucky and accelerates its Alabama plant opening.",
+        "url": "https://www.foxbusiness.com/fox-news-food-drink/uncrustables-shortage-risk-grows-surging-sandwich-demand-outpaces-smucker-plants",
+        "urlToImage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/smucker-uncrustables-grocery-store.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-02T02:50:40Z",
+        "content": "Demand for Uncrustables\r\n, the sealed, crustless peanut butter and jelly sandwiches popular with kids and adults, is outpacing production, raising the risk of a shortage as supply struggles to keep u\u2026 [+2018 chars]"
     },
     {
         "source": {
-            "id": "axios",
-            "name": "Axios"
+            "id": "al-jazeera-english",
+            "name": "Al Jazeera English"
         },
-        "author": "Avery Lotz",
-        "title": "Anthropic CEO delays model training, urges AI guardrails - Axios",
-        "description": "The AI giant is experimenting with new speed limits.",
-        "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay",
-        "urlToImage": "https://images.axios.com/RXj1JIqRwSTD1tXYe1g6Iv8g4M8=/0x0:1920x1080/1366x768/2026/11/24/1795555163623.jpeg",
-        "publishedAt": "2026-11-30T20:15:00Z",
-        "content": "Anthropic has delayed pre-training its next AI model until at least January to address safety and security concerns and will experiment with new speed limits on AI development, CEO Dario Amodei said \u2026 [+3351 chars]"
+        "author": "Al Jazeera Staff",
+        "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
+        "description": "Officials have blamed \u2018malicious actors\u2019 using AI-enabled tools, but further details have yet to be released.",
+        "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
+        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f80c8-1796178120.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-02T02:33:51Z",
+        "content": "As many as 125,000 documents from Canadas global affairs department have been breached in an apparent series of cyberattacks, according to officials.\r\nOn Tuesday, Canadian Minister of Foreign Affairs\u2026 [+3163 chars]"
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Madeline Berg",
+        "title": "Warren Buffett\u2019s one big splurge: Why the famously frugal CEO loved his private jet - Business Insider",
+        "description": "Warren Buffett did not live like a billionaire \u2014\u00a0except when it came to his private jet.",
+        "url": "https://www.businessinsider.com/warren-buffett-private-jet-indefensible-frugal-ceo-one-big-splurge-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b0f75600b69407d788a87ec?width=1200&format=jpeg",
+        "publishedAt": "2026-12-02T02:05:00Z",
+        "content": "Warren Buffett was known as a man of simple tastes.\r\nLong after becoming one of the world's richest men, he remained in the same house he and his wife bought in the 1950s. He ate a daily breakfast th\u2026 [+2573 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Anniek Bao",
+        "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates - CNBC",
+        "description": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
+        "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080",
+        "publishedAt": "2026-12-02T00:43:00Z",
+        "content": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated.\r\nThe countr\u2026 [+2721 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "KRQE News 13"
+        },
+        "author": "Jordan Honeycutt",
+        "title": "Police release new information on triple homicide in Cortez, Colorado - KRQE",
+        "description": "CORTEZ, Colo. (KRQE) \u2013 Police in Cortez, Colorado, gave an update on a triple murder outside a McDonald\u2019s. Police said they received reports of gunshots at a McDonald\u2019s near Main Street and Edith at around 1 a.m. on Sunday. They said 18-year-old John Haselrot\u2026",
+        "url": "https://www.krqe.com/news/crime/police-release-new-information-on-triple-homicide-in-cortez-colorado/",
+        "urlToImage": "https://www.krqe.com/wp-content/uploads/sites/12/2026/07/GettyImages-943697000-1-1-3-2-2-e1697928619486-1-e1698682964713-1_92da3b-e1743430271414_864bd0_33791a.jpg?w=1280",
+        "publishedAt": "2026-12-02T00:15:38Z",
+        "content": "CORTEZ, Colo. (KRQE) Police in Cortez, Colorado, gave an update on a triple murder outside a McDonald\u2019s. Police said they received reports of gunshots at a McDonald\u2019s near Main Street and Edith at ar\u2026 [+690 chars]"
     }
 ]
