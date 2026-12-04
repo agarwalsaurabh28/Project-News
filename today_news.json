@@ -1,81 +1,94 @@
 [
     {
         "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
+            "id": "the-washington-post",
+            "name": "The Washington Post"
         },
-        "author": "Yahoo Finance",
-        "title": "Warren Buffett dies: Tributes mourning the 'Oracle of Omaha' pour in from Greg Abel, Tim Cook, and others - Yahoo Finance",
-        "description": "The latest reactions to Warren Buffett's passing",
-        "url": "https://finance.yahoo.com/markets/live/warren-buffett-dies-tributes-mourning-the-oracle-of-omaha-pour-in-from-greg-abel-tim-cook-and-others-131051908.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/f9169ac5b6d8742e98bb86af72f0dc9908b4d3b58ab360370905f50138b24d99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-images%2F2020-02%2Faaf4ea60-54b6-11ea-bf77-bcb97c0bd5ba",
-        "publishedAt": "2026-12-02T14:00:18Z",
-        "content": "Berkshire Hathaway CEO Warren Buffett was widely viewed as the greatest investor of all time. He was also quite the philosopher, Yahoo Finance's Clara Colbert noted.\r\nThrough his letters, essays, op-\u2026 [+1052 chars]"
+        "author": "Ian Duncan",
+        "title": "Nvidia\u2019s Huang faces a blistering Senate grilling: \u2018You sold out your country\u2019 - The Washington Post",
+        "description": "Once a fixture in Washington, CEO Jensen Huang endured bipartisan anger as senators questioned his company\u2019s oversight and his judgment over an affair with a woman accused of being a Chinese spy.",
+        "url": "https://www.washingtonpost.com/technology/2026/12/03/nvidias-huang-faces-blistering-senate-grilling-you-sold-out-your-country/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/JLKZA7UNFLRP7I5WTNTJFZFJAI_size-normalized.jpg&w=1440",
+        "publishedAt": "2026-12-03T21:46:32Z",
+        "content": "Nvidias Jensen Huang has long denied that the companys advanced artificial intelligence chips were being smuggled into China. But during hours of heated questioning Thursday by senators, the chief ex\u2026 [+45 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Felice Maranz",
+        "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear - Bloomberg.com",
+        "description": "The S&P 500 Index steadied while tech-heavy Nasdaq 100 Index rallied on Thursday after Nvidia Corp. Chief Executive Officer Jensen Huang finished testifying in Congress.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i_iH2V52vDME/v0/1200x800.jpg",
+        "publishedAt": "2026-12-03T21:30:22Z",
+        "content": "The S&amp;P 500 Index steadied while tech-heavy Nasdaq 100 Index rallied on Thursday after Nvidia Corp. Chief Executive Officer Jensen Huang finished testifying in Congress. \r\nThe S&amp;P 500 closed \u2026 [+403 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "WDIV ClickOnDetroit"
+            "name": "CNBC"
         },
-        "author": "Jenny Sherman",
-        "title": "Ford recalls over 700,000 vehicles over lethal carbon monoxide risk - ClickOnDetroit | WDIV Local 4",
-        "description": "Ford Motor Company is voluntarily recalling more than 700,000 vehicles over a critical carbon monoxide risk that has been linked to at least two deaths.",
-        "url": "https://www.clickondetroit.com/news/local/2026/12/02/ford-recalls-over-700000-vehicles-over-lethal-carbon-monoxide-risk/",
-        "urlToImage": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/PE6ET3NR3BHEXI4YRJIIYQTEVU.jpg?api_key=clickondetroit_06f87fefb2123598",
-        "publishedAt": "2026-12-02T13:29:38Z",
-        "content": "Ford Motor Company is voluntarily recalling more than 700,000 vehicles over a critical carbon monoxide risk potentially linked to at least two consumer deaths.\r\nThe recall applies to Ford Escapes wit\u2026 [+1606 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "CNBC",
-        "title": "Private companies added 76,000 jobs in November, close to expectations - CNBC",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0ZTOTF1MWRsOThGOFRhM0ZHSC1zb1ZyU3R6ZlNHY3E4bV90NTk5akdtOTBYa2JpcDFQcHVoamJNQW5ISTc5R1hmeTJBQVFCRUFNNEVxLW42NDlCSlBYNXpXekN2YTlUUDdpb2dnSVg2Y3dSR0F0UGhHMXJaOHd0dUJkcTlIS2x4bF9ucDlDZTAwak41OE45U0F3NVcyWmREMXp3Q0M5NznSAa4BQVVfeXFMTklSdVA0aWZwYXNDWDJhZ2NHNFgwUXBfeDg5S3dZVFZTMEVmSDg3ZDZfVXdJMnVocnFZZF94QmhqSGk2dTF0d0twR0pCb3p1dUJMei0yN0JtSWk0QmhObDlEd28yVG1CcDRjWVc3RkhjSmZNVHBJSzdOWFhlRm5hZXZ3YWpRcmdKYkFvNmpxVWlmNHhrY3prOWVlZTVUTFR5a3ZnZGpmUDFNYjlkZXNR?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-02T13:15:01Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "DW (English)"
-        },
-        "author": "Karl Sexton, Elizabeth Schumacher",
-        "title": "Germany: Ford to end vehicle production in Cologne - DW.com",
-        "description": "About 2,300 jobs in the German city of Cologne would be impacted by the decision. The move is the latest setback for Germany's beleaguered auto sector.",
-        "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444",
-        "urlToImage": "https://static.dw.com/image/80104681_6.jpg",
-        "publishedAt": "2026-12-02T11:37:30Z",
-        "content": "US automaker Ford Motor Company is expected to end vehicle production at its Cologne facility by 2028, the firm confirmed on Tuesday.\r\nThe decision will\u00a0put 2,300 jobs at risk. It also marks another \u2026 [+4589 chars]"
-    },
-    {
-        "source": {
-            "id": "axios",
-            "name": "Axios"
-        },
-        "author": "Adriel Bettelheim",
-        "title": "Trump's roadmap to paying for medical AI - Axios",
-        "description": "Guaranteed reimbursements could not only boost adoption of AI-enabled devices, but reconfigure how care is delivered.",
-        "url": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
-        "urlToImage": "https://images.axios.com/F1k-Q_hXGFcE1MzjpBkTtbVlnZQ=/0x0:1920x1080/1366x768/2026/12/01/1796151545124.jpg",
-        "publishedAt": "2026-12-02T11:18:46Z",
-        "content": "<ul><li>But paying for more automation could raise thorny questions about who's liable for mistakes and who actually gets paid.</li></ul>Driving the news: The Centers for Medicare and Medicaid Servic\u2026 [+3459 chars]"
+        "author": "Hugh Son",
+        "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan - CNBC",
+        "description": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+        "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108563830-1796328759171-Sankaet-Pathak-Phantom-MKII-02.jpg?v=1796328777&w=1920&h=1080",
+        "publishedAt": "2026-12-03T21:03:24Z",
+        "content": "Foundation Future Industries CEO Sankaet Pathak fired his co-founder Mike LeBlanc last week amid a dispute over a $4.6 million loan the company made to Pathak, according to people with direct knowled\u2026 [+2425 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Jared Blikre",
-        "title": "Wall Street just got a December start that's 11 for 11: Chart of the Day - Yahoo Finance",
-        "description": "After a losing November, a December that starts higher has finished higher every time since 1950.",
-        "url": "https://finance.yahoo.com/markets/article/wall-street-just-got-a-december-start-thats-11-for-11-chart-of-the-day-110000228.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d85752a28c20240d2e655282ff7c0cbe4d3131f8e83d1ca5787fd7c5abe615cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F02ee7d81-4894-483b-a051-ecf5e725e7d8",
-        "publishedAt": "2026-12-02T11:00:00Z",
-        "content": "Stock bulls were handed the December opener they needed on Tuesday as the S&amp;P 500 (^GSPC) rose nearly 1% the day after closing out its worst November since 2008.\r\nHistory likes that combination. \u2026 [+2358 chars]"
+        "author": "Rani Molla",
+        "title": "Tesla and SpaceX could merge by Christmas: Report - Yahoo Finance",
+        "description": "Two of the biggest companies in the world \u2014 SpaceX and Tesla \u2014 could be one by Christmas.",
+        "url": "https://finance.yahoo.com/technology/article/tesla-and-spacex-could-merge-by-christmas-report-163813606.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/8568cd313f951ed24707652eca51787b607e3a5eb645d3399cfcf56d5f24758d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2F1c436700-ab77-11ec-bdaf-eec1f69edb65_3e8974946653ac2ec9c11adf81802d6a8edb8d38edede83b5d8040e697ec949b.jpg",
+        "publishedAt": "2026-12-03T20:08:17Z",
+        "content": "In nothing short of a miracle, two of the biggest companies in the world SpaceX (SPCX) and Tesla (TSLA) could be one by Christmas.\r\nElon Musk's companies are in \"heated negotiations\" as they rush to \u2026 [+1184 chars]"
+    },
+    {
+        "source": {
+            "id": "usa-today",
+            "name": "USA Today"
+        },
+        "author": "Mike Snider",
+        "title": "Your THC gummies and drinks are days from a federal ban - USA Today",
+        "description": "A federal ban could soon pull popular THC drinks and gummies from shelves. Here's what changes Dec. 11 and what consumers need to know.",
+        "url": "https://www.usatoday.com/story/money/2026/12/03/thc-drinks-gummies-federal-ban-december-11/93051445007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/03/USAT/93072408007-20230420-t-180705-z-1957496765-mt-1-usatoday-20501962-rtrmadp-3-thesestr-8-w-8-gummiesandchocolateswithhempderivedthcis.JPG?crop=3023,1702,x0,y512&width=3023&height=1702&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-03T19:56:00Z",
+        "content": "A sweeping federal restriction taking effect Dec. 11 could effectively ban most hemp-derived THC drinks, gummies and other products by sharply limiting the amount of tetrahydrocannabinol (THC) they c\u2026 [+10148 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "WJCL News"
+        },
+        "author": "Grace Rodriguez, Graham Cawthon, Kendra Smith",
+        "title": "Savannah firefighter disappears overboard on cruise during family Thanksgiving trip - WJCL",
+        "description": "The family of a Savannah firefighter is preparing to meet with Royal Caribbean after he went overboard during a Thanksgiving cruise.",
+        "url": "https://www.wjcl.com/article/savannah-firefighter-dies-fall-cruise-ship-fell/74600041",
+        "urlToImage": "https://kubrick.htvapps.com/htv-prod/images/c631bb9b-f311-41e8-99d9-516f2b75d2f2.png?crop=1.00xw%3A1.00xh%3B0%2C0&resize=1200%3A*",
+        "publishedAt": "2026-12-03T19:17:00Z",
+        "content": "SAVANNAH, Ga.The family of a Savannah firefighter who went overboard during a Thanksgiving cruise is preparing to meet with Royal Caribbean as loved ones mourn a devoted husband and father of two.\r\nL\u2026 [+5254 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Jamey Keaten",
+        "title": "The number of billionaires surges past 3,000 as their wealth hits nearly $20 trillion - AP News",
+        "description": "A Swiss bank reports the number of billionaires has topped 3,000 for the first time this year, with their collective wealth reaching nearly $20 trillion. The UBS \"Billionaire Ambitions Report\" reveals that nearly three-fourths of the world's richest want to i\u2026",
+        "url": "https://apnews.com/article/musk-huang-bezos-billionaires-ubs-522977308c68e76d72da4a7adbdd62d4",
+        "urlToImage": "https://dims.apnews.com/dims4/default/865f4af/2147483647/strip/true/crop/5221x3485+0+0/resize/1200x801!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F00%2F28%2F53f486be0ad9c283a3fd301ddd68%2F51519b3e69564cd69af59b506adf7d89",
+        "publishedAt": "2026-12-03T18:46:00Z",
+        "content": "GENEVA (AP) Elon Musk, Jeff Bezos and Jensen Huang have more company: The number of billionaires topped 3,000 people for the first time this year, with their collective wealth reaching nearly $20 tri\u2026 [+1963 chars]"
     },
     {
         "source": {
@@ -83,167 +96,128 @@
             "name": "The Wall Street Journal"
         },
         "author": "WSJ",
-        "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony - WSJ",
+        "title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042 - WSJ",
         "description": null,
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026",
+        "url": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046",
         "urlToImage": null,
-        "publishedAt": "2026-12-02T10:54:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "business-insider",
-            "name": "Business Insider"
-        },
-        "author": "Ben Shimkus",
-        "title": "Jensen Huang's Latest Ride Shows His Taste for Very Fancy Cars - Business Insider",
-        "description": "Jensen Huang arrived in Washington, DC in a fancy Maybach sedan. It's not the first time we've seen him in a high-end Mercedes.",
-        "url": "https://www.businessinsider.com/jensen-huang-fancy-cars-mercedes-maybach-2026-12#article",
-        "urlToImage": "https://i.insider.com/6b0f5135d6c5d341c9b4f1bb?width=1200&format=jpeg",
-        "publishedAt": "2026-12-02T10:39:00Z",
-        "content": "Jensen Huang arrived in Washington, DC, to face uncomfortable questions. At least his ride in the nation's capital was plenty comfy.\r\nAhead of a closed-door interview with lawmakers, the Nvidia CEO s\u2026 [+2231 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Arjun Kharpal",
-        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say - CNBC",
-        "description": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\"",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
-        "publishedAt": "2026-12-02T10:11:12Z",
-        "content": "Nvidia CEO Jensen Huang (C) arrives on Capitol Hill for closed-door interviews with the House Foreign Affairs and China Select Committees on Dec. 1, 2026 in Washington, D.C.\r\nJensen Huang acknowledge\u2026 [+3521 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "NPR"
-        },
-        "author": "Cory Turner",
-        "title": "Job hunting? Employers prefer critical-thinking skills to AI chops - NPR",
-        "description": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
-        "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
-        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5509x3099+0+394/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F19%2F8ce326794ea6b6e3a32d1812ca4b%2Fgettyimages-2284068789.jpg",
-        "publishedAt": "2026-12-02T10:00:00Z",
-        "content": "In the age of artificial intelligence, U.S. employers overwhelmingly say they value old-fashioned communication and critical-thinking skills in new, entry-level hires over the ability to use AI tools\u2026 [+5401 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "HuffPost"
-        },
-        "author": null,
-        "title": "\u2018How Could This Be?\u2019: Jimmy Kimmel Stunned By Trump\u2019s Most Shameless Excuse Yet - HuffPost",
-        "description": "The late-night host caught the president trying to pin a major scandal on his predecessor.",
-        "url": "https://www.huffpost.com/entry/jimmy-kimmel-trump-jensen-huang_n_6b0fa4dee4b06e99eba3d692",
-        "urlToImage": "https://img.huffingtonpost.com/asset/6b0fbc151800004288d9a0c9.jpeg?cache=XCWOQrqvEI&ops=1200_630",
-        "publishedAt": "2026-12-02T06:37:00Z",
-        "content": "Jimmy Kimmel on Tuesday was left baffled by President Donald Trumps latest attempt to defend Jensen Huang, the Nvidia CEO who was fired, then rehired, after an affair with a suspected Chinese spy. \r\n\u2026 [+1305 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "AP News",
-        "title": "Google faces lawsuit from parents over AI in schools - AP News",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTTVKNjRRSGdPTzI1bVJqUjM0Q1lsZDEtOTFfVE5FT3dxZmc0ajByaXRYajZWOVhuMjMxclR0SmxHOWNZNmtpV0x4U1Z4TExkcnFnNFp6M3FOakRMV015bDlpaFBMU1ZzS190UVZXMjJkVXRtN3A2RWd4QjhESkRvU29GM3d5OE1fMFA1bzdVcENVV2ZmaFE?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-02T06:07:00Z",
+        "publishedAt": "2026-12-03T18:39:00Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
-        },
-        "author": "Sean Conlon, Jenny Lee, Paulina Likos",
-        "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates - CNBC",
-        "description": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
-        "url": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556540-17951897842026-11-20t154510z_724308925_rc2proaof0e8_rtrmadp_0_usa-stocks.jpeg?v=1795189801&w=1920&h=1080",
-        "publishedAt": "2026-12-02T05:20:17Z",
-        "content": "The Dow Jones Industrial Average rose on Wednesday, while the Nasdaq Composite fell as selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off Decemb\u2026 [+1240 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": "Kaitlyn Huamani",
-        "title": "Jensen Huang has argued chip sales to China will help the US. Not everyone agrees - AP News",
-        "description": "Nvidia CEO Jensen Huang is standing firm on selling chips to China. Huang released a statement Tuesday ahead of questioning by Congress. Huang believes selling to China keeps them reliant on U.S. technology, while bans could strengthen Chinese rivals. Huang's\u2026",
-        "url": "https://apnews.com/article/jensen-huang-nvidia-chips-congress-china-7669cddb52e33b19cbfdd82d795539e6",
-        "urlToImage": "https://dims.apnews.com/dims4/default/651f12c/2147483647/strip/true/crop/6000x4000+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff2%2F5b%2F68610f5d991bdac41d3c952a40a9%2Ff8546fa62bf545e1b0a0562e699a78ff",
-        "publishedAt": "2026-12-02T05:00:00Z",
-        "content": "Even from the hot seat on Capitol Hill, Nvidia CEO Jensen Huang is doubling down on his position that Nvidia should be able to sell its chips to China. \r\nAhead of questioning by Congress this week, t\u2026 [+5112 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Fox Business"
+            "name": "Nature.com"
         },
         "author": null,
-        "title": "Uncrustables shortage risk grows as surging sandwich demand outpaces Smucker plants - FOX 13 Tampa Bay",
-        "description": "Demand for Uncrustables is outpacing supply as J.M. Smucker scales up production in Colorado and Kentucky and accelerates its Alabama plant opening.",
-        "url": "https://www.foxbusiness.com/fox-news-food-drink/uncrustables-shortage-risk-grows-surging-sandwich-demand-outpaces-smucker-plants",
-        "urlToImage": "https://images.foxtv.com/static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1200/630/smucker-uncrustables-grocery-store.jpg?ve=1&tl=1",
-        "publishedAt": "2026-12-02T02:50:40Z",
-        "content": "Demand for Uncrustables\r\n, the sealed, crustless peanut butter and jelly sandwiches popular with kids and adults, is outpacing production, raising the risk of a shortage as supply struggles to keep u\u2026 [+2018 chars]"
+        "title": "What is Lean? A guide to the software verifying AI maths breakthroughs - Nature",
+        "description": "The once-obscure system has been instrumental in validating proofs of groundbreaking maths problems.",
+        "url": "https://www.nature.com/articles/d41586-026-03876-5",
+        "urlToImage": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03876-5/d41586-026-03876-5_54049646.jpg",
+        "publishedAt": "2026-12-03T18:15:31Z",
+        "content": "Artificial-intelligence tools are massively speeding up the rate at which mathematicians can solve problems. But the resulting proofs are so massive that they are hard for humans to verify.Credit: Hi\u2026 [+3583 chars]"
     },
     {
         "source": {
-            "id": "al-jazeera-english",
-            "name": "Al Jazeera English"
+            "id": "nbc-news",
+            "name": "NBC News"
         },
-        "author": "Al Jazeera Staff",
-        "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks - Al Jazeera",
-        "description": "Officials have blamed \u2018malicious actors\u2019 using AI-enabled tools, but further details have yet to be released.",
-        "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks",
-        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f80c8-1796178120.jpg?resize=1920%2C1440",
-        "publishedAt": "2026-12-02T02:33:51Z",
-        "content": "As many as 125,000 documents from Canadas global affairs department have been breached in an apparent series of cyberattacks, according to officials.\r\nOn Tuesday, Canadian Minister of Foreign Affairs\u2026 [+3163 chars]"
+        "author": "Tyler Kingkade",
+        "title": "Backlash against Google grows as employees protest pushing AI into classrooms - NBC News",
+        "description": "Google employees are speaking out against the company\u2019s latest moves to insert AI into schools, as parents sue and lawmakers demand investigations.",
+        "url": "https://www.nbcnews.com/news/us-news/google-employees-protest-pushing-ai-classrooms-rcna612163",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261201-google-protest-ONETIMEUSEmn-1505-bc6de1.jpg",
+        "publishedAt": "2026-12-03T17:52:00Z",
+        "content": "Just a moment.\r\nWe are getting your experience ready."
     },
     {
         "source": {
-            "id": "business-insider",
-            "name": "Business Insider"
+            "id": "politico",
+            "name": "Politico"
         },
-        "author": "Madeline Berg",
-        "title": "Warren Buffett\u2019s one big splurge: Why the famously frugal CEO loved his private jet - Business Insider",
-        "description": "Warren Buffett did not live like a billionaire \u2014\u00a0except when it came to his private jet.",
-        "url": "https://www.businessinsider.com/warren-buffett-private-jet-indefensible-frugal-ceo-one-big-splurge-2026-12#article",
-        "urlToImage": "https://i.insider.com/6b0f75600b69407d788a87ec?width=1200&format=jpeg",
-        "publishedAt": "2026-12-02T02:05:00Z",
-        "content": "Warren Buffett was known as a man of simple tastes.\r\nLong after becoming one of the world's richest men, he remained in the same house he and his wife bought in the 1950s. He ate a daily breakfast th\u2026 [+2573 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Anniek Bao",
-        "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates - CNBC",
-        "description": "The weaker-than-expected growth complicates the case for the central bank to press ahead with its policy tightening in the bid to curb inflation.",
-        "url": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561980-1796167903855-gettyimages-2305957853-AUSTRALIA_ECONOMY.jpeg?v=1796168081&w=1920&h=1080",
-        "publishedAt": "2026-12-02T00:43:00Z",
-        "content": "Australia's economic growth weakened to its slowest in more than a year in the third quarter, shrinking the room for further monetary tightening at a time when inflation remains elevated.\r\nThe countr\u2026 [+2721 chars]"
+        "author": "Katherine Hapgood",
+        "title": "Senators look to subpoena Nvidia board - Politico",
+        "description": "Senate Banking Committee members including Chair Tim Scott said Thursday they would consider hauling in other company leaders.",
+        "url": "https://www.politico.com/live-updates/2026/12/03/congress/senate-looks-to-subpoena-nvidia-board-01191679",
+        "urlToImage": "https://www.politico.com/dims4/default/a68d1b6/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2Fb3%2F12%2Fa07d0fe942f3a01f7d9a333b5310%2Fu-s-congress-83791.jpg",
+        "publishedAt": "2026-12-03T17:44:28Z",
+        "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "KRQE News 13"
+            "name": "New York Post"
         },
-        "author": "Jordan Honeycutt",
-        "title": "Police release new information on triple homicide in Cortez, Colorado - KRQE",
-        "description": "CORTEZ, Colo. (KRQE) \u2013 Police in Cortez, Colorado, gave an update on a triple murder outside a McDonald\u2019s. Police said they received reports of gunshots at a McDonald\u2019s near Main Street and Edith at around 1 a.m. on Sunday. They said 18-year-old John Haselrot\u2026",
-        "url": "https://www.krqe.com/news/crime/police-release-new-information-on-triple-homicide-in-cortez-colorado/",
-        "urlToImage": "https://www.krqe.com/wp-content/uploads/sites/12/2026/07/GettyImages-943697000-1-1-3-2-2-e1697928619486-1-e1698682964713-1_92da3b-e1743430271414_864bd0_33791a.jpg?w=1280",
-        "publishedAt": "2026-12-02T00:15:38Z",
-        "content": "CORTEZ, Colo. (KRQE) Police in Cortez, Colorado, gave an update on a triple murder outside a McDonald\u2019s. Police said they received reports of gunshots at a McDonald\u2019s near Main Street and Edith at ar\u2026 [+690 chars]"
+        "author": "Nikki Dobrin",
+        "title": "Major children\u2019s clothing chain closing all 48 California stores after multiple decade-run - New York Post",
+        "description": "After nearly six decades as a go-to staple for fashionable California kids hitting up malls across the state, it\u2019s over.",
+        "url": "https://nypost.com/2026/12/03/business/major-childrens-clothing-chain-closing-all-california-stores-after-decades/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42338927.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-12-03T17:29:00Z",
+        "content": "After nearly six decades as a go-to staple for fashionable California kids strutting through malls across the state, The Childrens Place is officially grounded.\r\nThe longtime kids clothing retailer i\u2026 [+2246 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "The Dallas Morning News"
+        },
+        "author": "Brian Womack",
+        "title": "H-E-B picks site near AT&T Stadium for new grocery store - Dallas News",
+        "description": "H-E-B announces plans for grocery store in one of North Texas' top entertainment regions.",
+        "url": "https://www.dallasnews.com/business/retail/article/h-e-b-plans-store-one-biggest-cities-d-fw-22562743.php",
+        "urlToImage": "https://s.hdnux.com/photos/01/66/24/55/31017830/7/rawImage.jpg",
+        "publishedAt": "2026-12-03T17:18:03Z",
+        "content": "An exterior view of H-E-Bs latest store to open in North Texas, May 19, 2026. H-E-B, including its 50th True Texas BBQ location, is opened its store in\u00a0Euless May 20.\r\nTom Fox/The Dallas Morning News\u2026 [+2472 chars]"
+    },
+    {
+        "source": {
+            "id": "politico",
+            "name": "Politico"
+        },
+        "author": "Declan Harty",
+        "title": "Landmark prediction market rule nears completion, setting up clash with Democrats - Politico",
+        "description": "Democrats have sought input on the highly anticipated Commodity Futures Trading Commission regulation, which has just completed a White House review.",
+        "url": "https://www.politico.com/news/2026/12/03/prediction-market-rule-white-house-review-01191221",
+        "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Ff1%2F7a%2F1af543ed410385fb9b4c2fddc9a1%2Fsenate-cftc-08639.jpg",
+        "publishedAt": "2026-12-03T17:15:00Z",
+        "content": "A landmark push for new rules on prediction markets has advanced from White House review, potentially setting the proposal up for adoption soon, in a move that could spark a clash with Democrats pres\u2026 [+1394 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Barron's"
+        },
+        "author": "Mackenzie Tatananni",
+        "title": "Why Encryption Panic Is Lighting a Fire Under Quantum Stocks - Barron's",
+        "description": "Federal agencies and major artificial-intelligence companies alike are rushing to adopt post-quantum encryption standards, sparking a rally in quantum stocks.",
+        "url": "https://www.barrons.com/articles/quantum-stocks-encryption-threat-ec023c21",
+        "urlToImage": "https://images.barrons.com/im-28248516/social",
+        "publishedAt": "2026-12-03T17:13:00Z",
+        "content": "Bitcoin is down, but gold, cybersecurity, and AI stocks are climbing. Valuations suggest investors should proceed with."
+    },
+    {
+        "source": {
+            "id": "politico",
+            "name": "Politico"
+        },
+        "author": "Ben Johansen",
+        "title": "Trump urges fast congressional investigation on Nvidia - Politico",
+        "description": "President Donald Trump, in a Truth Social post, took shots at Nvidia CEO Jensen Huang\u2019s critics and urged Congress to conduct its investigation swiftly and move on.",
+        "url": "https://www.politico.com/live-updates/2026/12/03/congress/trump-has-eyes-on-huang-01191467",
+        "urlToImage": "https://www.politico.com/dims4/default/57a9678/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2Ff5%2F72%2F9cf91ac04370934ebbab2c0b4da7%2Fu-s-congress-54145.jpg",
+        "publishedAt": "2026-12-03T17:02:17Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Vawn Himmelsbach and Becky Robertson",
+        "title": "Warren Buffett gave his son a $90K \u2018head start\u2019 at 19, then a flat \u2018no\u2019 to a loan. Would you be that tough on your kids? - Yahoo Finance",
+        "description": "In death, as in life, Buffett is known for pushing his children to be financially literate \u2014 and independent",
+        "url": "https://finance.yahoo.com/small-business/articles/warren-buffett-gave-son-90k-170000345.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/c9524514b6f44ccd1036e8d660abefde1085f57dbe12a063ca8f698de956bbd6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F831ae408c7e5913cea26fa31b6c5502a.jpg",
+        "publishedAt": "2026-12-03T17:00:00Z",
+        "content": "Despite being one of the richest men in the world, Warren Buffett was known for instilling fiscal responsibility and independence in his kids, denying them the financial coddling that one might expec\u2026 [+7030 chars]"
     }
 ]
