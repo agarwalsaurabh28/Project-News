@@ -2,66 +2,14 @@
     {
         "source": {
             "id": null,
-            "name": "Yahoo Entertainment"
+            "name": "Internet"
         },
-        "author": "David Hollerith",
-        "title": "Bitcoin breaks below $50,000 as quantum computing fears test investor confidence - Yahoo Finance",
-        "description": "Bitcoin is facing a \"crisis of confidence\" as quantum computing fears sink its price.",
-        "url": "https://finance.yahoo.com/markets/crypto/article/bitcoin-breaks-key-50000-level-and-dips-lower-as-quantum-computing-fears-mount-203914033.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/6873d53f1c06f3085467b9a5d7381c0dec1a8f291d9fce0e1c423bb680870a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7ecc236f-e82b-4fc2-885d-445737c905c0",
-        "publishedAt": "2026-12-04T20:35:53Z",
-        "content": "Bitcoin (BTC-USD) fell below $48,000 for the first time in more than two years on Friday afternoon, extending a punishing sell-off fueled by fears that advances in computing could undermine the crypt\u2026 [+4211 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": "Josh Funk",
-        "title": "Warren Buffett was buried in a small ceremony, his son tells the AP - AP News",
-        "description": "Warren Buffett's son says the billionaire investor has been buried in a small ceremony attended by his children and sister. Buffett died Tuesday at 96. He was laid to rest on Thursday in Omaha, Nebraska, at the same cemetery where his first wife was interred,\u2026",
-        "url": "https://apnews.com/article/warren-buffett-burial-death-ec8d5d8297f05c34b547b7387fec8084",
-        "urlToImage": "https://dims.apnews.com/dims4/default/6fda36f/2147483647/strip/true/crop/4854x3236+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F29%2F05%2Facfa3bd40b14fe7a60ba558bf2e8%2Fa381d8433e26409c94438df635489f9e",
-        "publishedAt": "2026-12-04T20:16:00Z",
-        "content": "OMAHA, Neb. (AP) Warren Buffett was buried Thursday in a small ceremony attended by the billionaire investors three children and surviving sister, his son Howard Buffett told The Associated Press on \u2026 [+2522 chars]"
-    },
-    {
-        "source": {
-            "id": "the-wall-street-journal",
-            "name": "The Wall Street Journal"
-        },
-        "author": "WSJ",
-        "title": "Stock Market Today: OpenAI Slowdown Sparks Slide in Nasdaq; Yields Slip After Jobs Report \u2014 Live Updates - WSJ",
-        "description": null,
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026",
-        "urlToImage": null,
-        "publishedAt": "2026-12-04T19:55:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Sean Conlon, Lee Ying Shan, Chloe Taylor, Deena Zaidi",
-        "title": "S&P 500 falls almost 2%, Nasdaq slides nearly 3% as investors move out of Nvidia and other AI stocks: Live updates - CNBC",
-        "description": "The S&P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-        "url": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556478-1795186653493-108556478-1795186592615-gettyimages-2305474808-US_STOCKS.jpg?v=1795186665&w=1920&h=1080",
-        "publishedAt": "2026-12-04T19:32:32Z",
-        "content": "U.S. equities fell on Friday as pressure grew on artificial intelligence stocks.\r\nThe S&amp;P 500 was down 1.5%, while the Nasdaq Composite dropped 2.5%.\u00a0The Dow Jones Industrial Average shed 356 poi\u2026 [+2735 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "Reuters",
-        "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push - Reuters",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-04T18:59:23Z",
+        "author": "The Hacker News",
+        "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing - The Hacker News",
+        "description": "OpenAI and Anthropic say their researchers found cryptographic weaknesses behind the NSA warning, but NIST's post-quantum standards are unaffected.",
+        "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+        "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg",
+        "publishedAt": "2026-12-05T18:12:00Z",
         "content": null
     },
     {
@@ -69,168 +17,220 @@
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Daniel Howley",
-        "title": "Nvidia CEO Jensen Huang's rockstar swagger evaporated during brutal Senate hearing - Yahoo Finance",
-        "description": "Nvidia's Jensen Huang lost his trademark swagger under scrutiny from lawmakers Thursday.",
-        "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huangs-rockstar-swagger-evaporated-during-brutal-senate-hearing-182142881.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/696509c2ef4178be3af35dcf5f325ed797a1cea8aec6c36c613b77390c438cbe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F33f8cf78-1e5b-4476-8859-f29334af9528",
-        "publishedAt": "2026-12-04T18:21:42Z",
-        "content": "Nvidia (NVDA) CEO Jensen Huang is known for his trademark leather jackets and rockstar-like swagger. He travels the world surrounded by throngs of fans eager to snap a quick selfie with the man Silic\u2026 [+2747 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Davis Giangiulio",
-        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony - CNBC",
-        "description": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&w=1920&h=1080",
-        "publishedAt": "2026-12-04T18:14:43Z",
-        "content": "Traders on prediction markets see increasing odds that Jensen Huang's return to Nvidia will be temporary, after he faced tough questioning at a congressional hearing on Thursday.\u00a0\r\nSpeculators on Kal\u2026 [+1607 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Investor's Business Daily"
-        },
-        "author": null,
-        "title": "Oracle, CoreWeave Stocks Feeling Pain From Familiar Source - Investor's Business Daily",
-        "description": "Oracle stock tumbled almost after a report that OpenAI's growth is stalling.",
-        "url": "https://www.investors.com/news/technology/oracle-stock-openai-coreweave-stock-ai-fears/",
-        "urlToImage": "https://www.investors.com/wp-content/uploads/2025/12/stock-oracle-building-adobe.jpg",
-        "publishedAt": "2026-12-04T16:46:00Z",
-        "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. \u2026 [+1064 chars]"
-    },
-    {
-        "source": {
-            "id": "cbs-news",
-            "name": "CBS News"
-        },
-        "author": "Mary  Cunningham",
-        "title": "16 states and dozens of communities will raise their minimum wage in 2027. See where. - CBS News",
-        "description": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
-        "url": "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
-        "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/4d8ec809-b845-42ca-b775-a503292012ab/thumbnail/1200x630/4160f9323de8fa9e4bb81d957ada2281/gettyimages-1439715214.jpg",
-        "publishedAt": "2026-12-04T16:35:00Z",
-        "content": "More than 6 million U.S. workers are set to receive a raise next year when new minimum wage rules take effect in 16 states.\u00a0\r\nThe size of the pay bumps varies by state, ranging from as low as 26 cent\u2026 [+2062 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Semafor.com"
-        },
-        "author": "Rohan Goswami",
-        "title": "Exclusive: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang\u2019s DC testimony - Semafor",
-        "description": "Nvidia\u2019s advisers had still not finalized the filing as of late last night despite a Dec. 4 deadline to file with the Securities and Exchange Commission, according to people familiar with the matter.",
-        "url": "https://www.semafor.com/article/12/04/2026/nvidia-likely-to-delay-quarterly-filing-in-midst-of-ceo-jensen-huangs-dc-testimony",
-        "urlToImage": "https://img.semafor.com/6102372c854b27cab7ec191bd01ea3e47eb305a6-3165x2110.jpg?rect=0,224,3165,1662&w=1200&h=630&q=75&auto=format",
-        "publishedAt": "2026-12-04T16:21:00Z",
-        "content": "Nvidia is likely to delay its quarterly earnings filing, according to people familiar with the matter, days after its CFO reassured investors it expected to meet its deadline.\r\nNvidias advisers had s\u2026 [+1449 chars]"
-    },
-    {
-        "source": {
-            "id": "usa-today",
-            "name": "USA Today"
-        },
-        "author": "Keith Laing",
-        "title": "I ranked the 5 best hybrid SUVs of 2026. See my No. 1 - USA Today",
-        "description": "Hybrids gained popularity as gas prices rose in 2026. After testing dozens of vehicles, we ranked our five best hybrid SUVs of the year.",
-        "url": "https://www.usatoday.com/story/cars/shopping/best/2026/12/04/best-hybrid-suvs-2026-ranked/93032763007/",
-        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/07/16/USAT/90943542007-20260714-152942.jpg?crop=3999,2251,x0,y374&width=3200&height=1802&format=pjpg&auto=webp",
-        "publishedAt": "2026-12-04T15:55:00Z",
-        "content": "<ul><li>Consumer interest in hybrid vehicles is growing, partly due to rising gas prices throughout the year.</li><li>USA TODAY Cars tested nearly 25 vehicles to determine the definitive list of best\u2026 [+3738 chars]"
-    },
-    {
-        "source": {
-            "id": "cbs-news",
-            "name": "CBS News"
-        },
-        "author": "Josh  Boswell",
-        "title": "Nvidia \"core\" partner is part-owned by China, has links to its military - CBS News",
-        "description": "Nvidia \"core\" partner works with four blacklisted Chinese entities, a CBS News investigation reveals.",
-        "url": "https://www.cbsnews.com/news/nvidia-core-partner-part-owned-beijing-links-chinese-military/",
-        "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/04/0ba192c5-3294-47a1-9a88-6c505a4cffcb/thumbnail/1200x630/1e3a89b2f58832245c6757775848f1ec/gettyimages-2266559253.jpg",
-        "publishedAt": "2026-12-04T15:47:00Z",
-        "content": "One of Nvidia's self-described \"core strategic partners\" in Southeast Asia is partly owned by the Chinese government, has links to the Chinese military and works with four blacklisted Chinese entitie\u2026 [+6056 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Newser"
-        },
-        "author": "John Johnson",
-        "title": "China Trying to Stop People From Falling for Their Robots - Newser",
-        "description": "New rules would require a kill switch for humanoids' emotional mode",
-        "url": "https://www.newser.com/story/401083/china-moves-to-curb-romantic-bonds-with-robots.html",
-        "urlToImage": "https://cdn.newser.com/image/1728426-12-20261204094702.jpeg",
-        "publishedAt": "2026-12-04T15:17:00Z",
-        "content": "Humanoid robots are common in major Chinese cities, notes the Guardian, but the ministry says distorted human-robot bonds threaten dignity and mental health. Used properly, however, they can help wit\u2026 [+305 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "GMA"
-        },
-        "author": "Yi-Jin Yu",
-        "title": "More Americans selling old items to help pay for Christmas presents - Good Morning America",
-        "description": "More Americans are turning to their own closets and selling items to help pay for Christmas gifts and experiences this holiday season.",
-        "url": "https://www.goodmorningamerica.com/family/story/americans-selling-items-pay-christmas-presents-138664766",
-        "urlToImage": "https://i.abcnewsfe.com/a/baffdfef-4783-4111-b307-54080d50217e/thrift-2-as-gmh-261204_1796393793976_hpMain_16x9.jpeg?w=992",
-        "publishedAt": "2026-12-04T15:09:00Z",
-        "content": "More Americans are turning to their own closets and selling items to help pay for Christmas gifts and experiences this holiday season.\r\nMaureen Murphy, a 34-year-old mom of four boys, has been unload\u2026 [+2267 chars]"
+        "author": "Jared Blikre",
+        "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day - Yahoo Finance",
+        "description": "Uncle Sam's portfolio swings like a meme-stock fund, and Nvidia would be by far his biggest bet.",
+        "url": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/c2b17899b4f7321f198472cd99089477985d23bd8e9e888419612a0e271b5bf2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fccdee588-ae14-48f6-a127-20917613efbf",
+        "publishedAt": "2026-12-05T16:27:54Z",
+        "content": "President Trump has reportedly weighed a US stake in Nvidia (NVDA). Buying the same 9.9% slice Washington took in Intel (INTC) would cost about 40 times what it paid for that one.\r\nTrump has floated \u2026 [+3154 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Motley Fool"
         },
-        "author": "Patrick Sanders",
-        "title": "Jensen Huang's Credibility Problem Could Weigh on Nvidia Stock. - The Motley Fool",
-        "description": "Senators from both parties doubted the Nvidia CEO under oath, and the board that brought him back now has to deal with it.",
-        "url": "https://www.fool.com/investing/2026/12/04/jensen-huang-credibility-problem-could-weigh-on-nvidia-stock/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4659d6992038713e2eb09d7aca1fe089b33980f0-1280x854.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-04T15:01:11Z",
-        "content": "Senators from both parties doubted the Nvidia CEO under oath, and the board that brought him back now has to deal with it.\r\nByPatrick SandersUpdatedDec 4, 2026 at 10:01AM EST\r\nKey Points\r\n<ul><li>Nvi\u2026 [+5186 chars]"
+        "author": "Johnny Rice",
+        "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - The Motley Fool",
+        "description": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price.",
+        "url": "https://www.fool.com/investing/2026/12/05/amazon-just-launched-a-frontier-ai-model-that-runs-entirely-on-its-own-chips-here-s-what-that-means-for-nvidia-investors/",
+        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F23eaf03f463bf5c545fe29b0f8be3a09505eefac-2309x1299.jpg&w=1200&op=resize",
+        "publishedAt": "2026-12-05T14:01:02Z",
+        "content": "Amazon's new open-weight Ergo model runs on its own Trainium chips on Bedrock, not Nvidia's, and it undercuts Claude on price. \r\nByJohnny RiceDec 5, 2026 at 9:01AM EST\r\nKey Points\r\n<ul><li>Amazon rel\u2026 [+4091 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "Fox News",
+        "title": "California honeymooners stranded overseas for weeks after airline bars husband from flight home - Fox News",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYldjQTY4UlBZaGNJRk02SktDejAwR1JKdHVsOTRPaW9DT3d4S2tWaHVtRWhyU3VTVkstckh2THRWN2EzaUtyc1NST2tRTDNpNDdscU1DbE5wcUZRU0JVa0NfaXV2X2p4SHV2XzEtOFMycTZKWElpenh0b3Q4c2VyeEZhREZadDFfcGtSM0dOTDd1T0lyTC10Y0NobDZxTTZjeG0zREpVZlRDREhHTk1HNXN3WkU2WWhKXzgzQkE5c9IBxAFBVV95cUxNaERLMU00WTB5MjRtTlVzd0xzMUlyNW5pVUtTY1VYMFR5eGhUc0JWX0hUeGNRTFlsWkdMOTFuVGloXzdXcVZsRTV6Qlk1eUdVOHZtLXk3UXlIVFpYOGRtNl9UbzRwQTJqT2puR3BBNU9BRUEwa2U1RTdxNjVFZzhaYTZfVEtvWmFLMktNQnQxdVpXb2dWdXVzUUVIbTFDUDFscnJJWkNsOUh6d0FMN1hMRXN1djBPZzM5d2VGQUpMMEdTRGF5?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-05T14:00:47Z",
+        "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Barron's"
+            "name": "CNBC"
         },
-        "author": "George Glover",
-        "title": "Anthropic Stock Will Join the Nasdaq 100 Early\u2014and There\u2019s More Good News - Barron's",
-        "description": "Anthropic stock slips. Early inclusion in the tech-heavy index bodes well for the shares, even OpenAI\u2019s revenue woes spark a selloff.",
-        "url": "https://www.barrons.com/articles/anthropic-stock-nasdaq-100-1fed5592",
-        "urlToImage": "https://images.barrons.com/im-89519218/social",
-        "publishedAt": "2026-12-04T14:53:00Z",
-        "content": "OpenAI is trailing its internal fourth-quarter revenue targets, a report says. Shares of Microsoft, Oracle, and CoreWeave fell."
+        "author": "Kevin Williams",
+        "title": "AI notetakers are spreading at work. The legal risks are growing - CNBC",
+        "description": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+        "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561889-1796162279489-gettyimages-2263885726-dag01588copy2.jpeg?v=1796162298&w=1920&h=1080",
+        "publishedAt": "2026-12-05T14:00:01Z",
+        "content": "The problem of recording and transcribing an office call or meeting has been a vexing one over the years, and it's not just the clunky tools. The process of securing permission to record and navigati\u2026 [+9476 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Azhar Sukri",
+        "title": "Nvidia CEO Huang told House lawmakers he couldn\u2019t recall key details about Megaspeed, closed-hearing transcripts show - CNBC",
+        "description": "During his testimony, Huang told House lawmakers \"I do not recall\" nearly 140 times, and \"I don't know,\" more than 120 times, according to the transcript.",
+        "url": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108563686-1796314675161-gettyimages-2308091882-cs015049_8ab6yjj2.jpeg?v=1796314692&w=1920&h=1080",
+        "publishedAt": "2026-12-05T13:50:37Z",
+        "content": "Nvidia CEO Jensen Huang (C) arrives to appear before Congress for a hearing on Capitol Hill in Washington, DC on December 1, 2026. \r\nThe transcript of Nvidia CEO Jensen Huang's closed-door testimony \u2026 [+5822 chars]"
+    },
+    {
+        "source": {
+            "id": "wired",
+            "name": "Wired"
+        },
+        "author": "Lily Hay Newman",
+        "title": "Vagueposting Is Fueling Encryption Panic - WIRED",
+        "description": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you\u2019d be forgiven for freaking out about rumors that encryption is broken (it\u2019s not).",
+        "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+        "urlToImage": "https://media.wired.com/photos/6b13160fca0103b386d88fa8/191:100/w_1280,c_limit/Kernel-Panic-Bad-Messaging-AI-Panic-Security.jpg",
+        "publishedAt": "2026-12-05T13:00:00Z",
+        "content": "Welcome to Kernel Panic,a weekly newsletter by Lily Hay Newman and Matt Burgess from inside the new world of privacy and digital security. To receive this newsletter in your inbox each week, sign up \u2026 [+2611 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "TechSpot"
+        },
+        "author": "Zo Ahmed",
+        "title": "Families who can't sleep near a New Jersey data center are now suing Microsoft - TechSpot",
+        "description": "Homeowners Jason Hernandez, Amber Ayrer, and Sharon Freeman filed the proposed class action in federal court on Wednesday. Two earlier noise suits only went after campus owner...",
+        "url": "https://www.techspot.com/news/114837-families-who-cant-sleep-near-new-jersey-data.html",
+        "urlToImage": "https://www.techspot.com/images2/news/bigimage/2026/12/2026-12-04-image-27.jpg",
+        "publishedAt": "2026-12-05T12:36:00Z",
+        "content": "A hot potato: Microsoft doesn't own or run the AI data center in Vineland, New Jersey, but it is paying more than $17 billion for the computing power coming out of it. So when its neighbors filed the\u2026 [+2513 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Food & Wine"
+        },
+        "author": "https://www.facebook.com/foodandwine",
+        "title": "Why Most THC Drinks Could Disappear From Store Shelves After December 11 - Food & Wine",
+        "description": "A federal hemp ban set to take effect December 11 could wipe out most THC drinks nationwide. As consumers stock up on their favorite THC seltzers and retailers clear inventory, cannabis beverage makers are pushing for legislative reform and exploring ways to \u2026",
+        "url": "https://www.foodandwine.com/december-11-thc-drinks-ban-12338166",
+        "urlToImage": "https://www.foodandwine.com/thmb/Q1ksQyELdZCa6t60Qd_c9Tmef6c=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/THC-Drink-Prohibition-Campaigns-FT-DGTL1226-1478f59a3cf641148a6a08218401e168.jpg",
+        "publishedAt": "2026-12-05T12:30:00Z",
+        "content": "As the clock struck midnight on January 17, 1920, bartenders somberly issued a last call for alcohol that would resound across 13 dry years. Meanwhile, Prohibitionist supporters held booze funerals f\u2026 [+9185 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Louis Juricic",
-        "title": "Freedom Holding shares plunge as SEC charges company and CEO with fraud - Yahoo Finance",
-        "description": "Investing.com -- Shares of Freedom Holding Corp. (NASDAQ: FRHC) plunged 40% on Friday after the Securities and Exchange Commission charged the company and CE...",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/freedom-holding-shares-plunge-sec-142235895.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-        "publishedAt": "2026-12-04T14:22:35Z",
-        "content": "Investing.com -- Shares of Freedom Holding Corp. (NASDAQ: FRHC) plunged 40% on Friday after the Securities and Exchange Commission charged the company and CEO Timur Turlov with fraud, alleging they m\u2026 [+2879 chars]"
+        "author": "Jared Blikre",
+        "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40% - Yahoo Finance",
+        "description": "Traders see the biggest risk to Huang's job in early 2027, when a new Democratic Congress takes over.",
+        "url": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/b5a6b3f0061c23b2e12c4fe791e6ca97941287d31f7073bdbd39a4259303e474/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F16fddeae-2908-4b83-a5d3-0b4c1e051e1d",
+        "publishedAt": "2026-12-05T12:27:45Z",
+        "content": "Nvidia (NVDA) added nearly $1 trillion in market value the day Jensen Huang returned as CEO. Wall Street has since erased about two-thirds of it, and prediction-market bettors now give about a 40% ch\u2026 [+3253 chars]"
+    },
+    {
+        "source": {
+            "id": "axios",
+            "name": "Axios"
+        },
+        "author": "Ben Berkowitz",
+        "title": "Crypto collapse wipes out $200 billion in a day - Axios",
+        "description": "It's being called one of the largest liquidation events in the history of cryptocurrencies.",
+        "url": "https://www.axios.com/2026/12/05/bitcoin-crypto-liquidation-collapse-security",
+        "urlToImage": "https://images.axios.com/2NqbrYN6Ph-Bmlyq_uMmjQW341E=/0x0:1920x1080/1366x768/2026/12/05/1796472477801.jpg",
+        "publishedAt": "2026-12-05T12:23:07Z",
+        "content": "By the numbers: Global crypto market capitalization was $1.718 trillion as of 7 a.m. ET Saturday, per CoinGecko data. \r\n<ul><li>That represented a loss of $203 billion in 24 hours, more than $420 bil\u2026 [+1615 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Marijuana Moment"
+            "name": "Financial Times"
         },
-        "author": "Tom Angell",
-        "title": "Bipartisan Senators Revise Hemp Bill With New Regulations As Federal Ban Deadline Looms - Marijuana Moment",
-        "description": "A bipartisan pair of senators has significantly rewritten their recently introduced bill to call off the federal ban on hemp THC products that is scheduled to take effect next week and replace it with a new system of regulations as the deadline to include the\u2026",
-        "url": "https://www.marijuanamoment.net/bipartisan-senators-revise-hemp-bill-with-new-regulations-as-federal-ban-deadline-looms/",
-        "urlToImage": "https://www.marijuanamoment.net/wp-content/uploads/2025/07/hemp-plant-3661210_1920.webp",
-        "publishedAt": "2026-12-04T14:04:50Z",
-        "content": "A bipartisan pair of senators has significantly rewritten their recently introduced bill to call off the federal ban on hemp THC products that is scheduled to take effect next week and replace it wit\u2026 [+7329 chars]"
+        "author": null,
+        "title": "\u2018Warren Buffett\u2019s town\u2019: Omaha grieves for its local hero - Financial Times",
+        "description": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+        "url": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6\\\\u003d1",
+        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Ffcc55042-8cc8-4f72-822a-4dd0daa12bec.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "publishedAt": "2026-12-05T12:00:09Z",
+        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Jonathan Vanian",
+        "title": "Jensen Huang\u2019s drubbing in Washington has open-source AI developers on edge - CNBC",
+        "description": "Nvidia's Jensen Huang has been a champion of open-source AI. His scandal has the community concerned about the technology's future.",
+        "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108562568-1796226695108-gettyimages-2307304933-AFP_D9AC9GH.jpeg?v=1796226722&w=1920&h=1080",
+        "publishedAt": "2026-12-05T12:00:01Z",
+        "content": "Nvidia CEO Jensen Huang attends Nvidia's GTC developer conference at the Ronald Reagan Building and International Trade Center in Washington, DC, on December 2, 2026. \r\nAs Nvidia CEO Jensen Huang end\u2026 [+8983 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Sophia Compton",
+        "title": "Edmunds names its top-rated vehicles for 2027 \u2013 see which models won - Fox Business",
+        "description": "Find out which models won Edmunds' 2027 Top Rated Awards and made the 16-vehicle recommended list as car buyers balance sticker prices and everyday utility.",
+        "url": "https://www.foxbusiness.com/lifestyle/edmunds-names-its-top-rated-vehicles-2027-see-which-models-won",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/2027-ford-f-150-xlt.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-05T12:00:00Z",
+        "content": "Car-buying platform Edmunds unveiled its 2027 Top Rated Awards on Wednesday as consumers balance fuel savings, sticker prices and everyday utility.\r\nThe eighth annual awards divide passenger cars and\u2026 [+2651 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Arabella Bennett",
+        "title": "Economist warns homeowners of risky borrowing habit that could leave them in a financial bind - Fox Business",
+        "description": "Economist EJ Antoni warns that homeowners who treat their homes like a 'piggy bank' could face financial trouble if property values fall",
+        "url": "https://www.foxbusiness.com/media/economist-warns-homeowners-risky-borrowing-habit-could-leave-them-financial-bind",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/house-for-sale-us.png?ve=1&tl=1",
+        "publishedAt": "2026-12-05T12:00:00Z",
+        "content": "An economist is warning homeowners who routinely tap into their home equity for cash that they could find themselves in a financial bind if property values fall.\r\nHeritage Foundation chief economist \u2026 [+1725 chars]"
+    },
+    {
+        "source": {
+            "id": "fortune",
+            "name": "Fortune"
+        },
+        "author": "Sydney Lake",
+        "title": "Why the ultrawealthy borrow money they don't need: inside 'buy, borrow, die' - Fortune",
+        "description": "From Paris Hilton's mortgage to Larry Ellison's stock-backed loans, the ultrarich borrow to keep their money invested.",
+        "url": "https://fortune.com/2026/12/05/why-the-ultrawealthy-borrow-money-they-dont-need-inside-buy-borrow-die/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2259477779-e1796323014403.jpg?resize=1200,600",
+        "publishedAt": "2026-12-05T11:38:00Z",
+        "content": "At face value, Paris Hilton didnt really need a mortgage to buy Mark Wahlbergs former $63 million Beverly Hills estatebut she did anyway. The hotel heiress-turned-entrepreneur, who has an estimated n\u2026 [+5997 chars]"
+    },
+    {
+        "source": {
+            "id": "cnn",
+            "name": "CNN"
+        },
+        "author": "Elisabeth Buchwald",
+        "title": "Americans are already buying less food, yet grocery bills could go up anyways - CNN",
+        "description": "Consumers are getting more and more tapped out. And although companies say they want to avoid raising prices, some warn that they might not have a choice.",
+        "url": "https://www.cnn.com/2026/12/05/business/grocery-prices-food-companies",
+        "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-2291384261.jpg?c=16x9&q=w_800,c_fill",
+        "publishedAt": "2026-12-05T11:00:15Z",
+        "content": "Consumers are getting more and more tapped out. And although companies say they want to avoid raising prices,some warn that they might not have a choice.\r\nHigher oil prices rippled through the econom\u2026 [+6128 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "cleveland.com"
+        },
+        "author": "Cleveland.com",
+        "title": "National pizza brand shutters more restaurants, has now closed at least 72 locations since 2024 - Cleveland.com",
+        "description": null,
+        "url": "https://www.cleveland.com/news/2026/12/national-pizza-brand-shutters-more-restaurants-has-now-closed-at-least-72-locations-since-2024.html",
+        "urlToImage": null,
+        "publishedAt": "2026-12-05T11:00:00Z",
+        "content": null
     }
 ]
