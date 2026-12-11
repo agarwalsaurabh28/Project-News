@@ -1,224 +1,211 @@
 [
     {
         "source": {
+            "id": "al-jazeera-english",
+            "name": "Al Jazeera English"
+        },
+        "author": "John Power",
+        "title": "Nvidia cuts Jensen Huang\u2019s pay to $1, warns of \u2018material\u2019 penalties risk - Al Jazeera",
+        "description": "Chip giant releases latest quarterly earnings after missing deadline over \u2018weaknesses\u2019 in internal controls.",
+        "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk",
+        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20250226__2202155092__v1__MidRes__NvidiaPostsQuarterlyEarnings-1796861613.jpg?resize=1200%2C675",
+        "publishedAt": "2026-12-10T05:26:15Z",
+        "content": "Nvidia has revealed that it slashed CEO Jensen Huangs salary to $1 after his reinstatement and acknowledged that it is reasonably possible it will face penalties for violating United States export co\u2026 [+3997 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "The Washington Post",
+        "title": "Unemployment sites in more than a dozen states hit by major cyberattacks - The Washington Post",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdW85akE2OGNNcGpfcVRzVmtURmk3R1c0RFg3ZVVIZ190YUtZMXp1OGE2OFU5dVoyVGtHNUowQUNMNW40OG1ISy1ja3dmR1NlUXNCSnJkM3VFTTVhdVpWamtycVgwRmVhNXYyTWFKbGhDeUMxRTNjMXpLVjc2d0JqN3hrWGZnbW5MdEw3SkY0cGJzTXZtNXNTZjZmUVZJS1B6T1RpazJyU1poTVIwdEo3Z1A5UV9OZVU?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-10T04:46:00Z",
+        "content": null
+    },
+    {
+        "source": {
             "id": null,
-            "name": "BBC News"
+            "name": "Fox Business"
+        },
+        "author": "Michael Sinkewicz",
+        "title": "Lucky Illinois lottery player lands massive $783 million Mega Millions jackpot - Fox Business",
+        "description": "A Mega Millions ticket sold at Casey's General Store in Wood River, Illinois, won Tuesday's $783 million jackpot, the game's 11th largest in history.",
+        "url": "https://www.foxbusiness.com/lifestyle/lucky-illinois-lottery-player-lands-massive-783-million-mega-millions-jackpot",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/mega-millions-lottery-tickets.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-10T01:55:00Z",
+        "content": "A lucky lottery player in Illinois will have a memorable holiday season after a ticket sold in the Land of Lincoln matched all six winning numbers in Tuesday's Mega Millions drawing for the $783 mill\u2026 [+2610 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Financial Times"
         },
         "author": null,
-        "title": "Anthropic restricts new Claude AI models over hacking fears - BBC",
-        "description": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg",
-        "publishedAt": "2026-12-09T01:52:49Z",
-        "content": "AI capabilities are \"improving rapidly\" and the industry's safeguards need to keep pace, Sam McCandlish, Anthropic's chief architect, wrote on X."
+        "title": "Nscale halts construction of $45bn Anthropic data centre - Financial Times",
+        "description": "Pause comes as UK start-up races to secure financing for flagship project",
+        "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6\\\\u003d1",
+        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F2eab2a05-eb78-4c9d-bd4c-074a6b0ee951.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "publishedAt": "2026-12-10T01:44:48Z",
+        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
     },
     {
         "source": {
             "id": null,
-            "name": "New York Post"
+            "name": "MarketWatch"
         },
-        "author": "Daniel Farr",
-        "title": "In-N-Out issues terse attack on jury who awarded $21M to 20-year-old Californian - New York Post",
-        "description": "The California burger chain made clear it isn\u2019t accepting the verdict.",
-        "url": "https://nypost.com/2026/12/08/us-news/in-n-out-to-appeal-21-1m-jury-award-over-fired-teen-worker/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-z4vlyz6kk-1796773310006.jpg?quality=75&strip=all&1796755334&w=1200",
-        "publishedAt": "2026-12-09T00:41:00Z",
-        "content": "In-N-Out Burger is taking its fight over a $21.1 million jury award to court after a disabled former teen applicant accused the California burger giant of not hiring him because he needed a crutch.\r\n\u2026 [+3480 chars]"
+        "author": "Britney Nguyen",
+        "title": "Broadcom\u2019s stock rises as the chip maker expects revenue to double - MarketWatch",
+        "description": "Broadcom issued an upbeat forecast that comes on the heels of 245% growth in its AI chip revenue for the latest quarter",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb",
+        "urlToImage": "https://images.mktw.net/im-93154663/social",
+        "publishedAt": "2026-12-10T01:04:00Z",
+        "content": null
     },
     {
         "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
+            "id": "bloomberg",
+            "name": "Bloomberg"
         },
-        "author": "Josh Funk",
-        "title": "Unsecure landing gear on M\u00f6tley Cr\u00fce singer\u2019s jet went undetected before fatal crash, report says - AP News",
-        "description": "Federal investigators confirm a Learjet owned by M\u00f6tley Crue\u2019s frontman crashed in 2025 due to landing gear failure. The crash in Scottsdale, Arizona, killed the pilot and injured others. The National Transportation Safety Board found poor record-keeping like\u2026",
-        "url": "https://apnews.com/article/learjet-motley-crue-landing-gear-report-neil-ab48e10c9be8d9c9cf4a19b373880c2d",
-        "urlToImage": "https://dims.apnews.com/dims4/default/52c6dad/2147483647/strip/true/crop/4200x2800+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fac%2F27%2F61af204d8335bf101ae01dd2af5b%2F313a7c9736f645d58b96ec9f93347141",
-        "publishedAt": "2026-12-09T00:33:00Z",
-        "content": "A Learjet owned by M\u00f6tley Crues frontman crashed after touching down in 2025 because its landing gear collapsed and fell off, federal investigators confirmed Tuesday. The final report reveals that po\u2026 [+3244 chars]"
+        "author": "Anand Krishnamoorthy",
+        "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap - Bloomberg",
+        "description": "Stocks fluctuated as traders debated the implications of the Federal Reserve\u2019s interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes would undermine economic growth. Bonds rose.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9tKYZvU3IJk/v0/1200x800.jpg",
+        "publishedAt": "2026-12-10T00:34:00Z",
+        "content": "Stocks fluctuated as traders debated the implications of the Federal Reserves interest-rate outlook, weighing the prospect of bringing inflation under control against the risk that further hikes woul\u2026 [+408 chars]"
     },
     {
         "source": {
             "id": "nbc-news",
             "name": "NBC News"
         },
-        "author": "Steve Kopack",
-        "title": "The Federal Reserve is poised to hike interest rates for the second time this year - NBC News",
-        "description": "President Donald Trump wants a \u201cgiant\u201d interest rate cut from the Federal Reserve.",
-        "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367",
-        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261207-kevin-warsh-vl-431p-5a2946.jpg",
-        "publishedAt": "2026-12-09T00:00:00Z",
-        "content": "President Donald Trump wants a giant interest rate cut from the Federal Reserve. Odds are the central bank will disappoint him this week. \r\nWall Street thinks its all but certain about 95% certain, a\u2026 [+4445 chars]"
+        "author": "Raquel Coronell Uribe",
+        "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
+        "description": "The Federal Reserve raised rates Wednesday for the second time this year. The president had publicly lobbied for a \u201cgiant\u201d cut.",
+        "url": "https://www.nbcnews.com/politics/donald-trump/president-failed-pressure-campaign-federal-reserve-interest-rates-rcna613804",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261209-donald-trump-ww-1426-cb1cf3.jpg",
+        "publishedAt": "2026-12-10T00:14:00Z",
+        "content": "President Donald Trump on Wednesday lashed out at the Federal Reserve after it hiked interest rates in the face of repeated calls from the president to lower them.\r\nThe Federal Reserve is doing every\u2026 [+2855 chars]"
     },
     {
         "source": {
-            "id": null,
-            "name": "1011now"
+            "id": "the-washington-post",
+            "name": "The Washington Post"
         },
-        "author": "Darsha Dodge",
-        "title": "Nebraska retailer says hemp ban will cause her to close nine stores, lay off 36 employees - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-        "description": "One Nebraska hemp retailer says a federal change set to take effect Friday will force her to close multiple stores and lay off every worker at those locations, just before the holidays.",
-        "url": "https://www.1011now.com/2026/12/08/nebraska-retailer-says-hemp-ban-will-cause-her-close-nine-stores-lay-off-36-employees/",
-        "urlToImage": "https://gray-koln-prod.gtv-cdn.com/resizer/v2/CAA7E4OTT5CAZKOYN6CI4M4JWI.jpg?auth=541ac35fdf7b6eb7c99e7186fdbfc9de9ac3ef0ade1829e326d56c083943f216&width=1200&height=600&smart=true",
-        "publishedAt": "2026-12-08T23:23:00Z",
-        "content": "LINCOLN, Neb. (KOLN) One Nebraska hemp retailer says a federal change set to take effect Friday will force her to close multiple stores and lay off every worker at those locations, just before the ho\u2026 [+2172 chars]"
+        "author": "Shira Ovide, Miriam Waldvogel",
+        "title": "Nvidia says it may owe large fines as it reviews chip shipments in Taiwan - The Washington Post",
+        "description": "The company also raised the possibility it may have to revise past financial statements.",
+        "url": "https://www.washingtonpost.com/technology/2026/12/09/nvidia-says-it-may-owe-large-fines-it-reviews-chip-shipments-taiwan/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/QHMUL6H4V2NSPU7KSG3XCIAI6Q_size-normalized.jpg&w=1440",
+        "publishedAt": "2026-12-09T23:45:21Z",
+        "content": "Nvidia said for the first time Wednesday that its possible it could restate its past financial statements and that its reasonably possible that the company might owe large fines and penalties as it r\u2026 [+88 chars]"
     },
     {
         "source": {
-            "id": null,
-            "name": "OregonLive"
+            "id": "politico",
+            "name": "Politico"
         },
-        "author": "OregonLive.com",
-        "title": "Lululemon to eliminate 53 jobs, many in Portland, as it exits footwear business - OregonLive.com",
-        "description": null,
-        "url": "https://www.oregonlive.com/business/2026/12/lululemon-to-eliminate-53-jobs-many-in-portland-as-it-exits-footwear-business.html",
-        "urlToImage": null,
-        "publishedAt": "2026-12-08T23:19:00Z",
-        "content": null
+        "author": "Stefanie Bolzen",
+        "title": "\u2018A gun to our head\u2019: Dutch Minister warns Congress not to steamroll Europe on chip controls - Politico",
+        "description": "The Netherlands has launched a last-minute lobbying campaign against the MATCH Act, which threatens Dutch lithography specialist ASML",
+        "url": "https://www.politico.com/news/2026/12/09/a-gun-to-our-head-dutch-minister-warns-congress-not-to-steamroll-europe-on-chip-controls-01203209",
+        "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2F4e%2F14%2Fe2c0da1c4644a297ebda10062593%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2268045160",
+        "publishedAt": "2026-12-09T23:32:00Z",
+        "content": "Dutch Trade Minister Sjoerd Sjoerdsma is making a last-minute visit to Washington this week to urge U.S. lawmakers to have a dialogue with Europe before they finalize legislation tightening restricti\u2026 [+1432 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "Michael Wayland",
-        "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave - CNBC",
-        "description": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
-        "url": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108442717-1792602818533-gettyimages-2300741308-AFP_D3Z83CV.jpeg?v=1792612420&w=1920&h=1080",
-        "publishedAt": "2026-12-08T23:18:37Z",
-        "content": "DETROIT General Motors CEO and Chair Mary Barra on Tuesday downplayed the idea she could be retiring soon from the Detroit automaker.\r\nBarra said she hasn't given \"a tremendous amount of thought to\" \u2026 [+3173 chars]"
+        "author": "Matt Peterson",
+        "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue \u2014 or doing Trump any favors - CNBC",
+        "description": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+        "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108567597-1796845551789-gettyimages-2308470690-Federal_Reserve_Announces_Last_Interest_Rate_Decision_Of_2026.jpeg?v=1796858220&w=1920&h=1080",
+        "publishedAt": "2026-12-09T22:56:49Z",
+        "content": "A stock market sell-off won't stop Federal Reserve Chairman Kevin Warsh from raising interest rates if he thinks it is warranted. Neither will the president.\r\nThat was the subtext of Warsh's press co\u2026 [+4278 chars]"
     },
     {
         "source": {
-            "id": "techcrunch",
-            "name": "TechCrunch"
+            "id": null,
+            "name": "The Seattle Times"
         },
-        "author": "Julie Bort",
-        "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers - TechCrunch",
-        "description": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building dangerous models.",
-        "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-        "urlToImage": "https://techcrunch.com/wp-content/uploads/2017/07/gettyimages-644017462.jpg?resize=1200,907",
-        "publishedAt": "2026-12-08T23:06:51Z",
-        "content": "Microsoft on Tuesday said the time has come to regulate AI labs working on the most dangerous models. \r\n\u201cAI safety cant wait,\u201d Microsoft CEO Satya Nadella wrote in a post on X \u201cPlace legal limits on \u2026 [+3440 chars]"
+        "author": "Lauren Rosenblatt",
+        "title": "Boeing layoffs hit hundreds of WA workers - The Seattle Times",
+        "description": "The company said in November it planned to cut about 5% of its commercial workforce as it faced a slower production schedule than anticipated.",
+        "url": "https://www.seattletimes.com/business/boeing-aerospace/boeing-layoffs-hit-hundreds-of-wa-workers/",
+        "urlToImage": "https://images.seattletimes.com/wp-content/uploads/2026/12/12082026_tzr_tzr_171314.jpg?d=1200x630",
+        "publishedAt": "2026-12-09T22:18:50Z",
+        "content": "Details of Boeing\u2019s layoffs, which were announced last month, began to trickle in on Wednesday as notices went out to union workers.\r\nBoeings engineering and technicians union, the Society of Profess\u2026 [+4113 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Winnie Hsu, Yoolim Lee and Vlad Savov",
-        "title": "Cracks Emerge in Memory Supercycle After Threats to AI Demand - Yahoo Finance",
-        "description": "The AI-fueled memory supercycle that was supposed to extend into the next decade is starting to fray.",
-        "url": "https://finance.yahoo.com/technology/ai/articles/cracks-emerge-memory-supercycle-threats-223000366.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/dc1f91d334302a0bf2c1971f61823fc4c370e3c7042df8e449dca319a774636b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbloomberg_holding_pen_162%2F37fb68643b43da9d4e9d1b8f832e350c.jpg",
-        "publishedAt": "2026-12-08T22:30:00Z",
-        "content": "(Bloomberg) -- The AI-fueled memory supercycle that was supposed to extend into the next decade is starting to fray.\r\nMost Read from Bloomberg\r\nLast month, the contract price of a commodity chip used\u2026 [+5368 chars]"
+        "author": "Daniel Howley",
+        "title": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1 - Yahoo Finance",
+        "description": "Nvidia filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.",
+        "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/c74f7b631d200c6baec0d49de2e257affcea36777b3a5a9e15100dd39820793a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F27fe3d2a-e612-49e9-adb2-48421704d7be",
+        "publishedAt": "2026-12-09T22:05:05Z",
+        "content": "Nvidia (NVDA) filed its delayed third quarter 10-Q report with the Securities and Exchange Commission on Wednesday, days after missing its Friday deadline.\r\nAccording to the report, the company faces\u2026 [+2546 chars]"
     },
     {
         "source": {
-            "id": "politico",
-            "name": "Politico"
+            "id": null,
+            "name": "Investor's Business Daily"
         },
-        "author": "Oliver Ward",
-        "title": "Chinese vehicle ban hits rocks with key Senate holdout - Politico",
-        "description": "Sen. Rand Paul (R-Ky.) remains unsatisfied with the bill, dimming its prospects, despite entreaties from auto dealers in his state.",
-        "url": "https://www.politico.com/live-updates/2026/12/08/congress/bill-banning-chinese-cars-hits-rocks-01199483",
-        "urlToImage": "https://www.politico.com/dims4/default/cf05b7f/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F9e%2Fa1%2F5432a5db4dbba3e37ffe76eb3767%2Fu-s-congress-4-548.jpg",
-        "publishedAt": "2026-12-08T22:05:00Z",
-        "content": null
+        "author": null,
+        "title": "Stock Market Today: Nasdaq Reverses Higher As U.S. Shutdown Looms; Nvidia 10-Q On Watch - Investor's Business Daily",
+        "description": "Stock Market Today: Major indexes finish narrowly mixed after monetary policy comments by Fed Chair Kevin Warsh. Nvidia's 10-Q is due.",
+        "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock/",
+        "urlToImage": "https://www.investors.com/wp-content/uploads/2025/09/Stock-CapitolHill-afternoon-shut.jpg",
+        "publishedAt": "2026-12-09T21:40:00Z",
+        "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. \u2026 [+1064 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "Lim Hui Jie, Davis Giangiulio",
-        "title": "Stock futures slip as traders await Fed interest rate decision: Live updates - CNBC",
-        "description": "Traders looked ahead to the Federal Reserve's rate policy decision, due on Wednesday afternoon.",
-        "url": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108316787-1780584405108-gettyimages-2279812242-mms18712_aqiscxbg.jpeg?v=1780584477&w=1920&h=1080",
-        "publishedAt": "2026-12-08T21:35:31Z",
-        "content": "U.S. equity futures slipped on Tuesday night as traders look to what the Federal Reserve will do regarding interest rates in its last meeting for the year on Wednesday.\u00a0\r\nFutures tied to the Dow Jone\u2026 [+2197 chars]"
+        "author": "Jeff Cox",
+        "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect - CNBC",
+        "description": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+        "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108551000-1794578001883-gettyimages-2304341925-AFP_D7CL6MQ.jpeg?v=1794578045&w=1920&h=1080",
+        "publishedAt": "2026-12-09T21:38:45Z",
+        "content": "A key inflation report Thursday is likely to contain at least a little bit of good news even though the Federal Reserve remains a good distance from its goal on prices.\r\nThe Bureau of Labor Statistic\u2026 [+2890 chars]"
     },
     {
         "source": {
-            "id": "politico",
-            "name": "Politico"
+            "id": "business-insider",
+            "name": "Business Insider"
         },
-        "author": "Jordain Carney",
-        "title": "Stratton to the leadership table - Politico",
-        "description": "Live updates and analysis from POLITICO\u2019s Congress team.",
-        "url": "https://www.politico.com/live-updates/2026/12/08/congress/juliana-stratton-senate-leadership-01199443",
-        "urlToImage": "https://www.politico.com/dims4/default/18bb032/2147483647/resize/1200x/quality/90/?url=https%3A%2F%2Fstatic.politico.com%2F44%2Fae%2F595952e74a32a7a6262faf6ad408%2F2025-inside-congress-live-cms-shared-graphic-1.jpg",
-        "publishedAt": "2026-12-08T21:17:27Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Barron's"
-        },
-        "author": "Al Root",
-        "title": "Why Tesla Stock Could Drop to $300 Now That a SpaceX Deal Is Dead - Barron's",
-        "description": "Tesla shares face a difficult couple of weeks now that a potential merger with SpaceX won\u2019t happen anytime soon. One analyst says it\u2019s time to sell the stock.",
-        "url": "https://www.barrons.com/articles/tesla-stock-price-spacex-deal-0bdc1d6d",
-        "urlToImage": "https://images.barrons.com/im-70201123/social",
-        "publishedAt": "2026-12-08T21:10:00Z",
-        "content": "The chip design firm counts hyperscalers like Amazon, Google, Microsoft, and Meta among its customers."
-    },
-    {
-        "source": {
-            "id": "nbc-news",
-            "name": "NBC News"
-        },
-        "author": "Alexandra Meier",
-        "title": "Kodak brings back microfilm as organizations seek nondigital ways of record-keeping - NBC News",
-        "description": "Eastman Kodak is betting that the future of digital record-keeping may depend on the resurgence of a technology that is nearly a century old.",
-        "url": "https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564",
-        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261208-kodak-microfilm-vl-332p-241743.jpg",
-        "publishedAt": "2026-12-08T21:02:33Z",
-        "content": "Eastman Kodak is betting that the future of digital record-keeping may depend on the resurgence of a technology that is nearly a century old.\r\nThe Rochester, New York-based company announced Tuesday \u2026 [+2907 chars]"
+        "author": "Ashley Stewart",
+        "title": "Microsoft's big US job buyout deadline has arrived. Here's what we're hearing about who signed up. - Business Insider",
+        "description": "Microsoft offered buyouts to 60,000 employees earlier this year. Insiders suggest there may not be a huge number of employees signing up.",
+        "url": "https://www.businessinsider.com/microsoft-job-buyouts-early-signs-low-employee-acceptance-rates-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b19a3a2cc2b68f64e7320f0?width=1200&format=jpeg",
+        "publishedAt": "2026-12-09T21:31:00Z",
+        "content": "December 9 is the deadline for eligible US Microsoft\r\n employees to accept the buyout the company offered to around a quarter of its workforce. Discussions with Microsoft insiders suggest the number \u2026 [+2935 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Foxweather.com"
+            "name": "Yahoo Entertainment"
         },
-        "author": null,
-        "title": "Cars sent tumbling as torrential rain, flooding cause parking lot collapse at Atlanta apartment complex - FOX Weather",
-        "description": "Residents in Atlanta endured serious storms over the weekend as torrential rain and flooding caused a parking lot's pavement to collapse on Sunday.",
-        "url": "https://www.foxweather.com/weather-news/video-parking-lot-apartment-complex-atlanta-collapse-flooding",
-        "urlToImage": "https://images.foxweather.com/static.foxweather.com/www.foxweather.com/content/uploads/2026/12/1024/512/screenshot-2026-12-08-143344.png?ve=1&tl=1",
-        "publishedAt": "2026-12-08T20:31:00Z",
-        "content": "ATLANTA \u2013 Torrential rain and flooding caused a section of an Atlanta parking lot to collapse Sunday, sending several vehicles tumbling into the opening as powerful storms swept through Georgia over \u2026 [+1544 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Deadline"
-        },
-        "author": "Anthony D'Alessandro",
-        "title": "Skydance co-CEOs David Ellison, Ynon Kreiz Ding & Praise Warner Bros Slate - Deadline",
-        "description": "After throwing shade on the purchased Warner Bros theatrical slate during November's Q3 Skydance earnings call, co-CEOs David Ellison and Ynon Kreiz continued to be thankful, and not thankful at a UBS Global Media and Communications Conference in New York Cit\u2026",
-        "url": "http://deadline.com/2026/12/skydance-david-ellison-ynon-kreiz-warner-bros-slate-bomb-1237244431/",
-        "urlToImage": "https://deadline.com/wp-content/uploads/2026/10/skydance-david-ellison-ynon-Kreiz.jpg?w=1024",
-        "publishedAt": "2026-12-08T20:19:00Z",
-        "content": "After throwing shade on the purchased Warner Bros theatrical slate during November\u2019s Q3 Skydance earnings call, co-CEOs David Ellison and Ynon Kreiz continued to be thankful, and not thankful at a UB\u2026 [+4348 chars]"
-    },
-    {
-        "source": {
-            "id": "politico",
-            "name": "Politico"
-        },
-        "author": "Chris Marquette",
-        "title": "Democrats want to hear from Todd Blanche on Nvidia - Politico",
-        "description": "Senators poised to get gavels next year have their eyes on the attorney general.",
-        "url": "https://www.politico.com/news/2026/12/08/democrats-todd-blanche-nvidia-01199306",
-        "urlToImage": "https://www.politico.com/dims4/default/resize/1200/quality/90/format/jpg?url=https%3A%2F%2Fstatic.politico.com%2Fd0%2F5f%2Ff9ac7066445aaebc0b856e12f43e%2Fu-s-congress-23283.jpg",
-        "publishedAt": "2026-12-08T20:07:00Z",
-        "content": "Senate Democrats on tap to run key committees in the next Congress say Attorney General Todd Blanche needs to answer for whats motivating his full-throated endorsement of Nvidia including his comment\u2026 [+921 chars]"
+        "author": "Ines Ferr\u00e9",
+        "title": "Adobe stock sinks as 2027 revenue forecast disappoints - Yahoo Finance",
+        "description": "Adobe stock sank on Wednesday in after-hours trading as the software maker's 2027 revenue forecast came in below Wall Street estimates.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/adobe-to-report-quarterly-results-as-software-stock-lags-amid-ai-disruption-worries-211236418.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/1e793e7bdb7c74f15c959d29faab1fc99650e5a640bc31a002de40c38e6ca4ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-09%2F6e625c90-8fe8-11f0-a5cd-efdc81817234",
+        "publishedAt": "2026-12-09T21:20:48Z",
+        "content": "Adobe (ADBE) stock sank 7% in after-hours trading on Wednesday after the creative software company posted Q4 earnings results that beat top- and bottom-line expectations, but its revenue forecast for\u2026 [+1827 chars]"
     },
     {
         "source": {
@@ -226,24 +213,24 @@
             "name": "Ars Technica"
         },
         "author": "Ashley Belanger",
-        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time - Ars Technica",
-        "description": "NYT wants all Grok models trained on its articles destroyed.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg",
-        "publishedAt": "2026-12-08T19:22:29Z",
+        "title": "Unsealed texts show Alice Huang\u2019s alleged role in smuggling Nvidia chips to China - Ars Technica",
+        "description": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang\u2019s missteps.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/via-DOJ-Nvidia-chip-smuggling-charges-1152x648-1796848878.jpg",
+        "publishedAt": "2026-12-09T21:15:28Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "KOMO News"
+            "name": "Stocktwits.com"
         },
-        "author": "KOMO News Staff",
-        "title": "Alaska Airlines flight departing from Seattle struck by lightning during takeoff - KOMO",
-        "description": "Alaska Airlines Flight 442 returned to Seattle-Tacoma International Airport shortly after takeoff this morning after it appeared to be struck by lightning as strong storms moved through the area.",
-        "url": "https://komonews.com/news/local/alaska-airlines-flight-departing-from-seattle-struck-by-lightning-seattle-tacoma-international-airport-sea-tac-airplane-beoing-weather-storm-travel",
-        "urlToImage": "https://komonews.com/resources/media2/16x9/1280/1320/center/90/66799197-e05e-4eda-8e03-1817d14fe963-SEAtoRome_1.34.1.jpg",
-        "publishedAt": "2026-12-08T19:13:43Z",
-        "content": "SEATTLE An Alaska Airlines flight returned to Seattle-Tacoma International Airport shortly after takeoff Tuesday morning after it appeared to be struck by lightning as strong storms moved through the\u2026 [+676 chars]"
+        "author": "Anan Ashraf",
+        "title": "Rivian\u2019s D2 Robotaxi Tackles Forgotten Phones \u2014 A Pain Point Uber CEO Dara Khosrowshahi Raised On Tesla Robotaxi Plans - Yahoo Finance",
+        "description": "During the company\u2019s Autonomy & AI Day on Wednesday, Rivian CEO RJ Scaringe and Uber CEO Dara Khosrowshahi demonstrated interior cameras that scan seats and...",
+        "url": "https://stocktwits.com/news-articles/markets/equity/rivian-s-d2-robotaxi-tackles-forgotten-phones-a-pain-point-uber-ceo-dara-khosrowshahi-raised-on-tesla-robotaxi-plans/cN5k748R9D3",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/25b9c73191519cbc773ee07e290152a58ec9dfb74381c6fe0f0382109408ccd3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2Ff2dc1f52942232ee18e62d9b67296e0f",
+        "publishedAt": "2026-12-09T21:08:35Z",
+        "content": "<ul><li>If something is detected, the Uber app alerts the passenger to return to the vehicle, Scaringe said.\r\n</li><li>Uber's own 2026 Lost &amp; Found Index confirms the scale of the problem, report\u2026 [+4688 chars]"
     }
 ]
