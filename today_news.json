@@ -2,171 +2,15 @@
     {
         "source": {
             "id": null,
-            "name": "CNBC"
-        },
-        "author": "Tobias Burns",
-        "title": "Stock futures dip after Thursday\u2019s broad sell-off rocks major indexes: Live updates - CNBC",
-        "description": "The artificial intelligence trade came under pressure again on Thursday, with Nvidia losing more than 5%.",
-        "url": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108567662-1796846738699-gettyimages-2309056395-6k7a0889_tllbxhtt.jpeg?v=1796846774&w=1920&h=1080",
-        "publishedAt": "2026-12-11T03:29:00Z",
-        "content": "Futures dipped Thursday night after a sharp sell-off in stocks dragged the Dow Jones Industrial Average to its worst day since early November.\r\nS&amp;P 500 futures were down 0.16%, and Nasdaq-100 fut\u2026 [+2501 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Naureen S Malik, Brian Eckhouse",
-        "title": "Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit - Bloomberg",
-        "description": "The Texas power grid is delaying 18 artificial intelligence-related developments, potentially adding to worries about a slowdown in the buildout of data centers.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/texas-grid-postpones-18-ai-projects-in-abbott-mandated-audit",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iaxHSbMYnDKs/v0/1200x800.jpg",
-        "publishedAt": "2026-12-11T02:17:00Z",
-        "content": "The Texas power grid is delaying 18 artificial intelligence-related developments, potentially adding to worries about a slowdown in the buildout of data centers.\r\nThe Electric Reliability Council of \u2026 [+313 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Thomas Kutty Abraham",
-        "title": "Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap - Bloomberg",
-        "description": "Asian stocks slumped as mounting concerns over AI funding and prospects for further Federal Reserve tightening sparked a selloff in technology companies. Bonds rallied on haven demand.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivHCBO7iYVek/v0/1200x800.jpg",
-        "publishedAt": "2026-12-11T02:00:00Z",
-        "content": "Asian stocks slumped as mounting concerns over AI funding and prospects for further Federal Reserve tightening sparked a selloff in technology companies. Bonds rallied on haven demand.\r\nMSCI Inc.s As\u2026 [+332 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "CNBC",
-        "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs - CNBC",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcDRuOEYtOTlWNjRnczRLZHZTVmRjTk5vb2poUXhzRS1EWFZJeDc2aFFXbkV1cE1NNVpTeTZiWGJudXpsSUJrdFIzbDRZTE44ZHFIMy1PQ1BDNFg0Y21uSmhpcmtnQ2MxTkp4aDZEMnFnNzBYaVp2ZkhWRDRnZVFwMFk5QjNnQUVleVc2dkdfQlduRTVaNER1MXMwcnY5TWcwQlA3aEdnY2s4VHZNbDIyZmM4Z05XMFVRSk1mc0N1R0Fnb0t5YWxlRjF30gHPAUFVX3lxTE5jNXBUbnNkRWFGbHY3clJmcHdfai1zZWdtaldNcXM3d0wyYnFWV1NqNEpldlk5bFpOUGJySGdCc29iQ0RLejRwZTBIanlJZDdVV3M3cVBuQXg5czNyeTQtZnZhQXVVTjY0MDlvZTdWVU9ERHFEbm9tcWF0NFZ6SFBnZWtITlQ4QnNUcWNSUENnX3RjU2RRUGtuUUpYVHpjYTNJZEFyX2RlUW5oWGdpWHJjczdGYzV3d3hIQ3hVTWU2ZU1kalpXTEhMeGtSNGtsSQ?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-11T00:56:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "wired",
-            "name": "Wired"
-        },
-        "author": "Hugo Lowell",
-        "title": "Jensen Huang\u2019s Classified Testimony Enrages Members of House Intel Committee - WIRED",
-        "description": "\u201cThere are days in this job where you get sick to your stomach,\u201d said Republican Pat Fallon following the Nvidia CEO\u2019s closed-door testimony.",
-        "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-        "urlToImage": "https://media.wired.com/photos/6b1ae8862755cc884c21bab4/191:100/w_1280,c_limit/GettyImages-2307472245.jpg",
-        "publishedAt": "2026-12-10T23:21:00Z",
-        "content": "Top lawmakers on the House Intelligence Committee emerged from a closed-door hearing on Thursday furious at Nvidia CEO Jensen Huang, with one saying he couldnt tell if Huangs role in the scandal amou\u2026 [+3117 chars]"
-    },
-    {
-        "source": {
-            "id": "cnn",
-            "name": "CNN"
-        },
-        "author": "Alicia Wallace",
-        "title": "\u2018Overnight, you\u2019re a felon.\u2019 Federal hemp THC ban upends small businesses - CNN",
-        "description": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plant\u2019s compounds (cannabinoids).",
-        "url": "https://www.cnn.com/2026/12/10/economy/federal-hemp-thc-ban-small-businesses",
-        "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/gettyimages-1244656768.jpg?c=16x9&q=w_800,c_fill",
-        "publishedAt": "2026-12-10T23:10:03Z",
-        "content": "When hemp became legal in 2018, it opened the doors for a booming multibillion-dollar industry of beverages, gummies, salves and other products containing the plants compounds (cannabinoids).\r\nThat i\u2026 [+9932 chars]"
-    },
-    {
-        "source": {
-            "id": "cbs-news",
-            "name": "CBS News"
-        },
-        "author": "Aimee  Picchi",
-        "title": "New York City takes aim at how Amazon delivers your packages. Will other cities follow? - CBS News",
-        "description": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
-        "url": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
-        "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2022/10/06/5f5858ce-7d2e-4fc7-950d-3698ec746ee6/thumbnail/1200x630/7984f75ca7fb982a6f417a9acebcf228/hypatia-h-0ef6bfa230ec3fcbb64dd9dc0ef79102-h-0c664f5531da23753889c36b915f85ef.jpg",
-        "publishedAt": "2026-12-10T22:35:00Z",
-        "content": "A New York City bill that would require Amazon and other companies to directly employ delivery drivers rather than use outside contractors will head to a vote next week, and its labor union backers h\u2026 [+2124 chars]"
-    },
-    {
-        "source": {
-            "id": "fortune",
-            "name": "Fortune"
-        },
-        "author": "Sasha Rogelberg",
-        "title": "Colette Kress gets $20 million for 11 days as Nvidia CEO. Tim Teter gets $15 million more to stay - Fortune",
-        "description": "Kress took over for CEO Jensen Huang, who resigned from the company on Nov. 11, and was reinstated unanimously by the board less than two weeks later.",
-        "url": "https://fortune.com/2026/12/10/colette-kress-interim-ceo-compensation-tim-teter-stock-awards-retention/",
-        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/horizontal-colette-1920x1920-copy.jpg?resize=1200,600",
-        "publishedAt": "2026-12-10T22:27:00Z",
-        "content": "After less than two weeks as Nvidia interim CEO, Colette Kress was awarded more than double her previous annual compensation as the AI companys chief financial officer.Kress will receive a $250,000 s\u2026 [+3910 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Jennifer Schonberger",
-        "title": "Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy 'insane' - Yahoo Finance",
-        "description": "President Trump tore into the Federal Reserve for raising interest rates this week, blaming the central bank for Thursday's sharp sell-off on Wall Street.",
-        "url": "https://finance.yahoo.com/economy/article/trump-blames-fed-for-steep-stock-market-sell-off-calls-fed-interest-rate-policy-insane-221259420.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/8cf1c7d787686dd237312b70473b39234c82766c057ca0802c92e1c46eeb4ddc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fd9b97f24-877b-42e3-88fc-a9f99288e744",
-        "publishedAt": "2026-12-10T22:12:59Z",
-        "content": "President Trump tore into the Federal Reserve for raising interest rates this week, blaming the central bank for Thursday's sharp sell-off on Wall Street.\r\n\"The Federal Reserve Board just drove down \u2026 [+4081 chars]"
-    },
-    {
-        "source": {
-            "id": null,
             "name": "Fox Business"
         },
-        "author": "Sophia Compton",
-        "title": "Boeing to lay off hundreds of workers - Fox Business",
-        "description": "Notices went to nearly 500 workers as part of a broader 5% reduction in Boeing's commercial airplanes division, and affected staff will be paid through Feb. 12.",
-        "url": "https://www.foxbusiness.com/lifestyle/boeing-lay-off-hundreds-workers",
-        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/boeing-workers-737-max.jpg?ve=1&tl=1",
-        "publishedAt": "2026-12-10T22:05:00Z",
-        "content": "Boeing has reportedly issued layoff notices to nearly 500 workers, though the company says the job cuts will not impact its push to build more 737 Max jetliners.\r\nThe notices went to engineers, techn\u2026 [+2825 chars]"
-    },
-    {
-        "source": {
-            "id": "techcrunch",
-            "name": "TechCrunch"
-        },
-        "author": "Sarah Perez",
-        "title": "Rocket Money promised subscription savings. Now it\u2019s paying $27.5M to settle FTC claims - TechCrunch",
-        "description": "The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as 15 screens to cancel its own.",
-        "url": "https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/",
-        "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923",
-        "publishedAt": "2026-12-10T21:58:08Z",
-        "content": "Personal finance and budgeting app Rocket Money has agreed to pay $27.5 million to settle allegations from the U.S. Federal Trade Commission (FTC) and five states over deceptive claims and making its\u2026 [+3465 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "13abc Action News"
-        },
-        "author": "WTVG Staff",
-        "title": "EXTRA EXTRA: Toledo\u2019s nearly 200-year-old newspaper finds a buyer, will continue operating - WTVG",
-        "description": "Just weeks before Toledo\u2019s newspaper was slated to end publication, its ownership group has struck a deal with a buyer, according to the Toledo Blade.",
-        "url": "https://www.13abc.com/2026/12/10/extra-extra-toledos-nearly-200-year-old-newspaper-finds-buyer-will-continue-publishing/",
-        "urlToImage": "https://gray-wtvg-prod.gtv-cdn.com/resizer/v2/YP3AVK32KFEWVGEWMJZSC7PIJQ.png?auth=591c05d4ba284e975ef05d08019e6edd18fe689e8e08e6cd9053adc98a4d9d8e&width=1200&height=600&smart=true",
-        "publishedAt": "2026-12-10T21:24:00Z",
-        "content": "TOLEDO, Ohio (WTVG) - Just weeks before Toledos newspaper was slated to end publication, its ownership group has struck a deal with a buyer, according to the Toledo Blade.\r\nThe Blade reports its pare\u2026 [+1402 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Investor's Business Daily"
-        },
-        "author": null,
-        "title": "Nvidia Stock Falls Anew After Disclosure Of Risks - Investor's Business Daily",
-        "description": "Nvidia stock remains in the doghouse despite the filing of a delayed financial report that made no changes to its Q3 numbers.",
-        "url": "https://www.investors.com/news/technology/nvidia-stock-falls-anew-after-disclosure-of-risks/",
-        "urlToImage": "https://www.investors.com/wp-content/uploads/2026/12/stock-Nvidia-CEO-Jensen-Huang-panel-company.jpg",
-        "publishedAt": "2026-12-10T21:22:00Z",
-        "content": "Information in Investors Business Daily is for informational and educational purposes only and should not be construed as an offer, recommendation, solicitation, or rating to buy or sell securities. \u2026 [+1064 chars]"
+        "author": "Landon Mion",
+        "title": "More than 31 million Nutribullet blenders recalled for burn, cut risks - Fox Business",
+        "description": "More than 31 million Nutribullet blenders were recalled over burn and laceration hazards and more than 330 reported injuries since 2012, regulators say.",
+        "url": "https://www.foxbusiness.com/economy/more-31-million-nutribullet-blenders-recalled-burn-cut-risks",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/nutribullet-blender-recall.png?ve=1&tl=1",
+        "publishedAt": "2026-12-12T01:17:39Z",
+        "content": "More than 31 million Nutribullet personal blenders are facing a recall in the U.S. over potential burn and laceration hazards, according to federal regulators.\r\nCapital Brands' recall affects about 3\u2026 [+2546 chars]"
     },
     {
         "source": {
@@ -174,11 +18,63 @@
             "name": "The Wall Street Journal"
         },
         "author": "WSJ",
-        "title": "Nscale\u2019s Data-Center Pause Sparks AI Selloff - WSJ",
+        "title": "Exclusive | Tech Outage Disrupts Affordable Care Act Sign-Ups in Nine States - WSJ",
         "description": null,
-        "url": "https://www.wsj.com/finance/stocks/nscales-data-center-pause-sparks-ai-selloff-f60cd0c3",
+        "url": "https://www.wsj.com/health/healthcare/tech-outage-disrupts-affordable-care-act-sign-ups-in-nine-states-b0ec0b1e",
         "urlToImage": null,
-        "publishedAt": "2026-12-10T21:21:00Z",
+        "publishedAt": "2026-12-12T00:08:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "usa-today",
+            "name": "USA Today"
+        },
+        "author": "Keith Laing",
+        "title": "Chinese car ban hits a snag. Mercedes-Benz is at the center of it - USA Today",
+        "description": "Sen. Rand Paul is blocking quick passage of a Chinese car ban over provisions that could eventually affect Mercedes-Benz sales in the U.S.",
+        "url": "https://www.usatoday.com/story/cars/news/2026/12/11/chinese-car-ban-senate-rand-paul-mercedes/93194055007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/05/27/USAT/90276257007-1338836836.jpg?crop=4999,2812,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-11T23:32:00Z",
+        "content": "<ul><li>A bipartisan bill to ban the sale of Chinese-made cars has stalled in the Senate due to an objection from Sen. Rand Paul.</li><li>Paul objects to a provision that could ban Mercedes-Benz sale\u2026 [+6847 chars]"
+    },
+    {
+        "source": {
+            "id": "the-wall-street-journal",
+            "name": "The Wall Street Journal"
+        },
+        "author": "WSJ",
+        "title": "Exclusive | OpenAI Financials Show Just How Much It Has Riding on New Model Launches - WSJ",
+        "description": null,
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T23:30:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "the-hill",
+            "name": "The Hill"
+        },
+        "author": "Max Rego",
+        "title": "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019 - The Hill",
+        "description": "Christopher Waller, a member of the Federal Reserve board of governors, said Friday he read and deleted a message from President Trump in which the president urged central bank officials to cut interest rates. During an interview at an Atlantic Council forum \u2026",
+        "url": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
+        "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2023/09/wallerchristopher_AP.jpeg?w=1280",
+        "publishedAt": "2026-12-11T22:55:00Z",
+        "content": "Skip to content\r\nChristopher Waller, a member of the Federal Reserve board of governors, said Friday he read and deleted a message from President Trump in which the president urged central bank offic\u2026 [+2081 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "MarketWatch"
+        },
+        "author": "MarketWatch",
+        "title": "Stock Market News Dec. 11, 2026: Nasdaq bounces 1% as major indexes clinch another weekly loss - MarketWatch",
+        "description": null,
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T22:53:00Z",
         "content": null
     },
     {
@@ -186,13 +82,26 @@
             "id": null,
             "name": "CNBC"
         },
-        "author": "Michael Wayland",
-        "title": "Michigan auto industry under pressure from China, Southern states - CNBC",
-        "description": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
-        "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108306590-1778705168667-gettyimages-2256139835-imgl6299_rolgkcn9.jpeg?v=1778705294&w=1920&h=1080",
-        "publishedAt": "2026-12-10T21:00:01Z",
-        "content": "DETROIT Michigan's automotive industry needs a tune-up to better defend itself against increased competition, declining investments and lower vehicle production in the state.\r\nThat's according to a n\u2026 [+2176 chars]"
+        "author": "Kif Leswing",
+        "title": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens - CNBC",
+        "description": "Nvidia\u2019s delayed quarterly filing has renewed scrutiny of President Donald Trump\u2019s role in Jensen Huang\u2019s return as CEO.",
+        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108568469-1796927729133-US-POLITICS-CONGRESS-NVIDIA-HUANG-2308599899-Getty.jpg?v=1796927818&w=1920&h=1080",
+        "publishedAt": "2026-12-11T22:28:16Z",
+        "content": "Nvidia President and CEO Jensen Huang is escorted by US Capitol Police officers as he arrives at the US Capitol for a closed-door, classified hearing with the House Permanent Select Committee on Inte\u2026 [+5403 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Annika Kim Constantino",
+        "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity - CNBC",
+        "description": "The agency first cleared Foundayo for weight management in April.",
+        "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&w=1920&h=1080",
+        "publishedAt": "2026-12-11T21:43:06Z",
+        "content": "The Food and Drug Administration on Friday approved Eli Lilly's GLP-1 pill, Foundayo, for Type 2 diabetes a move that will expand the drug's reach in the U.S. \r\nThe agency first cleared Foundayo for \u2026 [+2755 chars]"
     },
     {
         "source": {
@@ -200,63 +109,141 @@
             "name": "CBS News"
         },
         "author": "Megan  Cerullo",
-        "title": "AI is hurting the U.S. economy by taking over thousands of entry-level jobs, new analysis finds - CBS News",
-        "description": "For every two entry-level jobs lost in AI-exposed fields, roughly one additional job is lost in other sectors, according to economic forecaster Implan.",
-        "url": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
-        "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/10/a75d9da0-2629-44b1-89a8-c3e8a0e169a9/thumbnail/1200x630/010b259f991395599188dcaed470a119/gettyimages-2164743441.jpg",
-        "publishedAt": "2026-12-10T20:58:42Z",
-        "content": "Artificial intelligence could hurt the U.S. economy by making it harder for people fresh out of college to find a job, according to a new analysis.\u00a0\r\nAI's growing capacity to perform routine office t\u2026 [+3220 chars]"
+        "title": "Principal Financial 401(k)s remain inaccessible for 9th straight day. Some customers are suing. - CBS News",
+        "description": "Customers have been locked out of their 401(k)s since Dec. 2 amid suspicious activity, with some alleging it has cost them financially.",
+        "url": "https://www.cbsnews.com/news/principal-financial-outage-lawsuit-401k-locked-out/",
+        "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/11/69c739c8-b547-40ae-85ed-e4bccd461b68/thumbnail/1200x630/daff4209fd2dc7c2e7553692400b8c77/gettyimages-2278533438.jpg",
+        "publishedAt": "2026-12-11T21:35:00Z",
+        "content": "Millions of Americans with retirement accounts at Principal Financial Group are fretting over the security of their savings as an outage\u00a0remains unresolved for a ninth consecutive day, locking them o\u2026 [+3437 chars]"
     },
     {
         "source": {
-            "id": "fortune",
-            "name": "Fortune"
+            "id": "business-insider",
+            "name": "Business Insider"
         },
-        "author": "Sebastian Herrera",
-        "title": "\u2018Living on borrowed time\u2019: Microsoft President Brad Smith says an AI accident could hit critical infrastructure within 60 days - Fortune",
-        "description": "In an interview, Smith doubled down on a white paper Microsoft released this week, which warns that AI is spinning out of control faster than humans can rein it in.",
-        "url": "https://fortune.com/2026/12/10/microsoft-brad-smith-interview-ai-safety-accident-risk/",
-        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308306938-e1796928825715.jpg?resize=1200,600",
-        "publishedAt": "2026-12-10T20:29:00Z",
-        "content": "Microsoft president Brad Smith, one of the companys top executives and its most important policy chief, said AI is posing imminent risks, with accidents to critical infrastructure possible in the nex\u2026 [+6135 chars]"
+        "author": "Geoff Weiss",
+        "title": "Nvidia is giving newer hires extra stock after its shares plunged - Business Insider",
+        "description": "Amid probes into CEO Jensen Huang, Nvidia is giving new hire stock grants, highlighting how it's using equity awards to retain talent.",
+        "url": "https://www.businessinsider.com/nvidia-gives-newer-hires-extra-stock-jensen-huang-probe-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b1c457ab54e5809c74e122d?width=1200&format=jpeg",
+        "publishedAt": "2026-12-11T21:29:00Z",
+        "content": "Nvidia is doling out additional stock grants to newer employees\u00a0as it continues to weather a scandal that has\u00a0pummeled its\u00a0shares.\r\nThe chip giant is giving out new hire make-up grants stock awards t\u2026 [+2526 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Ye Xie, Vildana Hajric",
+        "title": "Wall Street\u2019s Great Money Machine Cracks as Fed Turns the Screws - Bloomberg",
+        "description": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-11/wall-street-s-great-money-machine-cracks-as-fed-turns-the-screws",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isqk1SVrxvJo/v0/1200x800.jpg",
+        "publishedAt": "2026-12-11T21:12:01Z",
+        "content": "The exuberance that carried Wall Street through much of 2026 is giving way to something darker.\r\nTrillions of dollars in stock-market wealth have evaporated as doubts about the returns on the artific\u2026 [+193 chars]"
+    },
+    {
+        "source": {
+            "id": "techcrunch",
+            "name": "TechCrunch"
+        },
+        "author": "Tim De Chant",
+        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? - TechCrunch",
+        "description": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+        "urlToImage": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+        "publishedAt": "2026-12-11T20:57:05Z",
+        "content": "Good walls make good neighbors, the saying goes. Does it also hold for data centers?\r\nSpaceX plans to build a six-story wall around the Southaven, Mississippi, power plant that feeds its Colossus dat\u2026 [+2106 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "The Cut"
+            "name": "Futurism"
         },
-        "author": "Olivia Craighead",
-        "title": "Mark Zuckerberg and Priscilla Chan Are Having a Fourth Baby - The Cut",
-        "description": "Mark Zuckerberg and Priscilla Chan are having another baby. The Meta CEO and the doctor are already parents to three daughters.",
-        "url": "http://www.thecut.com/article/mark-zuckerberg-priscilla-chan-having-fourth-baby.html",
-        "urlToImage": "https://pyxis.nymag.com/v1/imgs/0ad/930/1e9e41f49257094730c74df0cc3bf0d74b-zuckerberg-and-priscilla-chan.1x.rsocial.w1200.jpg",
-        "publishedAt": "2026-12-10T20:19:46Z",
-        "content": "Mark Zuckerberg announced on Thursday that his wife, Priscilla Chan, is pregnant with their fourth child. Zuckerberg shared the news on Instagram (where else?), posting a selfie of him and Chan smili\u2026 [+1342 chars]"
+        "author": "Frank Landymore",
+        "title": "Dario Amodei Says He Consults With His Horse to Make Important Decisions for Anthropic - Futurism",
+        "description": "Anthropic CEO Dario Amodei revealed that one of his trusted advisers is his horse at his Italy vacation home, Calypso.",
+        "url": "https://futurism.com/artificial-intelligence/dario-amodei-horse-advice",
+        "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/dario-amodei-consults-horse.jpg?w=1200",
+        "publishedAt": "2026-12-11T20:57:00Z",
+        "content": "Can\u2019t-miss innovations from the bleeding edge of science and tech\r\nAnthropic CEO Dario Amodei, the man constantly pontificating about how the AI he\u2019s building could destroy us all, has a secret advis\u2026 [+2720 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Electrek"
+            "name": "WHAS11.com"
         },
-        "author": "Jameson Dow",
-        "title": "House passes bill to make cars more expensive, hasten US auto\u2019s demise - Electrek",
-        "description": "The House moved to ban cars from China because we have failed miserably to keep up on EVs. This will harm US consumers and manufacturing.",
-        "url": "http://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise/",
-        "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2024/04/Capitol_Building_Full_View-public-domain-e1713472940371.jpg?quality=82&strip=all&resize=1200,628",
-        "publishedAt": "2026-12-10T19:28:00Z",
-        "content": "The US House of Representatives has passed a bill that would ban Chinese autos from even entering the US for the next 15 years, the latest sign of Americas absolute surrender of the global US auto in\u2026 [+10656 chars]"
+        "author": "WHAS11",
+        "title": "Beshear signs executive order negating federal hemp ban for state of Kentucky - WHAS11",
+        "description": null,
+        "url": "https://www.whas11.com/article/news/politics/beshear-signs-executive-order-negating-federal-hemp-ban-for-state-of-kentucky/417-284855e3-2eeb-45c2-b8b1-f27bddc41551",
+        "urlToImage": null,
+        "publishedAt": "2026-12-11T20:54:00Z",
+        "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "404media.co"
+            "name": "New York Post"
         },
-        "author": "Samantha Cole",
-        "title": "The Horsemen of the Attention Economy Apocalypse Want You Hooked on an Endless AI Slop Scroll - 404 Media",
-        "description": "Perfect's 'Intelligent Media' an infinite scroll of personalized AI content that changes while you watch and react to it, is a walled garden for your own mind.",
-        "url": "https://www.404media.co/perfect-intelligent-media/",
-        "urlToImage": "https://storage.ghost.io/c/0f/76/0f76b548-bc58-4f25-abc3-3f5ebca07da4/content/images/size/w1200/2026/12/perfect-ai.png",
-        "publishedAt": "2026-12-10T18:28:17Z",
-        "content": "Earlier this week, a startup called Perfect announced its flagship offering, an infinite scrolling platform called Intelligent Media.\u00a0\r\nIn the products announcement video\r\n, a finger flicks past vide\u2026 [+5619 chars]"
+        "author": "Martha Brennan",
+        "title": "Iconic fast-food chain to abandon California headquarters, 100 stores face imminent closure - New York Post",
+        "description": "Around 100 burger and taco shops could shut as one SoCal company deals with over a billion dollars of debt.",
+        "url": "https://nypost.com/2026/12/11/business/jack-in-the-box-ditching-san-diego-headquarters/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-pnola0u38-1797025631869.jpg?quality=75&strip=all&1797007770&w=1200",
+        "publishedAt": "2026-12-11T20:42:00Z",
+        "content": "Catch you on the flip side.\r\nIt seems that San Diegos beach-bum vibe can grow old on anyone, even Jack in the Box.\r\nThe classic California fast-food chain will move its corporate headquarters from Sa\u2026 [+3353 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Gothamist"
+        },
+        "author": "https://gothamist.com/staff/stephen-nessen",
+        "title": "We hardly knew Z: MTA announces big changes to J train service - Gothamist",
+        "description": "The Z train will be retired entirely, and the J express is being eliminated, joining the 9 train in the great trainyard in the sky.",
+        "url": "https://gothamist.com/news/we-hardly-knew-z-mta-announces-big-changes-to-j-train-service",
+        "urlToImage": "https://api-prod.gothamist.com/images/362852/fill-1200x650|format-webp|webpquality-85/",
+        "publishedAt": "2026-12-11T19:53:00Z",
+        "content": "J train riders had better start getting their steps in theyll soon be doing their own version of the G train shuffle.\r\nStarting next spring, the MTA will begin running some shorter J trains at night \u2026 [+3432 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Newser"
+        },
+        "author": "John Johnson",
+        "title": "Maryland Declares Emergency in Cyber Attack - Newser",
+        "description": "Governor makes move after state's unemployment portal was hit",
+        "url": "https://www.newser.com/story/401539/maryland-declares-emergency-in-cyber-attack.html",
+        "urlToImage": "https://cdn.newser.com/image/1729972-12-20261211140632.jpeg",
+        "publishedAt": "2026-12-11T19:52:00Z",
+        "content": "Moore's order puts the Maryland Department of Emergency Management in charge of a \"whole-of-government\" response, directs the state IT department to lead the technical fix, and activates the Maryland\u2026 [+269 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Kim Lyons",
+        "title": "Cyberattacks knocked state payroll systems offline. Here's what we know so far. - Yahoo Tech",
+        "description": "Some state employees may see their paychecks delayed.",
+        "url": "https://tech.yahoo.com/cybersecurity/breaking-news/article/cyberattacks-knocked-state-payroll-systems-offline-heres-what-we-know-so-far-140221860.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/c802839210423cf7a4da4e9159269140fd75ff09e5e364fc07f33197c3a62c9e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcd1b8e3c-a7e4-4ad3-a14e-606dbac9af6d",
+        "publishedAt": "2026-12-11T19:40:25Z",
+        "content": "The federal government is investigating cyberattacks affecting state government payroll systems, which officials say could affect state workers' next paychecks.\r\nThe Associated Press also reported th\u2026 [+3456 chars]"
+    },
+    {
+        "source": {
+            "id": "cbs-news",
+            "name": "CBS News"
+        },
+        "author": "Mary  Cunningham",
+        "title": "5 reasons investors are freaking out about AI and fleeing stocks - CBS News",
+        "description": "\"It's truly like a perfect storm, like a Category Five hurricane,\" one noted Wall Street analyst said of this week's stock market turmoil.",
+        "url": "https://www.cbsnews.com/news/ai-data-center-financing-fears-fed-rates-nscale/",
+        "urlToImage": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/11/4f893cbd-949b-42a7-9ac5-91e1d8fc9cfc/thumbnail/1200x630/0be9f1476b81e7cae116e8f733405233/gettyimages-1978657912.jpg",
+        "publishedAt": "2026-12-11T19:28:00Z",
+        "content": "Another nosedive in stocks this week is reigniting fears that the AI and data center construction boom that has powered robust investor gains in recent years may be stalling.\u00a0\r\nThe sell-off, which ca\u2026 [+5264 chars]"
     }
 ]
