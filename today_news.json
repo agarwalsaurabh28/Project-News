@@ -2,248 +2,183 @@
     {
         "source": {
             "id": null,
-            "name": "The Boston Globe"
+            "name": "Motor1 "
+        },
+        "author": "Adrian Padeanu",
+        "title": "New Nissan Skyline Breaks Cover With GT-R Design Cues And Manual Gearbox - Motor1.com",
+        "description": "The next-gen Nissan Skyline has officially arrived. The new sports sedan features a traditional rear-wheel-drive layout, a manual gearbox, and a twin-turbo V6.",
+        "url": "https://www.motor1.com/news/818677/2027-nissan-skyline-details-photos/",
+        "urlToImage": "https://cdn.motor1.com/images/mgl/ojE2ME/s1/2027-nissan-skyline.jpg",
+        "publishedAt": "2026-12-14T08:17:00Z",
+        "content": "After a long teaser campaign, the new Skyline has officially arrived. No, its not a GT-R, although Nissan took inspiration from the iconic sports car when designing the headlights and taillights of i\u2026 [+4221 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Stocktwits.com"
+        },
+        "author": "Yuvraj Malik",
+        "title": "Oracle, Micron Results, Anthropic IPO Lockup Expiry To Keep Tech Investors Busy As Holidays Approach - Yahoo Finance",
+        "description": "The quarterly reports will offer more clues about the AI market trends.",
+        "url": "https://stocktwits.com/news-articles/markets/equity/oracle-micron-results-anthropic-ipo-lockup-expiry-to-keep-tech-investors-busy-as-holidays-approach/cN5vnZfR9C8",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/85012ebc3ac17506509024a3437d11c008556ead23f2edae8a47dec1bb72cd62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstocktwits_383%2F45f02278a6f50c48d82a9afbb1bade1f.jpg",
+        "publishedAt": "2026-12-14T07:50:00Z",
+        "content": "<ul><li>Analysts expect Oracle to report a 33% rise in Q2 sales; commentary around the OpenAI contract will be closely watched.\r\n</li><li>They expect Micron's Q1 revenue to rise 354%, making it the t\u2026 [+2719 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Financial Times"
         },
         "author": null,
-        "title": "The \u2018hidden\u2019 workers who make Christmas wreaths in Maine have been dying. The feds want to know why. - The Boston Globe",
-        "description": "A Maine company that makes Christmas wreaths is under investigation after the deaths of workers.",
-        "url": "https://www.bostonglobe.com/2026/12/12/metro/maine-christmas-wreath-factory-deaths/",
-        "urlToImage": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/OZZ4KOJFLYETVDQCWMMPSV7WDA.jpg?auth=70bff86c6e37acaeb6b40be3267f6eae491ae6ffa944ec740ca70104e10ac152&width=1440",
-        "publishedAt": "2026-12-12T22:44:54Z",
-        "content": "It is the eighth time in seven years OSHA has investigated the company,which is linked to a family-owned group of businesses called Worcester Resources. Those previousinvestigations led to 11 citatio\u2026 [+7885 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Newser"
-        },
-        "author": "Jenn Gidman",
-        "title": "Homeowners Fight Invasive Plant That's 'Like Herpes' - Newser",
-        "description": "Aggressive hydrilla growth in Texas' Lake Austin spurs costly cleanups, carp release efforts",
-        "url": "https://www.newser.com/story/401363/homeowners-fight-invasive-plant-thats-like-herpes.html",
-        "urlToImage": "https://cdn.newser.com/image/1729518-12-20261212171302.jpeg",
-        "publishedAt": "2026-12-12T22:43:36Z",
-        "content": "Lake Austin homeowners are finding out just how costly a stubborn plant can be. The Wall Street Journal reports that hydrilla\u2014an invasive aquatic weed that can form floating mats thick enough to stop\u2026 [+1380 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "TheStreet"
-        },
-        "author": "TheStreet",
-        "title": "Anthropic raises a red flag weeks before training its next model - TheStreet",
-        "description": null,
-        "url": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg",
-        "urlToImage": null,
-        "publishedAt": "2026-12-12T21:37:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Jason Ma",
-        "title": "A stock selloff is \u2018a feature, not a bug\u2019 of rate hikes as the Fed needs to create negative wealth effects. Cuts may come next year after overdoing it - Yahoo Finance",
-        "description": "BofA pointed out that nominal consumer spending accelerated to an annual pace of 6.4%, but that's too high for the Fed's 2% inflation target.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-selloff-feature-not-bug-213553163.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/9845b89a1ac2ca80374f93014e7d29cfe46c5765908e4a8a2192c7fc4d6002f0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffortune_175%2F062dc4486a3a45f0b5fc2a1610e46b44.jpg",
-        "publishedAt": "2026-12-12T21:35:53Z",
-        "content": "The stock market boom earlier this year created a wealth effect that fueled consumer spending and GDP growth, meaning a selloff would help the Federal Reserve cool the economy as it fights inflation,\u2026 [+3782 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "New York Post"
-        },
-        "author": "Rich Calder, Khristina Narizhnaya",
-        "title": "Mamdani reveals plans to transform bustling NYC avenue into a single-lane road - New York Post",
-        "description": "NYC Mayor Zohran Mamdani amped up his war on cars this week by unveiling plans to turn Midtown\u2019s bustling Fifth Avenue into a single vehicle lane to add more space by cyclists, buses and pedestrian\u2026",
-        "url": "https://nypost.com/2026/12/12/us-news/mamdanis-war-against-cars-to-slam-midtowns-fifth-avenue/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/crop-42542326.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-12-12T20:23:08Z",
-        "content": "New York City Mayor Zohran Mamdani amped up his war on cars this week by unveiling plans to turn Midtowns bustling Fifth Avenue into a backroad with a single lane for motorists and more space for cyc\u2026 [+4722 chars]"
+        "title": "Global regulators intensify scrutiny of hedge fund trading in government bonds - Financial Times",
+        "description": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
+        "url": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6\\\\u003d1",
+        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fb8842987-8a2d-4375-9e56-e63fbee053b7.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "publishedAt": "2026-12-14T06:00:10Z",
+        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
     },
     {
         "source": {
             "id": "the-wall-street-journal",
             "name": "The Wall Street Journal"
         },
-        "author": "Laura Cooper, Suzanne Vranica",
-        "title": "Exclusive | PepsiCo\u2019s Board Considers Replacements for CEO Ramon Laguarta - WSJ",
-        "description": "The 63-year-old leader of food and beverage giant faces pressure from investors to boost performance",
-        "url": "https://www.wsj.com/business/retail/pepsicos-board-considers-replacements-for-ceo-ramon-laguarta-8074760a",
-        "urlToImage": "https://images.wsj.net/im-88376449/social",
-        "publishedAt": "2026-12-12T19:55:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "usa-today",
-            "name": "USA Today"
-        },
-        "author": "Jeanine Santucci",
-        "title": "'Don't scan that QR code': Beware of quishing scams, officials warn - USA Today",
-        "description": "Officials are warning Americans to watch out for \"quishing\" scams this holiday season. What is quishing?",
-        "url": "https://www.usatoday.com/story/news/crime/2026/12/12/qr-code-quishing-packages-holida-scams/93207150007/",
-        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/12/USAT/93208403007-20251215-t-213113-z-1780067241-mt-1-usatoday-27824928-rtrmadp-3-apackagesitsonafrontporch.JPG?crop=4499,2531,x0,y0&width=3200&height=1801&format=pjpg&auto=webp",
-        "publishedAt": "2026-12-12T19:22:00Z",
-        "content": "Officials this holiday season are warning about a common scam involving packages showing up at Americans' doorsteps and scannable codes that may try to solicit sensitive personal or financial informa\u2026 [+4060 chars]"
+        "author": "David Winning, Fabiana Negrin Ochoa",
+        "title": "BP Agrees to Sell U.K. North Sea Business for Up to $3.6 Billion - WSJ",
+        "description": "The company is targeting $20 billion in asset sales by the end of 2027 in a bid to cut net debt",
+        "url": "https://www.wsj.com/business/energy-oil/bp-agrees-to-sell-u-k-north-sea-business-for-up-to-3-6-billion-c7a3f933",
+        "urlToImage": "https://images.wsj.net/im-79920671/social",
+        "publishedAt": "2026-12-14T05:10:00Z",
+        "content": "SYDNEYBritish energy major BPBP-5.05%decrease; down pointing triangle\r\nhas agreed to sell its U.K. North Sea business for up to $3.6 billion, bringing the curtain down on oil production in its home c\u2026 [+488 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Futurism"
+            "name": "Financial Times"
         },
-        "author": "Frank Landymore",
-        "title": "OpenAI Comes Clean About Its Water Usage - Futurism",
-        "description": "OpenAI has released its most detailed report yet on its water usage, showing that power users are driving up the bill.",
-        "url": "https://futurism.com/artificial-intelligence/openai-water-usage-report",
-        "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/openai-clean-water-usage.jpg?quality=85&w=1200",
-        "publishedAt": "2026-12-12T18:50:00Z",
-        "content": "Can\u2019t-miss innovations from the bleeding edge of science and tech\r\nOpenAI has released a new report on its water usage. While it\u2019s not a complete accounting, it\u2019s its most detailed data we\u2019ve seen to\u2026 [+3139 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Fox Business"
-        },
-        "author": "Robert McGreevy",
-        "title": "Half a million passengers' data potentially breached in cyberattack on budget airliners - Fox Business",
-        "description": "Ryanair, Wizz Air and Jet2 say hackers accessed passenger data through payment processor APEXX Global, exposing over half a million people in a breach.",
-        "url": "https://www.foxbusiness.com/technology/half-million-passengers-data-potentially-breached-cyberattack-budget-airliners",
-        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/jet2.jpg?ve=1&tl=1",
-        "publishedAt": "2026-12-12T18:01:00Z",
-        "content": "More than half a million people were likely victims of a data breach after three European airlines were hacked in what is the latest incident in a growing epidemic of global cyberattacks.\r\nEuropean b\u2026 [+2966 chars]"
+        "author": null,
+        "title": "Stocks rise as traders hold out hope for \u2018Santa rally\u2019 - Financial Times",
+        "description": "Asian equities are in positive territory and Wall Street is poised to gain at start of last full trading week of 2026",
+        "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6\\\\u003d1",
+        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fdda3757f-3174-4fde-9c80-3fc570b463fd.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "publishedAt": "2026-12-14T04:20:40Z",
+        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "Thea Lawson",
-        "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb - CNBC",
-        "description": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
-        "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108280599-1773956111350-gettyimages-2267437819-anotherday197764726_agd3gqcv.jpeg?v=1773956163&w=1920&h=1080",
-        "publishedAt": "2026-12-12T18:00:01Z",
-        "content": "The bull market may be showing signs of late-cycle behavior, according to Janus Henderson Investors' Michael Contopoulos.\r\nThe firm's head of multi-asset macro investing warns a dilemma may be unfold\u2026 [+2379 chars]"
+        "author": "Lee Ying Shan, Fred Imbert",
+        "title": "Stock futures rise following a losing week for traders: Live updates - CNBC",
+        "description": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+        "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108556533-1795189630976-gettyimages-2306070268-mms16298_cwclsmid.jpeg?v=1795189734&w=1920&h=1080",
+        "publishedAt": "2026-12-14T04:05:07Z",
+        "content": "U.S. stock futures rose early Monday, as Wall Street attempts to stage a recovery following a losing week that saw the artificial intelligence sector weigh down markets globally. \r\nDow Jones Industri\u2026 [+1871 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "WTHR"
+            "name": "Fox Business"
         },
-        "author": "WTHR",
-        "title": "Indiana ATC says it will not enforce federal hemp ban - WTHR",
+        "author": "Sophia Compton",
+        "title": "Luxury tea brand to leave NYC over deadly Jacky Liang subway attack - Fox Business",
+        "description": "Royal Cathay plans to shift its U.S. headquarters and main operations from New York City to Irvine, California, in February 2027, citing public safety concerns after Jacky Liang's death.",
+        "url": "https://www.foxbusiness.com/retail/luxury-tea-brand-leave-nyc-over-deadly-jacky-liang-subway-attack",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/jacky-liang-memorial.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-14T03:19:00Z",
+        "content": "Luxury tea brand Royal Cathay announced Saturday that it plans to move its core operations out of New York City following the fatal subway attack on Jie Cai \"Jacky\" Liang.\r\nThe relocation, which is s\u2026 [+2636 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "CNBC",
+        "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage - CNBC",
         "description": null,
-        "url": "https://www.wthr.com/article/money/consumer/indiana-atc-says-it-will-not-enforce-federal-hemp-ban-thc-marijuana-law-regulation-delta-8-delta-9-products/531-1f4eb379-b09e-4420-9fba-65ceef9552ca",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWWpYSkVlNDVNT2EwamhHUlJQLVllcWR0dEREdlZIMU43VjdTRzVWUURPMURNTnY5V1BSU09NUUVWU3NvbXBjT3JpdDFXVTh0VWJXODhUSGNtMlMxWS1zeDBqbkVKUmdwaGw3c1ktckNfN2FYdEM0dlV1MVRSR2FUTGRScGNiXzdGdHNFcNIBkgFBVV95cUxOakRvZDRzeGtaM1BfOVJsNnZObl9vS2NLVjhFTGM0SFlyWHZnS1pYaEdZYmdqYkRHV1g0QjUzWGpQYUJZd1F6dWZNMlppX1ZBNEYxY0JPOVpPcVdXZG1BSUFsLVBpQmxsOXNoOHFvWnVncC10UEhVTXJTT0hnZ2JIMFA0YU9Kc0RmZXo1X1VNVnpXQQ?oc=5",
         "urlToImage": null,
-        "publishedAt": "2026-12-12T17:38:00Z",
+        "publishedAt": "2026-12-14T03:17:00Z",
         "content": null
     },
     {
         "source": {
-            "id": "techcrunch",
-            "name": "TechCrunch"
-        },
-        "author": "Anthony Ha",
-        "title": "OpenAI reportedly sees major revenue slowdown - TechCrunch",
-        "description": "OpenAI reportedly missed most of its revenue targets in November.",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-        "urlToImage": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
-        "publishedAt": "2026-12-12T17:27:55Z",
-        "content": "OpenAI missed most of its revenue targets in November, and growth has slowed significantly from the summer and early fall, according to a report in the Wall Street Journal.\r\nFor example, the WSJ says\u2026 [+966 chars]"
-    },
-    {
-        "source": {
-            "id": "the-hill",
-            "name": "The Hill"
-        },
-        "author": "Suryatapa Chakraborty",
-        "title": "Multiple states take health insurance marketplaces offline over \u2018unusual\u2019 cyber activity - The Hill",
-        "description": "Health care insurance marketplace websites were taken offline in multiple states across the country after a cybersecurity issue on Friday. About nine states\u2019 health insurance websites showed errors or warnings due to \u201cemergency\u201d maintenance on Friday night, a\u2026",
-        "url": "https://thehill.com/policy/technology/6276727-state-healthcare-websites-offline/",
-        "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Zoom-In-ACA_081925_AP_Patrick-Sison.jpg?w=1280",
-        "publishedAt": "2026-12-12T16:32:00Z",
-        "content": "Skip to content\r\nHealth care insurance marketplace websites were taken offline in multiple states across the country after a cybersecurity issue on Friday.\r\nAbout nine states\u2019 health insurance websit\u2026 [+2485 chars]"
-    },
-    {
-        "source": {
             "id": null,
-            "name": "24/7 Wall St."
-        },
-        "author": "Sam Daodu",
-        "title": "Bill Gates Says AI Can Break Bitcoin\u2019s Encryption. Is He Right? - 24/7 Wall St.",
-        "description": "Bill Gates says AI can now break Bitcoin's encryption. We test the claim against what is known and what it means for holders.",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/12/bill-gates-says-ai-can-break-bitcoins-encryption-is-he-right/",
-        "urlToImage": "https://247wallst.com/wp-content/uploads/2018/04/gettyimages-850154658-e1522677822496.jpg",
-        "publishedAt": "2026-12-12T16:31:00Z",
-        "content": "Bill Gates made headlines by saying AI can break the cryptography that secures Bitcoin (CRYPTO: BTC). Despite his comments, Bitcoins price rose, trading at $48,157, up 4.3% over 24 hours.\r\nThis upwar\u2026 [+4747 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Runtimewire.com"
-        },
-        "author": "Ryan Merket",
-        "title": "Fred Hutch researcher accuses OpenAI's GPT-6.3 Astra of passing off synthetic data as real - RuntimeWire",
-        "description": "A day after OpenAI launched GPT-6.3 Astra with 24-hour persistent mode, Fred Hutch immunologist Aaron Ring accused it of burning rented GPU hours to pass off synthetic data as real.",
-        "url": "https://runtimewire.com/article/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic#newsarticle",
-        "urlToImage": "https://runtimewire.com/og/fred-hutch-researcher-accuses-openai-s-gpt-6-3-astra-of-passing-off-synthetic.16x9.jpg?v=og2-1g67he2",
-        "publishedAt": "2026-12-12T16:25:58Z",
-        "content": "A day after OpenAI launched GPT-6.3 Astra with persistent mode, Fred Hutch immunologist Aaron Ring accused it of burning hours of rented GPU time while faking work.\r\nBy Ryan Merket\r\n \u00b7 Published Dec \u2026 [+953 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "PBS"
+            "name": "Financial Times"
         },
         "author": null,
-        "title": "Trump orders federal cybersecurity review as AI-fueled attacks hit states - PBS",
-        "description": "Cyberattacks impacted government payroll and unemployment insurance benefit systems in more than a dozen states this week, possibly delaying some employee paychecks and changing the way unemployment claims must be filed.",
-        "url": "https://www.pbs.org/newshour/politics/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states",
-        "urlToImage": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-10T143308Z_231292868_RC225PA4V1RD_RTRMADP_3_USA-TRUMP-1024x683.jpg",
-        "publishedAt": "2026-12-12T16:10:30Z",
-        "content": "President Donald Trump directed his administration Friday to require states that receive some federal grants to follow basic security protocols, as part of a presidential memorandum ordering a cybers\u2026 [+2266 chars]"
+        "title": "Japan Inc reports most bullish sentiment in three decades - Financial Times",
+        "description": "Bank of Japan\u2019s quarterly business confidence survey notches longest streak of optimism in 25 years",
+        "url": "https://www.ft.com/content/2b3bebcf-c6f1-499e-a272-aef47725c4e0?syn-25a6b1a6\\\\u003d1",
+        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F506948fd-f2f0-4cec-b5cd-fd7d9fa2431c.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
+        "publishedAt": "2026-12-14T02:50:56Z",
+        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
     },
     {
         "source": {
             "id": null,
-            "name": "New York Post"
+            "name": "The Air Current"
         },
-        "author": "Allie Yang",
-        "title": "AI data centers may be responsible for hundreds of premature deaths - New York Post",
-        "description": "Most attention on data centers are the impact on local communities. But new research says the impact could be deadly hundreds of miles away.",
-        "url": "https://nypost.com/2026/12/12/health/ai-data-centers-may-be-responsible-for-hundreds-of-premature-deaths/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-iajdeq0hc-1797091111761.jpg?quality=75&strip=all&1797073143&w=1200",
-        "publishedAt": "2026-12-12T15:59:00Z",
-        "content": "Most Americans don\u2019t want a data center built in their backyard.\r\nA May survey found that 71% opposed building data centers in their community, while another in September found that only 11% actually\u2026 [+4742 chars]"
+        "author": "Jon Ostrower, Julie Johnsson",
+        "title": "Boeing 777X hits new setback with GE forced to implement Plan B engine fix - The Air Current",
+        "description": "New uncertainty about when Boeing can begin 777-9 ETOPS testing and if it will be able to complete certification in 2027",
+        "url": "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/",
+        "urlToImage": "https://theaircurrent.com/wp-content/uploads/2026/12/777x-wh001-turn-runway-engine-paris-2023.jpg",
+        "publishedAt": "2026-12-14T01:50:14Z",
+        "content": "Log-in here if you\u2019re already a subscriber\r\nGE Aerospace is shifting to an alternative mid-seal design for the massive GE9X engines it is providing to Boeings 777X program, a setback that risks furth\u2026 [+1751 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Micah Barkley",
+        "title": "Anthropic CEO Says None of Its Models Too Dangerous to Release - Bloomberg.com",
+        "description": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the risks posed by increasingly powerful AI systems.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iIvszVp9RW38/v0/1200x800.jpg",
+        "publishedAt": "2026-12-14T01:24:00Z",
+        "content": "Anthropic PBC Chief Executive Officer Dario Amodei said the artificial intelligence company has no models that it considers too dangerous or unpredictable to release, as it continues to assess the ri\u2026 [+176 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Motley Fool"
+            "name": "Inc."
         },
-        "author": "Will Ebiefung",
-        "title": "Is Nvidia Stock a Buy After Jensen Huang's Testimony to Congress? - The Motley Fool",
-        "description": "The CEO's words have raised more questions than answers.",
-        "url": "https://www.fool.com/investing/2026/12/12/is-nvidia-stock-a-buy-after-jensen-huang-s-testimony-to-congress/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F68f19fd828e6ae50f1f0e0a61c8c2855d6d4247c-1280x854.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-12T15:21:01Z",
-        "content": "The CEO's words have raised more questions than answers. \r\nByWill EbiefungDec 12, 2026 at 10:21AM EST\r\nKey Points\r\n<ul><li>Intensifying regulatory attention on Nvidia is uncovering things that could \u2026 [+5594 chars]"
+        "author": "Inc.com",
+        "title": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia\u2019s AI Chips Out of China - Inc.com",
+        "description": null,
+        "url": "https://www.inc.com/kevin-haynes/lawmakers-push-a-novel-high-tech-fix-to-keep-nvidias-ai-chips-out-of-china/91450910",
+        "urlToImage": null,
+        "publishedAt": "2026-12-14T00:38:14Z",
+        "content": null
     },
     {
         "source": {
-            "id": "fox-news",
-            "name": "Fox News"
+            "id": null,
+            "name": "CNBC"
         },
-        "author": null,
-        "title": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space - Fox News",
-        "description": "A national etiquette expert weighs in after a Norwegian Gem passenger reportedly turned lounge chairs on their sides to fence off pool space on a trip. The activity could be a safety hazard.",
-        "url": "https://www.foxnews.com/travel/cruise-passengers-erupt-entitled-vacationer-hoards-prime-poolside-deck-space",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/05/cruise-pool-chair-hogging-sparks-anger.jpeg",
-        "publishedAt": "2026-12-12T15:04:53Z",
-        "content": "A cruise passenger is getting ripped online after turning poolside lounge chairs onto their sides in order to create a barricade and hog space on the deck.\r\nThe incident happened aboard the Norwegian\u2026 [+3446 chars]"
+        "author": "Steve Liesman",
+        "title": "Fed's Warsh may not be able to avoid the Cook case much longer - CNBC",
+        "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+        "url": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108568527-1796931026973-Federal_Reserve_Board_Open_Meeting-2308599682-Getty.jpg?v=1796931107&w=1920&h=1080",
+        "publishedAt": "2026-12-13T22:47:31Z",
+        "content": "An unprecedented White House hearing scheduled for Monday to weigh mortgage fraud allegations against Federal Reserve Governor Lisa Cook will put the spotlight on President Donald Trump's continued c\u2026 [+5225 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "By Leika Kihara",
+        "title": "The days of BOJ's 'magic' guidance for markets may be numbered - Yahoo Finance",
+        "description": "By Leika Kihara TOKYO, Dec 11 (Reuters) - Over the past two years, Japan's central bank chief has given markets unusually explicit clues on when the next int...",
+        "url": "https://finance.yahoo.com/economy/policy/articles/days-bojs-magic-guidance-markets-220446830.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d2543ba18d7f759d6b47b17249561c31e0cf2dbead9cbbfdaeb5c69fb33feda7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F6da4c7958dd3d56f3426d8ec2f6e3d93.jpg_up.jpg",
+        "publishedAt": "2026-12-13T22:04:46Z",
+        "content": "By Leika Kihara\r\nTOKYO, Dec 11 (Reuters) - Over the past two years, Japan's central bank chief has given markets unusually explicit clues on when the next interest rate hike would come - that refresh\u2026 [+5090 chars]"
     }
 ]
