@@ -1,198 +1,159 @@
 [
     {
         "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Michael Wayland",
+        "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump - CNBC",
+        "description": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+        "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/107045449-1649747186186-gettyimages-1390021934-vcg111376739777.jpeg?v=1694591073&w=1920&h=1080",
+        "publishedAt": "2026-12-17T16:08:22Z",
+        "content": "Congress passed a bill Thursday banning Chinese vehicles from the United States for at least the next 15 years, sending the legislation to President Donald Trump to be signed into law.\r\nThe bipartisa\u2026 [+4903 chars]"
+    },
+    {
+        "source": {
             "id": "the-washington-post",
             "name": "The Washington Post"
         },
-        "author": "Joshua Yang",
-        "title": "China\u2019s military sought banned Nvidia chips for shadowy air base, records show - The Washington Post",
-        "description": "Nvidia\u2019s CEO seeks to downplay the Chinese military\u2019s interest in restricted chips. Documents show it pursued them, including for a base home to experimental drones.",
-        "url": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/U7LANHKBPNDY6QKWKWVPNORUDM_size-normalized.jpg&w=1440",
-        "publishedAt": "2026-12-16T16:37:11Z",
-        "content": "The Chinese military sought to procure advanced Nvidia chips, barred by the White House from export to China, for a secrecy-shrouded air base deep in the countrys western desert.\r\nMalan Air Base, som\u2026 [+249 chars]"
-    },
-    {
-        "source": {
-            "id": "the-washington-post",
-            "name": "The Washington Post"
-        },
-        "author": "Miriam Waldvogel",
-        "title": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-        "description": "In sworn declarations, OpenAI employees claimed the company pushed to cut short safety tests before product releases.",
-        "url": "https://www.washingtonpost.com/technology/2026/12/16/openai-anthropic-google-others-sued-by-states-over-ai-safety/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/PHB7N6TQ3ND3VH2IUNTYO3RPEE.jpg&w=1440",
-        "publishedAt": "2026-12-16T16:26:46Z",
-        "content": "OpenAI pressed employees to cut downsafety tests before the launch of new artificial intelligence models, a former researcher alleged in a sworn declaration attached to a new lawsuit filed by four st\u2026 [+77 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "VentureBeat"
-        },
-        "author": "Carl Franzen",
-        "title": "Google unveils Gemini Titanium, a cybersecurity AI model that found more than 100 critical vulnerabilities in 48 hours - VentureBeat",
-        "description": "Google is introducing Fairwind Beacon, a more restrictive tier within its existing Fairwind Program, which provides selected partners with early access to advanced AI capabilities for defensive cybersecurity.",
-        "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-        "urlToImage": "https://images.ctfassets.net/jdtwqhzvc2n1/4iRuX3oCrXvZsGVjJPqmkx/a2ebd4bc5ca7e13b01ef9aa25c232ec8/Retro_CRT_neon_G_with_padlock.png?w=800&q=75",
-        "publishedAt": "2026-12-16T16:00:00Z",
-        "content": "Im bulletproof, nothing to lose I am Titanium.\r\nSo goes the chorus of David Guettas 2011 hit Titanium, featuring Sia.\r\nFifteen years later, Titanium is also the name of Google DeepMinds newest artifi\u2026 [+24530 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": "Bill Barrow",
-        "title": "China's Xi Jinping says Donald Trump told him the US could export more computing chips to China - AP News",
-        "description": "President Donald Trump told Chinese President Xi Jinping at the Group of 20 summit that the U.S. is willing to export more computing chips to China. That's according to a statement released by Beijing\u2019s foreign ministry. The possibility of exports comes as Co\u2026",
-        "url": "https://apnews.com/article/g20-trump-xi-china-chips-lutnick-6a3237aa5d5662e831e13795d972e7eb",
-        "urlToImage": "https://dims.apnews.com/dims4/default/648df30/2147483647/strip/true/crop/5355x3570+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff5%2F7e%2F9846850cb704ada2f05684268252%2Fbae6b7d52cd84a35b6d3fa1a955fb55b",
-        "publishedAt": "2026-12-16T15:58:00Z",
-        "content": "U.S. President Donald Trump told Chinese President Xi Jinping at the Group of 20 summit that the United States is willing to export more computing chips to China and wants both countries to benefit f\u2026 [+4063 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "The Race",
-        "title": "US government ends investigation into Cadillac F1 owner's firms - The Race",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSVBkTWVlcXRsZTIzRjVpZld4M0J1VFBfU2s1eU5IVEllWFRJdkN0aDhmZ1FPaV8yUjFkSXJSenkteUI2a2VPUnJaZFJqZlk1aFhwdGc5X3JUTGJzX3MtOXU3bllFZ2Nod3hfS3J2aEszY09BQjMzN2otOHNZeUQzZ0d6VTBZUDgxc2s2blM5LXhxbGhSUlJOTFpoRW4zdw?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-16T14:52:35Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Barron's"
-        },
-        "author": "Callum Keown",
-        "title": "Anthropic Stock Cleared a Big Hurdle and There\u2019s No Stopping It - Barron's",
-        "description": "Anthropic stock is on good run and is getting a lot of love from Wall Street and investors.",
-        "url": "https://www.barrons.com/articles/anthropic-stock-ai-trade-c3978667",
-        "urlToImage": "https://images.barrons.com/im-89519218/social",
-        "publishedAt": "2026-12-16T14:51:00Z",
-        "content": "Treasury yields, widening credit spreads, and falling bank stocks are flashing warning signs about economic growth that could undermine Wall Streets bullish forecasts for 2027."
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Grace O'Donnell",
-        "title": "Stock market today: Dow sinks, S&P 500 and Nasdaq drift higher as Nvidia stock rebounds - Yahoo Finance",
-        "description": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sinks-sp-500-and-nasdaq-drift-higher-as-nvidia-stock-rebounds-144013819.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/cd74b07acd48af511048232c7acf89f65aa21395f9c2fb7f3149f739f0ed1d42/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-11%2Fbcc56428-1d4d-4fd8-b415-919d505e8946",
-        "publishedAt": "2026-12-16T14:41:57Z",
-        "content": "The stock market's wild end-of-year volatility isn't just showing up on our stock charts. It's showing up in the market strategist commentary as Wall Street tries to peer into 2027.\r\nAt the end of ev\u2026 [+1022 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Edward Ludlow, Mark Bergen",
-        "title": "Nvidia Promotes Healthcare Executive After Huang Affair With VP - Bloomberg.com",
-        "description": "Nvidia Corp. has given some of healthcare Vice President Kimberly Powell\u2019s responsibilities to another executive on an interim basis while she\u2019s on leave following revelations of an affair with Chief Executive Officer Jensen Huang, a person familiar with the \u2026",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-promotes-healthcare-executive-after-huang-affair-with-vp",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZF.bCe7dkyc/v1/1200x800.jpg",
-        "publishedAt": "2026-12-16T14:38:14Z",
-        "content": "Nvidia Corp. has given some of healthcare Vice President Kimberly Powells responsibilities to another executive on an interim basis while shes on leave following revelations of an affair with Chief E\u2026 [+396 chars]"
+        "author": "Shannon Osaka",
+        "title": "Chipotle moves away from nonstick grills after PFAS backlash - The Washington Post",
+        "description": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
+        "url": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/FJL5R4YAOCCF2PXQ6XRPBMSDC4.JPG&w=1440",
+        "publishedAt": "2026-12-17T16:03:38Z",
+        "content": "Chipotle announced this week that it was walking back its shift to nonstick grills after customer backlash, the latest sign of widespread concern over per- and polyfluoroalkyl substances (PFAS) in co\u2026 [+25 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "MacKenzie Sigalos, Samantha Subin",
-        "title": "Apple announces $8.5 billion deal with Micron for memory - CNBC",
-        "description": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
-        "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108570436-1797279142016-gettyimages-2309295551-MICRON_EARNS.jpeg?v=1797279264&w=1920&h=1080",
-        "publishedAt": "2026-12-16T14:17:40Z",
-        "content": "Apple on Wednesday announced an $8.5 billion deal with Micron to bolster the production of American-made memory chips as the industry grapples with a major supply crunch.\r\nMicron will manufacture spe\u2026 [+1585 chars]"
+        "author": "Tanaya Macheel",
+        "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review - CNBC",
+        "description": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080",
+        "publishedAt": "2026-12-17T15:37:15Z",
+        "content": "Charles Schwab's Thinkorswim trading platform remained disrupted for a second consecutive day on Thursday, leaving investors with unanswered questions about what caused the failure. \r\nThe company on \u2026 [+1927 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "The Points Guy"
+            "name": "KABC-TV"
         },
-        "author": "Sean Cudahy",
-        "title": "American hikes AAdvantage elite status requirements, reveals new \u2018Silverbird\u2019 beginner tier - The Points Guy",
-        "description": "American Airlines raised the requirements for high-level AAdvantage elite status. The carrier also introduced a new entry-level tier called \"Silverbird.\"",
-        "url": "https://thepointsguy.com/news/american-airlines-aadvantage-status-changes-2027",
-        "urlToImage": "https://media.thepointsguy.com/images/msjy4xtu/production/a5bf3fbfc2528f090b1af65ebbbb433e60e52e68-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
-        "publishedAt": "2026-12-16T14:05:23Z",
-        "content": "American Airlines is planning big changes for its AAdvantage loyalty program in 2027. And the news is a mixed bag, depending on who you are.\r\nThe airline on Wednesday announced it's raising the quali\u2026 [+7319 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "BBC News"
-        },
-        "author": null,
-        "title": "Meta launches changes for teens in US following $18bn settlement - BBC",
-        "description": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
-        "url": "https://www.bbc.com/news/articles/cjzx9lrrnwl1o",
-        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
-        "publishedAt": "2026-12-16T13:31:55Z",
-        "content": "\"While us agreeing to roll out these protections on our own apps is a good step for teen safety, what we really need is for our peer companies to adopt the same protections,\" said Ethan Davis, Vice P\u2026 [+65 chars]"
+        "author": "Bianca Buono",
+        "title": "Orange County church leader arrested, accused of defrauding members of millions of dollars - ABC7 Los Angeles",
+        "description": "A 55-year-old church leader was arrested at his Huntington Beach home after federal authorities accused him of defrauding members of his congregation.",
+        "url": "https://abc7.com/post/orange-county-church-leader-arrested-accused-defrauding-members-millions-dollars/20171937/",
+        "urlToImage": "https://cdn.abcotvs.com/dip/images/20172128_121726-kabc-8am-fbi-church-leader-arrested-vid.jpg?w=1600",
+        "publishedAt": "2026-12-17T15:23:49Z",
+        "content": "HUNTINGTON BEACH, Calif. (KABC) -- A 55-year-old church leader was arrested at his Huntington Beach home after federal authorities accused him of defrauding members of his congregation of millions of\u2026 [+1848 chars]"
     },
     {
         "source": {
             "id": "the-wall-street-journal",
             "name": "The Wall Street Journal"
         },
-        "author": "WSJ",
-        "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Point Up \u2014 Live Updates - WSJ",
+        "author": "Chelsey Dulaney, Paul Hannon",
+        "title": "Why Europe\u2019s Central Banks Are Cooling on Rate Hikes - WSJ",
+        "description": "Bank of England holds rates steady, while ECB delivers what many expected to be last rate rise of its cycle",
+        "url": "https://www.wsj.com/economy/central-banking/bank-of-england-holds-rates-steady-32fbd08c",
+        "urlToImage": "https://images.wsj.net/im-69100676/social",
+        "publishedAt": "2026-12-17T15:00:17Z",
+        "content": "Europes central banks diverged in interest-rate decisions on Thursday, as policymakers across the continent wrestle with how to respond to slowing growth but still-high \r\ninflation.The Bank of Englan\u2026 [+398 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "syracuse.com"
+        },
+        "author": "Syracuse.com",
+        "title": "Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs - Syracuse.com",
         "description": null,
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-16-2026",
+        "url": "https://www.syracuse.com/micron/2026/12/micron-plans-25-billion-expansion-at-2nd-site-in-central-new-york-creating-3000-jobs.html",
         "urlToImage": null,
-        "publishedAt": "2026-12-16T13:29:00Z",
+        "publishedAt": "2026-12-17T14:38:00Z",
         "content": null
     },
     {
         "source": {
-            "id": "al-jazeera-english",
-            "name": "Al Jazeera English"
+            "id": null,
+            "name": "New York Post"
         },
-        "author": "Al Jazeera Staff",
-        "title": "\u2018Killer bread\u2019: How aluminium flakes triggered sliced loaves recall in US - Al Jazeera",
-        "description": "One of the largest US packaged bakery companies recalls multiple products after finding the metal fragments.",
-        "url": "https://www.aljazeera.com/news/2026/12/16/killer-bread-how-aluminium-flakes-triggered-sliced-loaves-recall-in-us",
-        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20160226__512325520__v2__MidRes__EditorShowcaseHealthNutrition-1797421602.jpg?resize=1200%2C675",
-        "publishedAt": "2026-12-16T13:09:26Z",
-        "content": "Daves Killer Bread, a well-known brand in the United States, might have come dangerously close to taking its name a little too seriously.\r\nThe popular bread, which is known for its organic ingredient\u2026 [+3028 chars]"
+        "author": "Ariel Zilber",
+        "title": "Amazon CEO Andy Jassy says Mamdani-backed delivery bill makes doing business in NYC \u2018untenable\u2019 - Yahoo Finance",
+        "description": "The CEO said NYC\u2019s delivery bill could raise costs, cut jobs and push Amazon operations outside the city.",
+        "url": "https://nypost.com/2026/12/17/business/amazon-ceo-andy-jassy-says-mamdani-backed-delivery-bill-makes-doing-business-in-nyc-untenable/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152458825.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-12-17T13:17:55Z",
+        "content": "Amazon CEO Andy Jassy warned that a controversial labor bill backed by Mayor Zohran Mamdani would make it untenable for the e-commerce giant to operate its delivery network in New York City all but f\u2026 [+4443 chars]"
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Alice Tecotzky",
+        "title": "One Laid-Off Worker's Six-Month Job Search, Week by Week - Business Insider",
+        "description": "Lamar Rogers spent more than six months looking for a job after he was laid off by Morgan Stanley. We tracked his journey, week by week.",
+        "url": "https://www.businessinsider.com/laid-off-morgan-stanley-employee-six-month-job-search-diary-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b230b8dbcb528b2c13f79ae?width=1200&format=jpeg",
+        "publishedAt": "2026-12-17T13:10:00Z",
+        "content": "At 10 am on March 4, Lamar Rogers had a meeting with his manager at Morgan Stanley and a member of the human resources team, who told him he was being laid off after more than eight years at the bank\u2026 [+12337 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Variety"
+            "name": "Barron's"
         },
-        "author": "Jennifer Maas",
-        "title": "Electronic Arts-Savvy Games Merger, Andrew Wilson Set as CEO - Variety",
-        "description": "Saudi Arabia's Public Investment Fund is launching Savvy Entertainment, which will include both its Savvy Games Group and Electronic Arts.",
-        "url": "https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/",
-        "urlToImage": "https://variety.com/wp-content/uploads/2024/07/The-Sims-4.png?w=1000&h=563&crop=1",
-        "publishedAt": "2026-12-16T13:02:00Z",
-        "content": "Saudi Arabia\u2019s Public Investment Fund is launching Savvy Entertainment, a media company that will include both PIF\u2019s Savvy Games Group with \u201cMadden,\u201d \u201cBattlefield\u201d and \u201cThe Sims\u201d video game publisher\u2026 [+3232 chars]"
+        "author": "Adam Levine",
+        "title": "Micron Stock: Earnings Test and a Massive-Buyback Wild Card - Barron's",
+        "description": "The memory maker\u2019s stock has been on a tear this year. Nonetheless, investors remain nervous about the artificial-intelligence trade\u2019s resilience.",
+        "url": "https://www.barrons.com/articles/micron-technology-earnings-stock-price-6d6b6ed0",
+        "urlToImage": "https://images.barrons.com/im-09534179/social",
+        "publishedAt": "2026-12-17T13:07:00Z",
+        "content": "Memory makerMicron Technologywill report its first-quarter results on Thursday afternoon amid a continuing debate among investors about the durability of the current artificial-intelligence-fueled me\u2026 [+111 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Yahoo Entertainment"
+            "name": "CNBC"
         },
-        "author": "Rani Molla",
-        "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips - Yahoo Finance",
-        "description": "The next big opportunity in AI chips may have less to do with processing information than with moving it. Amazon (AMZN) is spending billions of dollars on s...",
-        "url": "https://finance.yahoo.com/technology/article/beyond-gpus-amazons-multibillion-dollar-bet-on-laser-chips-125933561.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/17a87e5ec11d44cc8ee41853c0768b9e1dd036b21871389e5ccc90a24c7e2531/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fabffc6a2-f2ba-4836-930a-b48d7e252ce3",
-        "publishedAt": "2026-12-16T12:59:33Z",
-        "content": "The next big opportunity in AI hardware may have less to do with processing information than with moving it.\r\nAmazon (AMZN) is spending billions of dollars on specialized laser chips from European se\u2026 [+2739 chars]"
+        "author": "Leslie Josephs, Phil LeBeau, Meghan Reeder",
+        "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel - CNBC",
+        "description": "Airports are getting multibillion-dollar makeovers coast to coast, but delays, crowding and congestion continue to hamper air travel.",
+        "url": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108565154-1796433009613-IMG_0893.jpg?v=1797354530&w=1920&h=1080",
+        "publishedAt": "2026-12-17T12:00:01Z",
+        "content": "Terminal C construction at Dallas Fort Worth International Airport, which is undergoing a multibillion-dollar renovation and expansion, June 24, 2026.\r\nFloor-to-ceiling windows, open spaces flooded w\u2026 [+10728 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "STAT"
+        },
+        "author": "Matthew Herper",
+        "title": "mRNA cancer vaccine from Merck and Moderna shows sign of efficacy in bladder cancer - STAT",
+        "description": "Merck and Moderna said the mRNA cancer vaccine that posted strong Phase 3 results in melanoma has also shown preliminary efficacy against a form of bladder cancer.",
+        "url": "https://www.statnews.com/2026/12/17/mrna-cancer-vaccine-shows-efficacy-in-bladder-cancer-merck-moderna/",
+        "urlToImage": "https://www.statnews.com/wp-content/uploads/2024/03/AdobeStock_421143532_Editorial_Use_Only-1024x576.jpeg",
+        "publishedAt": "2026-12-17T11:47:12Z",
+        "content": "Merck and Moderna said Thursday that the mRNA cancer vaccine that posted strong Phase 3 results in melanoma earlier this year has also shown preliminary efficacy against a form of bladder cancer, pro\u2026 [+937 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "The Texas Tribune"
+        },
+        "author": "Alejandra Martinez, Alex Ford, Jacob Lujan",
+        "title": "Power generation is driving up water use for data centers - The Texas Tribune",
+        "description": "Data center developers say \u201cclosed-loop\u201d technology will fix their water problems. But that system can use more electricity, and power generation is one of the leading ways data centers consume water.",
+        "url": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+        "urlToImage": "https://i0.wp.com/www.texastribune.org/wp-content/uploads/2026/12/TT_Groundwater-V2.jpg?fit=2560%2C1707&ssl=1&quality=100&w=1200&h=630",
+        "publishedAt": "2026-12-17T11:14:52Z",
+        "content": "Texas is changing, but our commitment to pursuing the truth is not. Support independent reporting that keeps Texans informed.Make your year-end gift today.\r\n<ul><li>More than half of Texas operating \u2026 [+24644 chars]"
     },
     {
         "source": {
@@ -200,37 +161,76 @@
             "name": "Fox News"
         },
         "author": null,
-        "title": "New Zealand issues cyberattack emergency checklist for food, cash and outages - Fox News",
-        "description": "New Zealand\u2019s National Emergency Management Agency advises residents to store cash, three days of supplies and offline records after cyberattacks disrupted major grocery chains.",
-        "url": "https://www.foxnews.com/live-news/ai-news-cyberattacks-anthropic-openai-meta-12-16-26",
-        "urlToImage": "https://assets.foxnews.com/liveblog/fn/prod/images/2026/12/f603fb6e06737043ed7cc55b0ecc6762.jpg",
-        "publishedAt": "2026-12-16T12:45:18Z",
-        "content": "Anthropic, OpenAI and Meta disrupted a deceptive Russian recruitment operation that stitched together more than 60 digital platforms and roughly 10 AI models to lure foreigners into fighting in Ukrai\u2026 [+2064 chars]"
+        "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges - Fox News",
+        "description": "Waffle House's 20% to-go fee reflects rising packaging costs, says restaurant expert Bo Bryant, who argues carryout charges keep expenses with the orders.",
+        "url": "https://www.foxnews.com/food-drink/waffle-houses-mandatory-20-takeout-fee-sparks-backlash-debate-over-restaurant-surcharges",
+        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/08/waffle_house_server.jpg",
+        "publishedAt": "2026-12-17T11:00:38Z",
+        "content": "Waffle House customers placing takeout orders are met with a corporate policy that automatically adds a 20% surcharge to their bill a fee split equally between the employee assembling the food and th\u2026 [+5902 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Kristen Altus",
+        "title": "Lone Star exodus? Wealthy Texans eye booming Florida billionaire hub after state turns blue, execs say - Fox Business",
+        "description": "Even without an income tax incentive, wealthy Texans are eyeing South Florida's booming West Palm Beach market after November's midterm shift, top developers say.",
+        "url": "https://www.foxbusiness.com/real-estate/lone-star-exodus-wealthy-texans-eye-booming-florida-billionaire-hub-after-state-turns-blue-execs-say",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/texas-to-wpb-migration.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-17T10:53:25Z",
+        "content": "EXCLUSIVE: For years, Texas and Florida went head-to-head in a two-state tug-of-war for wealthy Americans fleeing high taxes in New York and California. Now, South Florida developers and investors al\u2026 [+8412 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "April Roach",
-        "title": "Wall Street under pressure as 2026 gains slip away - CNBC",
-        "description": "Wall Street is under pressure as the major averages are on the verge of losing their gains for the year.",
-        "url": "https://www.cnbc.com/2026/12/16/briefing-room-stock-markets-sell-off.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108571226-1797364648307-gettyimages-2268295195-mms14378_ytyramco.jpeg?v=1797364730&w=1920&h=1080",
-        "publishedAt": "2026-12-16T12:10:11Z",
-        "content": "This is CNBC's Briefing Room newsletter.\u00a0Subscribe here\u00a0to receive future editions in your inbox.\r\nHello, this is April Roach with today's edition of The Briefing Room.\r\nWall Street is under pressure\u2026 [+5625 chars]"
+        "author": "Sean Conlon, Natalie Feary",
+        "title": "Treasury yields rise for a second day as stocks recover and oil climbs - CNBC",
+        "description": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
+        "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108572255-1797438238152-gettyimages-2310181264-mms18078_9m7gtegk.jpeg?v=1797438334&w=1920&h=1080",
+        "publishedAt": "2026-12-17T09:59:56Z",
+        "content": "Treasury yields continued to push higher on Thursday, rising for a second day, as investors weighed a rebound in U.S. equity prices and oil prices.\r\nThe yield on the 10-year Treasury note the benchma\u2026 [+2466 chars]"
+    },
+    {
+        "source": {
+            "id": "fortune",
+            "name": "Fortune"
+        },
+        "author": "Orianna Rosa Royle",
+        "title": "Anthropic cofounder says \u2018get some sleep over Christmas\u2019 because 2027 will be 10 times harder - Fortune",
+        "description": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropic\u2019s cofounder Jack Clark says it\u2019s about to get 10X worse.",
+        "url": "https://fortune.com/2026/12/17/anthropic-billionaire-cofounder-warns-people-to-get-some-sleep-over-christmas-because-2027-will-be-10-times-harder-thanks-to-ai/",
+        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300241752-e1797439574313.jpg?resize=1200,600",
+        "publishedAt": "2026-12-17T08:02:00Z",
+        "content": "If AI-fueled productivity demands and layoffs left you winded this year, buckle up. Anthropics billionaire cofounder Jack Clark is telling everyone to rest up over the holidays because next year will\u2026 [+4237 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
+            "name": "Internet"
         },
-        "author": "Diana Olick",
-        "title": "The mortgage market is 'frozen,' says MBA economist - CNBC",
-        "description": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-        "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108560267-1795803600750-gettyimages-2305797251-261121_tohomes_112.jpeg?v=1797376998&w=1920&h=1080",
-        "publishedAt": "2026-12-16T12:00:01Z",
-        "content": "Mortgage rates moved slightly lower last week, but demand from both current homeowners and potential home buyers didn't move. Total mortgage application volume was essentially flat, falling just 0.9%\u2026 [+1909 chars]"
+        "author": "The Hacker News",
+        "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools - The Hacker News",
+        "description": "Hackers breached a U.S. Justice Department emergency alert system, copying files believed to contain employee phone numbers and text communications.",
+        "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+        "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEnnE3VvH4Yt7-WCjIAVqwZ6T3Icwt2YtA_UTmLp-SSQZGBy2e8bpgphQNjvAvkKD2ILV1dlk2TEpthB24ONd1ubFVThhb_Gke2PV5EYHt0QN0_NjoNVf7YRw-cq75JaNuCA-l5qi2vlZ2CZOTCvCfu12Xf1SM0lDkh0z8LhhZz2RizHi9tqPZ-aPHDcU/s1600/usdept.jpg",
+        "publishedAt": "2026-12-17T08:01:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Substack.com"
+        },
+        "author": "Heather Cox Richardson",
+        "title": "December 16, 2026 - Letters from an American | Heather Cox Richardson",
+        "description": "A little over three weeks ago, on November 23, Trump proudly took credit for pressuring the board of Nvidia to reinstate chief executive officer Jensen Huang, who had resigned after revelations that he had an extramarital relationship with Alice Huang (also k\u2026",
+        "url": "https://heathercoxrichardson.substack.com/p/december-16-2026",
+        "urlToImage": "https://substackcdn.com/image/fetch/$s_!9Zq0!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fheathercoxrichardson.substack.com%2Ftwitter%2Fsubscribe-card.jpg%3Fv%3D-1871472435%26version%3D9",
+        "publishedAt": "2026-12-17T06:53:10Z",
+        "content": "A little over three weeks ago, on November 23, Trump proudly took credit for pressuring the board of Nvidia to reinstate chief executive officer Jensen Huang, who had resigned after revelations that \u2026 [+11598 chars]"
     }
 ]
