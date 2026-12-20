@@ -1,236 +1,249 @@
 [
     {
         "source": {
-            "id": "the-wall-street-journal",
-            "name": "The Wall Street Journal"
-        },
-        "author": "Kate Duguid, Jack Pitcher, Allison Pohle, Ben Dummett, WSJ Staff, Joseph Wilkins, Beno\u00eet Morenne, Katherine Hamilton",
-        "title": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide - WSJ",
-        "description": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
-        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026",
-        "urlToImage": "https://images.wsj.net/im-925351/social",
-        "publishedAt": "2026-12-18T16:19:00Z",
-        "content": "Micron earnings tempered some of the renewed enthusiasm around the AI buildout, knocking chip and memory stocks.\r\nBut stocks more broadly are advancing, putting indexes on track to finish the week hi\u2026 [+445 chars]"
-    },
-    {
-        "source": {
-            "id": "google-news",
-            "name": "Google News"
-        },
-        "author": "9to5Google",
-        "title": "Google announces \u2018Gemini Helium\u2019 to replace one-month-old Hydrogen - 9to5Google",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE16dHZzZHFUZXFfcjV5M1A2cy1WZWc3V1RmRHVfYWlFaVhQcC1yclBkM0llQWp1eDR3QmZiMVNSUnhVbUtPb1VWdFZ4M2lzSDZ2U2tpcDEyS1REMFpm?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-18T16:00:00Z",
-        "content": null
-    },
-    {
-        "source": {
             "id": "the-washington-post",
             "name": "The Washington Post"
         },
-        "author": "Dhruti Shah",
-        "title": "Theranos founder Elizabeth Holmes files motion to vacate conviction - The Washington Post",
-        "description": "Holmes\u2019s legal team accused the U.S. government of suppressing data during her trial.",
-        "url": "https://www.washingtonpost.com/nation/2026/12/18/theranos-founder-elizabeth-holmes-files-motion-vacate-conviction/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/HD3ICRSQM4WLPB42YNUHOWWJSM.jpg&w=1440",
-        "publishedAt": "2026-12-18T15:05:05Z",
-        "content": "Disgraced Theranos founder Elizabeth Holmes filed a motion to vacate herconviction in federal court Thursday, the latest attempt to fight her convictions linked to the blood-testing start up.\r\nLawyer\u2026 [+155 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Oliver Renick",
-        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry - CNBC",
-        "description": null,
-        "url": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080",
-        "publishedAt": "2026-12-18T14:55:40Z",
-        "content": "Two days ago, the S&amp;P 500 was less than a half-percent away from going negative on the year.\u00a0\r\nIf that happens, it would be the only year in which the index made at least 28 new all-time highs an\u2026 [+1711 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Jeff Cox",
-        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates - CNBC",
-        "description": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-        "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
-        "publishedAt": "2026-12-18T14:32:22Z",
-        "content": "New York Federal Reserve President John Williams said Friday that artificial intelligence is creating demand in the economy that is driving up prices and likely will require higher interest rates.\r\n\"\u2026 [+2989 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Grace O'Donnell",
-        "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
-        "description": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
-        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d83aac9828642da36276f57bd5259a545ced5339c73ce3a4fe2de02acdece3a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3e85c52c-f529-4020-8ceb-da83e9ebed9c",
-        "publishedAt": "2026-12-18T13:54:45Z",
-        "content": "US stocks staged a third-day rally Friday after trading mixed in premarket hours. The rise comes after a blistering Thursday rally where investors likely took some profits and used Micron (MU) earnin\u2026 [+9071 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": "Holly Ramer, Amanda Swinhart",
-        "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity - AP News",
-        "description": "Natural gas is the most popular choice for home heating across the U.S., and the federal government expects most households will spend less to stay warm this winter. But there are some outliers in the latest forecast from the U.S. Energy Information Administr\u2026",
-        "url": "https://apnews.com/article/heating-costs-oil-winter-natural-gas-49d7833246b8204821e06565215f1a9f",
-        "urlToImage": "https://dims.apnews.com/dims4/default/89a1bbf/2147483647/strip/true/crop/6353x4234+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fe2%2Ff8%2F0f6cb660cf4d1a727f7aa05185e0%2Fd0cb365c90e340448d0eb9337c73a183",
-        "publishedAt": "2026-12-18T13:21:56Z",
-        "content": "VERSHIRE, Vt. (AP) Nate Thames knows a lot about fluctuating heating oil prices, and he has the spreadsheets to prove it. Yet even he was shocked this fall after the oil truck rumbled down his long, \u2026 [+4960 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Amelia Lucas",
-        "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound - CNBC",
-        "description": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
-        "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/107213156-1679494101937-gettyimages-1245629131-DARDEN_EARNS.jpeg?v=1797536424&w=1920&h=1080",
-        "publishedAt": "2026-12-18T12:53:28Z",
-        "content": "Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.\r\nThe rest\u2026 [+3315 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Gothamist"
-        },
-        "author": "https://gothamist.com/staff/walter-wuthmann",
-        "title": "NYC Council votes to overhaul Amazon's delivery model, defying threats of price hikes - Gothamist",
-        "description": "The retail giant had said the measure would add as much as $5 to each delivery and result in thousands of job cuts.",
-        "url": "https://gothamist.com/news/nyc-council-votes-to-overhaul-amazons-delivery-model-defying-threats-of-price-hikes",
-        "urlToImage": "https://api-prod.gothamist.com/images/362941/fill-1200x650|format-webp|webpquality-85/",
-        "publishedAt": "2026-12-18T12:42:00Z",
-        "content": "Amazons long-standing practice of using third-party companies to deliver packages to New Yorkers doors would be restricted under new legislation passed by the City Council on Thursday, despite the re\u2026 [+4894 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Barron's"
-        },
-        "author": "Al Root",
-        "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue - Barron's",
-        "description": "A Tesla Cybercab recently crashed into a road barrier in Austin, Texas. Investors need to be ready to evaluate those types of incidents.",
-        "url": "https://www.barrons.com/articles/tesla-stock-price-cybercab-crash-2a544026",
-        "urlToImage": "https://images.barrons.com/im-23723667/social",
-        "publishedAt": "2026-12-18T12:18:42Z",
-        "content": "To be sure, Japan spends in a year what the Pentagon spends in about three weeks, but the increase is still an opportunity for U.S. firms."
+        "author": "Riley Beggin",
+        "title": "Trump says he would like to fire Federal Reserve governor Lisa Cook - The Washington Post",
+        "description": "Earlier this week, a White House panel met to determine whether Cook should remain on the board of the central bank.",
+        "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-says-he-would-like-fire-federal-reserve-governor-lisa-cook/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FD47NJRFMU2JYU5HNMQP4XF26DQ.jpg&w=1200",
+        "publishedAt": "2026-12-19T15:40:41Z",
+        "content": "The Trump administration is approving the sale of about $6 billion in weapons to Israel despite the objections of House and Senate Democrats who had sought to halt the purchases.\r\nThe military sales \u2026 [+1745 chars]"
     },
     {
         "source": {
             "id": "axios",
             "name": "Axios"
         },
-        "author": "Emily Peck",
-        "title": "The U.S. economy may not be in a recession, but the housing market is - Axios",
-        "description": "\"Just, wow,\" Wall Street analysts say about one homebuilder's poor quarterly results.",
-        "url": "https://www.axios.com/2026/12/18/housing-homebuilder-lennar-rates",
-        "urlToImage": "https://images.axios.com/Ek0qMfajTB72akY3HwZgg4CxeR4=/1366x768/smart/2025/01/16/215702-1737064622402.jpg",
-        "publishedAt": "2026-12-18T12:02:39Z",
-        "content": "The latest: U.S. housing starts fell more than expected in November, down nearly 10% from a year earlier, per data out Thursday. Single-family construction hit its lowest level since the pandemic dee\u2026 [+3322 chars]"
+        "author": "Bradley Olson",
+        "title": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+        "description": "About two dozen senior safety leaders have exited top U.S. AI companies since June.",
+        "url": "https://www.axios.com/2026/12/19/ai-chernobyl-inside-the-ai-safety-brain-drain",
+        "urlToImage": "https://images.axios.com/30ErewApf85dwN5I5DYkex3q12U=/0x0:1920x1080/1366x768/2026/12/19/1797647545802.jpg",
+        "publishedAt": "2026-12-19T15:29:00Z",
+        "content": "About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an exodus that grew Friday with the resignation of a top Google leader who warned o\u2026 [+2948 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "Leslie Josephs",
-        "title": "Airlines bet on the rich like never before to fuel profits for years to come - CNBC",
-        "description": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-        "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
-        "publishedAt": "2026-12-18T12:00:01Z",
-        "content": "Airlines are shrinking their coach cabins to make room for growing numbers of travelers who will pay double, if not more, to fly, catering to high spenders in ways not seen since the middle of the la\u2026 [+10108 chars]"
+        "author": "Sarah Agostino",
+        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here\u2019s what may be on the table - CNBC",
+        "description": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+        "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108569277-1797006835670-gettyimages-2277874313-capitol-blue-skies-03.jpeg?v=1797007033&w=1920&h=1080",
+        "publishedAt": "2026-12-19T14:30:01Z",
+        "content": "A fresh round of changes aimed at improving the nation's retirement savings system could be on the agenda in the next session of Congress.\r\nWith Democrats poised to take control of both the House and\u2026 [+7331 chars]"
     },
     {
         "source": {
-            "id": null,
-            "name": "CNBC"
+            "id": "the-washington-post",
+            "name": "The Washington Post"
         },
-        "author": "Kai Nicol-Schwarz",
-        "title": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress - CNBC",
-        "description": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang\u2019s return as chief executive was announced in November.",
-        "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108573413-1797525214387-gettyimages-2310378862-ah702252_jecsmfu4.jpeg?v=1797525262&w=1920&h=1080",
-        "publishedAt": "2026-12-18T12:00:01Z",
-        "content": "This report is from this week's The Tech Download newsletter. Like what you see? You can subscribe\u00a0here.\r\nAnother week, another congressional grilling over the scandal around China's access to advanc\u2026 [+3083 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "AZFamily"
-        },
-        "author": "azfamily staff, Mickaela Castillo",
-        "title": "Arizona regulators approve APS rate increase after nearly 15-hour meeting - AZ Family",
-        "description": "The Arizona Corporation Commission approved a rate increase for APS customers after a meeting that lasted nearly 15 hours.",
-        "url": "https://www.azfamily.com/2026/12/18/arizona-regulators-approve-aps-rate-increase-after-nearly-15-hour-meeting/",
-        "urlToImage": "https://gray-kpho-prod.gtv-cdn.com/resizer/v2/7A5G3MSUGJFMJNDTYZZE33BSFA.JPG?auth=6fe317c9d7fecdc36d76b29875c36dea52526ca0566af0640a1b4491a5e87d29&width=1200&height=600&smart=true",
-        "publishedAt": "2026-12-18T11:33:00Z",
-        "content": "PHOENIX (AZFamily) In the new year, over a million Arizonans will pay more for electricity, after state regulators approved a rate increase over the objections of dozens of homeowners and business ow\u2026 [+2670 chars]"
+        "author": "Tim Craig",
+        "title": "After years of booming business, America\u2019s breweries are tapped out - The Washington Post",
+        "description": "ConfluxCity Brewing Company is one of hundreds of breweries closing as Americans drink less alcohol and enthusiasm for craft beer fades.",
+        "url": "https://www.washingtonpost.com/nation/2026/12/19/after-years-booming-business-americas-breweries-are-tapped-out/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/RLUHIG3QMNBN5NH3U55NW2K77U.jpg&w=1440",
+        "publishedAt": "2026-12-19T14:15:00Z",
+        "content": "PORTLAND, Mich. When Jim Hilligan and his wife opened ConfluxCity Brewing Company here in 2018, demand for their beer was so high that their initial 20-barrel batch ran dry within days.\r\nThe crush of\u2026 [+83 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Brian Sozzi",
-        "title": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
-        "description": "Be wary of sharp market rallies right now.",
-        "url": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/0999e2423ac581c5aa843e2fe39ca1a5b69ebada8f7e27291ff145547f7db680/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2025-09%2F2eb329d0-8e8a-11f0-bff7-92924c94c835",
-        "publishedAt": "2026-12-18T10:49:26Z",
-        "content": "Stocks just had a monster comeback. Don't buy the hype yet.\r\nThe Nasdaq Composite ripped 4.14% on Thursday, led by beaten-down names like embattled Nvidia (NVDA) with a 12% pop. The S&amp;P 500 surge\u2026 [+2692 chars]"
+        "author": "Amanda Garrity",
+        "title": "Amazon\u2019s Super Saturday sale starts today: Score last-minute Christmas deals from Apple, Yeti, Ugg, Ninja, Columbia and more - Yahoo",
+        "description": "Spotted: An adorable Lego build, snuggly Ugg throw and more gift-worthy markdowns that should arrive in time.",
+        "url": "https://shopping.yahoo.com/deals/article/amazons-super-saturday-sale-starts-today-score-last-minute-christmas-deals-from-apple-yeti-ugg-ninja-columbia-and-more-140731664.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/b535a46e8ac65882cbac86b7b442de420a4a34b45de61fd75e18982c142b40a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Feffccca5-35f5-44bd-bf65-d00dc37fbe6a",
+        "publishedAt": "2026-12-19T14:07:31Z",
+        "content": "I know, I know, gloves aren't exactly the most novel gift idea, but they're one of those things that many of us need to refresh every couple of winters. Touchscreen-friendly gloves are the goal, and \u2026 [+458 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Jared Blikre",
+        "title": "Micron's blowout earnings show why memory prices hold the key to its crashing stock: Chart of the Day - Yahoo Finance",
+        "description": "Micron's earnings Thursday were a Wall Street head-scratcher, but memory prices themselves are flashing a warning.",
+        "url": "https://finance.yahoo.com/markets/article/microns-blowout-earnings-show-why-memory-prices-hold-the-key-to-its-crashing-stock-chart-of-the-day-140000095.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/9cd1893007c1d315a743f481a01270c31095522d2f15503ab1d90725c427655c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff6065be7-7542-425c-975f-56911d47247f",
+        "publishedAt": "2026-12-19T14:00:00Z",
+        "content": "Micron's (MU) stock has been cut in half 10 times since the dot-com top in 2000, the latest just last month. Memory prices have a way of tipping off what comes next, and they're starting to talk agai\u2026 [+3586 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Jeran Wittenstein, Ryan Vlastelica",
+        "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market - Bloomberg",
+        "description": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked \u2014 at least temporarily.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iVS7R24jazAU/v7/1200x800.jpg",
+        "publishedAt": "2026-12-19T14:00:00Z",
+        "content": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked at least temporarily. \r\nFrom fears about the trillions of dollars being spent, to concerns over building data cent\u2026 [+218 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Debby Wu",
+        "title": "Taiwan to Investigate Firms Sanctioned by US Over Chip Diversion - Bloomberg",
+        "description": "Taiwan\u2019s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iSjRpCHWmfek/v1/1200x800.jpg",
+        "publishedAt": "2026-12-19T13:17:31Z",
+        "content": "Taiwans Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations. \r\nWe will cont\u2026 [+294 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Abcnews.com"
+        },
+        "author": "ABC News - Breaking News, Latest News and Videos",
+        "title": "Starship flight 16: SpaceX will try again for a historic double catch - ABC News - Breaking News, Latest News and Videos",
+        "description": null,
+        "url": "https://abcnews.com/US/starship-flight-16-spacex-historic-double-catch/story?id\\\\u003d139022353",
+        "urlToImage": null,
+        "publishedAt": "2026-12-19T12:55:34Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "the-wall-street-journal",
+            "name": "The Wall Street Journal"
+        },
+        "author": "Cristina Lourosa-Ricardo",
+        "title": "Would-Be Retirees Find Themselves Overexposed to Stocks - WSJ",
+        "description": "Plus, the gentle-parenting backlash, claiming Social Security early and the cultural highlights of 2026",
+        "url": "https://www.wsj.com/personal-finance/would-be-retirees-stocks-overexposed-a60ce7b8",
+        "urlToImage": "https://images.wsj.net/im-28441720/social",
+        "publishedAt": "2026-12-19T12:50:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "fox-news",
+            "name": "Fox News"
+        },
+        "author": null,
+        "title": "JFK collision revives decades-old fight over air traffic control that Canada settled 30 years ago - Fox News",
+        "description": "Jiwon Ma says air traffic control privatization won't erase aging infrastructure, workforce shortages and cybersecurity risks that follow the system.",
+        "url": "https://www.foxnews.com/politics/jfk-collision-revives-decades-old-fight-over-air-traffic-control-canada-settled-30-years-ago",
+        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/FAA-GROUND-STOP-FOX-NEWS-2.png",
+        "publishedAt": "2026-12-19T12:00:20Z",
+        "content": "For decades, flight delays, system outages and government shutdowns have revived calls to privatize the U.S. air traffic control system. The idea has yet to get off the ground.\r\nNow, a ground collisi\u2026 [+7459 chars]"
+    },
+    {
+        "source": {
+            "id": "al-jazeera-english",
+            "name": "Al Jazeera English"
+        },
+        "author": "Mohammad Albadri",
+        "title": "Why is the world fighting over AI chips? - Al Jazeera",
+        "description": "Governments are stopping shipments of advanced computer chips at borders.",
+        "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips",
+        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26316465392119-1795493874.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-19T11:37:45Z",
+        "content": "An artificial intelligence (AI) computer chip can fit into the palm of your hand, but training a single AI model can take thousands of them.\r\nWhen United States technology company Meta trained the la\u2026 [+9331 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Hamza Shaban",
+        "title": "Inflation is supposed to cool in 2027, but the flare-up risks are just around the corner - Yahoo Finance",
+        "description": "A hawkish stance is supposed to put an end to an inflationary mindset.",
+        "url": "https://finance.yahoo.com/economy/article/inflation-is-supposed-to-cool-in-2027-but-the-flare-up-risks-are-just-around-the-corner-110000718.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/d72b6e4f48181205b6da334864dc97bbe3307198c1ffc1074095c4e0bfbabbd8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7c0f9a64-d26b-4d2b-8ca1-007c727e526c",
+        "publishedAt": "2026-12-19T11:00:00Z",
+        "content": "By the end of 2027, forecasts show inflation cooling significantly, punctuating a prolonged struggle to achieve price stability and achieving what has been elusive to central bankers across two admin\u2026 [+3351 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Dee-Ann Durbin",
+        "title": "Why NeeDoh squishies have made \u2018every month like Christmas\u2019 for small toy stores - AP News",
+        "description": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row. Industry experts say that kind of staying power is unusual for a trendy toy. Demand for the colorful brand of squeezable, stretchy and collectible cubes, balls and other shap\u2026",
+        "url": "https://apnews.com/article/needoh-squishies-toy-stores-holiday-gifts-7a6a11365db27c4cd3b6c00866fb14e9",
+        "urlToImage": "https://dims.apnews.com/dims4/default/10216ce/2147483647/strip/true/crop/4810x3206+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fee%2F14%2Fe6343f7a912337655a17e9c184ae%2F5ba8dab8a464405c83fe68bde8a51708",
+        "publishedAt": "2026-12-19T10:29:36Z",
+        "content": "Its the stocking stuffer that just wont quit.\r\nNeeDoh squishies are high on many Christmas wish lists for the second year in a row, showing unusual staying power for a trendy toy. Demand for the stre\u2026 [+5674 chars]"
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Ana Altchek, Henry Chandonnet",
+        "title": "They went to college dreaming of six-figure tech jobs. In just 4 years, AI rewrote the rules for getting one. - Business Insider",
+        "description": "We followed seven computer science graduates breaking into the tech industry. The path to a full-time job is nothing like what was promised to them.",
+        "url": "https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b21aaba64802c1a54064f59?width=1200&format=jpeg",
+        "publishedAt": "2026-12-19T10:17:00Z",
+        "content": "When the class of 2026 arrived on America's campuses in late summer 2022, the dream in tech looked much the same as ever. You learned to code, landed an internship, got the offer, and then enjoyed a \u2026 [+18609 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Motley Fool"
+        },
+        "author": "Trevor Jennewine",
+        "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street - The Motley Fool",
+        "description": "Wall Street's median target price implies substantial upside for Nvidia shareholders.",
+        "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-worth-this-much-by-year-end-2027-wall-street/",
+        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F3752b0b6d888857fdb7abbe082176585d6437a7a-4000x2667.jpg&w=1200&op=resize",
+        "publishedAt": "2026-12-19T10:12:01Z",
+        "content": "Wall Street's median target price implies substantial upside for Nvidia shareholders.\r\nByTrevor JennewineDec 19, 2026 at 5:12AM EST\r\nKey Points\r\n<ul><li>Nvidia has a key competitive advantage in its \u2026 [+5713 chars]"
+    },
+    {
+        "source": {
+            "id": "the-washington-post",
+            "name": "The Washington Post"
+        },
+        "author": "Michelle Singletary",
+        "title": "Column | 3 smart moves to copy from Warren Buffett\u2019s $160 billion will - The Washington Post",
+        "description": "The surprisingly simple way Buffett wanted his wife\u2019s $100 million invested.",
+        "url": "https://www.washingtonpost.com/business/2026/12/19/here-are-3-things-copy-warren-buffetts-160-billion-will/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/346HI6F6XBDX3KD7XYQM3FXPJE.jpg&w=1440",
+        "publishedAt": "2026-12-19T10:02:31Z",
+        "content": "In F. Scott Fitzgeralds short story The Rich Boy, he writes: Let me tell you about the very rich. They are different from you and me.\r\nFitzgeralds characterization certainly fits todays crop of obsce\u2026 [+166 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "NPR"
         },
-        "author": "Bill Chappell",
-        "title": "Large states say they won't enforce the federal hemp THC ban. How will that work? - NPR",
-        "description": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-        "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5064x2849+0+264/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2F6a%2Fcbcb57734549972ce95ec8930eca%2Fgettyimages-2283702093.jpg",
-        "publishedAt": "2026-12-18T10:00:00Z",
-        "content": "A new federal ban on most hemp-derived THC products arrived last Friday like a death knell for businesses selling buzz-inducing seltzers and gummies. But a number of large states are saying they won'\u2026 [+7414 chars]"
+        "author": "Huo Jingnan",
+        "title": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+        "description": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb9%2Fb5%2F168df2524b74a57b8193e84a8b3c%2F3-images-2.png",
+        "publishedAt": "2026-12-19T10:00:00Z",
+        "content": "About eight days before the release of a new AI model in early 2026, Anthropic relaxed at least one part of its security standards that are meant to prevent model theft and misuse by bad actors, acco\u2026 [+8145 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNYcentral.com"
+            "name": "Tom's Guide"
         },
-        "author": "Hannah Devanny",
-        "title": "Pivotal rail spur to be completed soon as Micron construction progresses - WSTM",
-        "description": "CNY Central has an update on the Micron site in Clay, where major progress has been made. The project that is set to be completed soon is the rail spur. For neighbors, this is probably the most exciting portion of the pr",
-        "url": "https://cnycentral.com/news/local/pivotal-rail-spur-to-be-completed-soon-as-micron-construction-progresses",
-        "urlToImage": "https://cnycentral.com/resources/media2/16x9/1280/1320/center/90/945bfda3-db15-439d-84e9-9cdf9f6e9a5d-Micron1.png",
-        "publishedAt": "2026-12-18T09:16:16Z",
-        "content": "CLAY, N.Y. CNY Central has an update on the Micron site in Clay, where major progress has been made. The project that is set to be completed soon is the rail spur. For neighbors, this is probably the\u2026 [+1784 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Vahid Karaahmetovic",
-        "title": "German semiconductor stocks fall after Micron\u2019s post-earnings slump - Yahoo Finance",
-        "description": "Investing.com -- U.S. semiconductor stocks fell in premarket trading on Friday after U.S. peer Micron Technology tumbled following its quarterly report, weig...",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/german-semiconductor-stocks-fall-micron-081355704.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/150afeec82b96c8edfb05d7e98a23e7e5f1e6917dc328e2c1a7c8ecc4d4736fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fcv%2Fapiv2%2Fsocial%2Fimages%2Fyahoo_default_logo-1200x1200.png",
-        "publishedAt": "2026-12-18T08:13:55Z",
-        "content": "Investing.com -- U.S. semiconductor stocks fell in premarket trading on Friday after U.S. peer Micron Technology tumbled following its quarterly report, weighing on chip names in a volatile AI trade \u2026 [+2423 chars]"
+        "author": "Kaycee Hill",
+        "title": "Stay safe from the AI \u2018hackpocalypse\u2019 with these 4 easy steps to keep yourself protected - Tom's Guide",
+        "description": "AI scams and major service outages are on the rise, so take these four straightforward steps now to safeguard your accounts and home network.",
+        "url": "https://www.tomsguide.com/ai/why-the-ai-hackpocalypse-has-the-internet-on-edge-and-4-things-you-need-to-do-right-now-to-protect-yourself",
+        "urlToImage": "https://cdn.mos.cms.futurecdn.net/RkBrAwTPRMQPneNjmtUYaW-2000-80.jpg",
+        "publishedAt": "2026-12-19T09:30:00Z",
+        "content": null
     }
 ]
