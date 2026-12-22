@@ -1,80 +1,67 @@
 [
     {
         "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Louis Casiano",
+        "title": "SpaceX shares land in kids' Trump Accounts: 'Just incredible' - Fox Business",
+        "description": "Meta description: SpaceX shares began hitting Trump Accounts on Monday as Elon Musk fulfills his post-IPO pledge to donate stock to eligible American children.",
+        "url": "https://www.foxbusiness.com/personal-finance/spacex-shares-land-kids-trump-accounts-incredible",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/01/0/0/donald-trump-accounts-pointing.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-21T17:47:00Z",
+        "content": "Shares of SpaceX began reaching Trump Account holders on Monday, fulfilling the company's pledge to donate stock to American children.\r\nElon Musk, who founded SpaceX in 2002, pledged to give eligible\u2026 [+2246 chars]"
+    },
+    {
+        "source": {
             "id": "the-washington-post",
             "name": "The Washington Post"
         },
-        "author": "Nitasha Tiku",
-        "title": "He studied AI\u2019s inner mind at Google. He wants the world to know what he\u2019s seeing. - The Washington Post",
-        "description": "He led the company\u2019s efforts to understand what AI is really doing. Then he resigned with a warning.",
-        "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/YB5X2E2E36UPKJ4EUSQHLLBLLI_size-normalized.jpg&w=1440",
-        "publishedAt": "2026-12-20T22:23:56Z",
-        "content": "The companies pushing artificial intelligence tools into schools, businesses and critical infrastructure say they dont fully understand how or why their systems arrive at an answer. \r\nNeel Nanda led \u2026 [+567 chars]"
+        "author": "Ian Duncan",
+        "title": "Top Democrats warn Nvidia\u2019s $13 billion deal could cement its AI dominance - The Washington Post",
+        "description": "Sens. Chuck Schumer (New York) and Elizabeth Warren (Massachusetts) called on the Justice Department to consider blocking a major acquisition by the chipmaker.",
+        "url": "https://www.washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/73QMAWRTXO6ZVGR44VBHALHCNM.JPG&w=1440",
+        "publishedAt": "2026-12-21T17:31:52Z",
+        "content": "In a letter to Justice Department antitrust officials, senators previewed their widening scrutiny of the AI chip company.\r\nDecember 21, 2026 at 5:00 a.m. EST7 minutes ago"
     },
     {
         "source": {
             "id": null,
-            "name": "PoPville"
+            "name": "Fox Business"
         },
-        "author": "Prince Of Petworth",
-        "title": "\u201cUrgent tip: Suspected multi-merchant credit card-testing incident affecting Washington, DC customers\u201d - PoPville",
-        "description": "Douglas writes: \"DC Area friends, anyone else get their credit cards hit with fraudulent attempted transactions last night? This was deeply unpleasant to wake up to today.\" and \"Dear PoPville, PSA me, my husband, and three of our friends had fraudulent charge\u2026",
-        "url": "https://www.popville.com/2026/12/urgent-tip-suspected-multi-merchant-credit-card-testing-incident-affecting-washington-dc-customers/",
-        "urlToImage": "https://www.popville.com/wp-content/uploads/2026/12/IMG_7674.jpeg",
-        "publishedAt": "2026-12-20T19:24:48Z",
-        "content": null
+        "author": "Eric Revell",
+        "title": "How to claim a share of Apple\u2019s $250M Siri settlement - Fox Business",
+        "description": "Eligible U.S. iPhone buyers have until Monday to file a claim in the $250 million Siri Apple Intelligence settlement, with estimated payments of $25 per device, and potentially up to $95.",
+        "url": "https://www.foxbusiness.com/markets/how-claim-share-apples-250m-siri-settlement",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/apple-iphone-15-store.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-21T17:06:00Z",
+        "content": "Eligible iPhone buyers have until Monday to file a claim for potential compensation under a class-action settlement over missing Siri Apple Intelligence features.\r\nApple has denied wrongdoing, though\u2026 [+2592 chars]"
+    },
+    {
+        "source": {
+            "id": "cbs-news",
+            "name": "CBS News"
+        },
+        "author": "Josh  Boswell",
+        "title": "Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist - CBS News",
+        "description": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology.",
+        "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+        "urlToImage": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/7d067058-7016-47b4-934d-070c9c5a1045/thumbnail/1200x630/8f27648922814ec32b30a5d7b0deee25/gettyimages-2278029370.jpg",
+        "publishedAt": "2026-12-21T16:14:20Z",
+        "content": "A Taiwanese company that the U.S. Department of Commerce added to its trade blacklist on Friday had been identified six months ago in a State Department cable as the hub of an alleged $200 million Nv\u2026 [+6891 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Yahoo Entertainment"
+            "name": "MarketWatch"
         },
-        "author": "Rudro Chakrabarti",
-        "title": "Elon Musk joins Trump's former AI czar in slamming Warren Buffett's will. His wife and kids got 0.1% of his $160B riches - Yahoo Finance",
-        "description": "David Sacks says Buffett gave to charity so the press would leave him alone, or to win a glowing obituary. Musk agreed. Buffett\u2019s son says the money was alwa...",
-        "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-joins-trumps-former-191500225.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/354fd1d616b74e5c7bb2948dd6e4f63d5319e8e741239d924b7adec384f5d655/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmoneywise_327%2F5b7c299521bf235923b6d9d94db51056.jpg",
-        "publishedAt": "2026-12-20T19:15:00Z",
-        "content": "Getty Images\r\nElon Musk is siding with venture capitalist David Sacks in a fierce debate on how Warren Buffett divided his fortune.\r\nSacks, President Donald Trump's former White House AI and crypto c\u2026 [+11977 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "The Conversation Africa"
-        },
-        "author": "Melissa Lee",
-        "title": "\u2018Dumping carcasses of raw meat onto our table\u2019: what happened to mathematics in 2026 - The Conversation",
-        "description": "In 2026, mathematicians were overwhelmed with a barely conceivable avalanche of AI-powered discoveries.",
-        "url": "https://theconversation.com/dumping-carcasses-of-raw-meat-onto-our-table-what-happened-to-mathematics-in-2026-299094",
-        "urlToImage": "https://images.theconversation.com/files/778633/original/file-20261215-62-5xddl2.png?ixlib=rb-4.1.1&rect=0%2C183%2C2560%2C1280&q=45&auto=format&w=1356&h=668&fit=crop",
-        "publishedAt": "2026-12-20T19:08:52Z",
-        "content": "2026 has been a frighteningly eventful year for mathematics and artificial intelligence (AI). It started with excitement: a small flurry of new results proved with AI assistance. \r\nNow, as we approac\u2026 [+7895 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "New York Post"
-        },
-        "author": "Jeremy Louwerse",
-        "title": "Exclusive | The half-mile of hell plaguing SoCal\u2019s $1.3B ultra-luxe new airport: \u2018Shocked to see it\u2019 - New York Post",
-        "description": "For some fliers the surprising squalor is one of the first things they see after walking through the new luxurious air terminal.",
-        "url": "https://nypost.com/2026/12/20/us-news/filthy-la-homeless-rvs-line-metrolink-walk-to-new-1-3b-burbank-airport-terminal/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/11/newspress-collage-w5srtamfa-1795641867978.jpg?quality=75&strip=all&1795623920&w=1200",
-        "publishedAt": "2026-12-20T19:00:00Z",
-        "content": "It\u2019s truly a tale of two cities.\r\nA road leading from Burbanks new billion-dollar airport exposes the stark divide between two neighboring cities with homeless encampments and filth lining the Los An\u2026 [+6931 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "TheStreet"
-        },
-        "author": "TheStreet",
-        "title": "Micron CEO drops a bombshell after Micron\u2019s huge earnings beat - TheStreet",
+        "author": "MarketWatch",
+        "title": "Stock Market Today: Dow rises 300 points, S&P 500 and Nasdaq set to climb for 4th day; Anthropic slumps after joining key tech index: live updates - MarketWatch",
         "description": null,
-        "url": "https://www.thestreet.com/investing/stocks/mu-micron-ceo-sanjay-mehrotra-says-data-center-demand-is-stronger-than-the-company-projected",
+        "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-cybersecurity-stocks-openai-ai-agents-rogue",
         "urlToImage": null,
-        "publishedAt": "2026-12-20T18:40:56Z",
+        "publishedAt": "2026-12-21T16:13:00Z",
         "content": null
     },
     {
@@ -82,91 +69,39 @@
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Ines Ferr\u00e9",
-        "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness - Yahoo Finance",
-        "description": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impre...",
-        "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/a36c73505d6b5b5e9fd031c7f1d504e0fb4098cf57623037e5b97e63d64787e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F17fb7d72-0cf4-4c77-a34a-827fc44be025",
-        "publishedAt": "2026-12-20T18:29:42Z",
-        "content": "Wall Street has been eyeing signals that a seasonal Santa Claus rally may already be in motion. While a positive December isn't a done deal yet, strategists point to growing optimism heading into the\u2026 [+3448 chars]"
+        "author": "Rani Molla",
+        "title": "Anthropic stock sinks 10% on its first day in the Nasdaq-100 - Yahoo Finance",
+        "description": "Anthropic stock fell on Monday, putting shares on track for their worst day since going public last month.",
+        "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-10-on-its-first-day-in-the-nasdaq-100-155354200.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/4374671a814536f4ef6844a5d3ec1f1c50af1ef9305c725d5792e633ad6e8b63/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F111ed27b-07a9-41c3-ac9a-741fc03249f5",
+        "publishedAt": "2026-12-21T15:53:54Z",
+        "content": "Anthropic (ANT) stock plunged over 10% in early trading Monday, putting it on track for its worst day since going public last month, as the AI giant joined the Nasdaq-100prior to market open.\r\nThe Cl\u2026 [+1294 chars]"
     },
     {
         "source": {
-            "id": "the-washington-post",
-            "name": "The Washington Post"
+            "id": "nbc-news",
+            "name": "NBC News"
         },
-        "author": "Shira Ovide",
-        "title": "The trillion-dollar gamble on America\u2019s economic future is looking more uncertain - The Washington Post",
-        "description": "Delayed data centers, rising debt and disappointing sales suggest trouble ahead for the tech industry that could spread into the wider economy.",
-        "url": "https://www.washingtonpost.com/technology/2026/12/20/economists-fed-are-worried-ai-boom-is-bubble-set-burst/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/IDHFGX5TKNAKBJTF6F43BLIWO4.jpg&w=1440",
-        "publishedAt": "2026-12-20T18:00:00Z",
-        "content": "Delayed data centers, rising debt and disappointing sales suggest trouble ahead for the tech industry that could spread into the wider economy.\r\nDecember 20, 2026 at 5:00 a.m. EST8 minutes ago"
+        "author": "Daniel Arkin, Bella LoBue, Emma Butts",
+        "title": "Cyberattacks disrupt online services at Duke University and Carnegie Mellon University - NBC News",
+        "description": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.",
+        "url": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261221-duke-rs-45659b.jpg",
+        "publishedAt": "2026-12-21T15:23:00Z",
+        "content": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.\r\nMeanwhile, \u2026 [+2264 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "CNBC"
         },
-        "author": "Garrett Downs",
-        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House - CNBC",
-        "description": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
-        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
-        "publishedAt": "2026-12-20T17:39:54Z",
-        "content": "The Senate unanimously passed chip export controls overnight aimed at choking off China's ability to acquire the most advanced American artificial intelligence compute, as the Nvidia scandal continue\u2026 [+3071 chars]"
-    },
-    {
-        "source": {
-            "id": "fox-news",
-            "name": "Fox News"
-        },
-        "author": null,
-        "title": "Costco's prepared foods ranked best to worst \u2014 and dead last is an oily comfort-food flop - Fox News",
-        "description": "Kirkland Signature Rotisserie Chicken earns a near-perfect 9.5 score from two chefs in a Food & Wine taste test that ranked 11 Costco prepared foods. In dead last was an oily comfort food.",
-        "url": "https://www.foxnews.com/food-drink/costco-prepared-foods-ranked-best-worst-dead-last-oily-comfort-food-flop",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/costco-food-court-bbq-beef-brisket-sandwich-sign-2014-enhanced.jpg",
-        "publishedAt": "2026-12-20T17:34:52Z",
-        "content": "With many shoppers appreciating its rotating item selection, low prices and the ability to buy ingredients in bulk, popular warehouse retailer Costco has a very loyal fan base.\r\nThe prepared foods at\u2026 [+3099 chars]"
-    },
-    {
-        "source": {
-            "id": "cnn",
-            "name": "CNN"
-        },
-        "author": "Jordan Valinsky",
-        "title": "Benihana is betting people want its food \u2014 without the show - CNN",
-        "description": "Benihana built its reputation on producing a spectacle. But the 62-year-old company thinks part of its future lies in the opposite experience: fast-casual dining.",
-        "url": "https://www.cnn.com/2026/12/20/food/benihana-express-launch",
-        "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/benihana-express-denver-signage.jpg?c=16x9&q=w_800,c_fill",
-        "publishedAt": "2026-12-20T17:00:23Z",
-        "content": "Summary\r\n<ul><li>Benihana is rolling out a fast-casual spinoff called Benihana Express, trading its hibachi show for ordering kiosks and small tables.</li><li>The 62-year-old chain aims to compete wi\u2026 [+5087 chars]"
-    },
-    {
-        "source": {
-            "id": "business-insider",
-            "name": "Business Insider"
-        },
-        "author": "Lauren Edmonds",
-        "title": "WellSky locks customers out of some healthcare platforms after detecting 'suspicious activity' - Business Insider",
-        "description": "WellSky said it detected \"suspicious activity\" that required \"immediate attention.\" As a result, it took certain systems offline.",
-        "url": "https://www.businessinsider.com/wellsky-service-outages-healthcare-software-technology-ai-suspicious-activity-2026-12#article",
-        "urlToImage": "https://i.insider.com/6b26a0fb666adb1ee15a4211?width=1200&format=jpeg",
-        "publishedAt": "2026-12-20T16:58:00Z",
-        "content": "Another day, another service outage caused by \"suspicious activity.\"\r\nSome customers of WellSky, a Kansas-based healthcare software company, are weathering service disruptions this weekend. As of Sun\u2026 [+2161 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Gothamist"
-        },
-        "author": "https://gothamist.com/staff/brigid-bergin",
-        "title": "NY Gov. Hochul vetoes balcony solar and surveillance pricing bills - Gothamist",
-        "description": "They were among nearly 200 bills that Hochul had to sign or veto by Saturday night.",
-        "url": "https://gothamist.com/news/ny-gov-hochul-vetoes-balcony-solar-and-surveillance-pricing-bills",
-        "urlToImage": "https://api-prod.gothamist.com/images/348783/fill-1200x650|format-webp|webpquality-85/",
-        "publishedAt": "2026-12-20T16:10:00Z",
-        "content": "Gov. Kathy Hochul vetoed a bill Saturday that would have allowed apartment dwellers in New York to install plug-in portable solar panels to generate electricity for their homes and cut back on utilit\u2026 [+3830 chars]"
+        "author": "Oliver Renick",
+        "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet - CNBC",
+        "description": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+        "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108575469-1797865272594-gettyimages-2310363950-AFP_E36E697.jpeg?v=1797865326&w=1920&h=1080",
+        "publishedAt": "2026-12-21T15:09:00Z",
+        "content": "Here's a whale worth watching.\r\nSomeone who made $300 million timing the stock market low in March is now sizing up another monster trade for a potential billion-dollar payoff if the S&amp;P 500 surg\u2026 [+2943 chars]"
     },
     {
         "source": {
@@ -174,89 +109,102 @@
             "name": "Space.com"
         },
         "author": "https://www.space.com/author/tariq-malik, https://www.space.com/author/josh-dinner, https://www.space.com/author/mike-wall",
-        "title": "SpaceX Starship Flight 16 live updates: SpaceX eyes weather for Starship launch today - Space",
+        "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort - Space",
         "description": "SpaceX will try to make history with the first full recovery of an orbital rocket on Starship Flight 16, the last Starship launch of 2026.",
-        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-20-2026-starship-launch-double-landing-attempt",
+        "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
         "urlToImage": "https://cdn.mos.cms.futurecdn.net/svZxPycMciqLYYCsW68eae-2500-80.jpg",
-        "publishedAt": "2026-12-20T16:05:47Z",
-        "content": "2026-12-19T15:39:34.333ZT-1 day to last Starship launch of 2026\r\nSpaceX test-fires a Super Heavy booster on Dec. 11, 2026 to prepare for the 16th test flight of its Starship megarocket. (Image credit\u2026 [+5183 chars]"
+        "publishedAt": "2026-12-21T15:07:33Z",
+        "content": "2026-12-21T15:07:31.665ZIt's launch day (again) for SpaceX Starship Flight 16\r\nGood morning, Space Fans!\r\nIt is launch day once again for SpaceX's Starship Flight 16 test flight\r\n after a fuel leak a\u2026 [+9155 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Motley Fool"
+            "name": "CNBC"
         },
-        "author": "Sean Williams",
-        "title": "A Damning New Inflation Report Spells Disaster for President Donald Trump's Economy and Wall Street's AI-Fueled Stock Market - The Motley Fool",
-        "description": "Elevated inflation is no longer just a story about Trumpflation.",
-        "url": "https://www.fool.com/investing/2026/12/20/damning-new-inflation-report-spells-disaster-for-donald-trump-economy-and-wall-street-ai-fueled-stock-market/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F456017b7b4faec29d33a32febce0c95c2fed97ce-3000x2000.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-20T16:01:01Z",
-        "content": "Elevated inflation is no longer just a story about Trumpflation.\r\nBySean WilliamsDec 20, 2026 at 11:01AM EST\r\nKey Points\r\n<ul><li>Though the Dow Jones Industrial Average, S&amp;P 500, and Nasdaq Comp\u2026 [+6938 chars]"
+        "author": "Catriona Marangi",
+        "title": "Capital One to buy Cars.com for about $993 million - CNBC",
+        "description": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&w=1920&h=1080",
+        "publishedAt": "2026-12-21T14:43:00Z",
+        "content": "Capital Oneannounced Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million. \r\nThe acquisition will expand Capital One Auto's portfolio, which includes Aut\u2026 [+834 chars]"
     },
     {
         "source": {
-            "id": null,
-            "name": "New York Post"
+            "id": "the-washington-post",
+            "name": "The Washington Post"
         },
-        "author": "Andrea Palladino",
-        "title": "Costco is slashing prices on these popular items thanks to a massive tariff windfall - New York Post",
-        "description": "Costco shoppers can look forward to lower prices on popular items in the new year.",
-        "url": "https://nypost.com/2026/12/20/lifestyle/costco-announces-major-price-drops-using-supreme-court-tariff-rebates/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/152752752.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-12-20T15:55:00Z",
-        "content": "Costco shoppers can look forward to lower prices on popular items in the new year.\r\nExecutives of the grocery warehouse giant announced Costco is using millions of dollars in tariff refunds to slash \u2026 [+3216 chars]"
+        "author": "Jed Portman",
+        "title": "7 of the best small grocery chains in America - The Washington Post",
+        "description": "We reached out to experts for their thoughts on some of the can\u2019t-miss grocery stores around the country.",
+        "url": "https://www.washingtonpost.com/food/2026/12/21/7-best-small-grocery-chains-america/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/FEKFG7Z4M3M6KLQZWVKTBS5Q7Q_size-normalized.JPG&w=1440",
+        "publishedAt": "2026-12-21T14:29:59Z",
+        "content": "We all have our travel priorities.Some of us want to read every plaque on the side of the road. Others have to find the best local dive bars or ice cream shops. I look for grocery stores with persona\u2026 [+4 chars]"
     },
     {
         "source": {
-            "id": "axios",
-            "name": "Axios"
+            "id": "usa-today",
+            "name": "USA Today"
         },
-        "author": "Ben Berkowitz",
-        "title": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios",
-        "description": "Jensen Huang and Elon Musk are pushing back.",
-        "url": "https://www.axios.com/2026/12/20/anthropic-claude-research-nvidia-musk-ai",
-        "urlToImage": "https://images.axios.com/QDUVJ322vCyonHL8PNpSXMbZ5EU=/1366x768/smart/2020/11/10/174611-1605030371153.jpg",
-        "publishedAt": "2026-12-20T15:39:22Z",
-        "content": "Catch up quick: Anthropic co-founder Sam McCandlish announced Friday night that the company would block the external use of some future Claude models for research into pretraining large language mode\u2026 [+3125 chars]"
-    },
-    {
-        "source": {
-            "id": "fox-news",
-            "name": "Fox News"
-        },
-        "author": null,
-        "title": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line - Fox News",
-        "description": "New fare tiers from Norwegian Cruise Line make most deposits nonrefundable, and a travel expert says passengers should consider cancel \"for any reason\" insurance.",
-        "url": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/11/passengers-disembarking-norwegian-joy-costa-maya.jpg",
-        "publishedAt": "2026-12-20T15:00:14Z",
-        "content": "A major cruise line is making big changes to how travelers can book and cancel their trips.\r\nBookings made with Norwegian Cruise Line after Dec. 10, 2026, now face steeper cancellation fees and tight\u2026 [+4453 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Tastingtable.com"
-        },
-        "author": "Deepak Narayanan",
-        "title": "3 Fast Food Chains With Higher-Quality Roast Beef Sandwiches Than Arby's - Tasting Table",
-        "description": "Arby's is the pioneer when it comes to fast food roast beef sandwiches, but chains like Culver's, Lion's Choice, and Roy Rogers are higher quality",
-        "url": "https://www.tastingtable.com/2345908/fast-food-chains-high-quality-roast-beef-sandwiches-arbys/",
-        "urlToImage": "https://www.tastingtable.com/img/gallery/3-fast-food-chains-with-higher-quality-roast-beef-sandwiches-than-arbys/l-intro-1797281572.jpg",
-        "publishedAt": "2026-12-20T14:30:00Z",
-        "content": "There's a reason Arby's is the first name that comes to mind when you think of a chain restaurant roast beef sandwich.\u00a0After all, Arby's is the pioneer of the roast beef sandwich in a fast food conte\u2026 [+1202 chars]"
+        "author": "Natalie Neysa Alund",
+        "title": "Granola bars sold at Walmart, Amazon recalled: You may lose a tooth - USA Today",
+        "description": "Customer complaints led to the voluntary recall of this granola bar product. Here's why it is being pulled from shelves.",
+        "url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/21/granola-sold-walmart-amazon-recalled-gomacro/93330265007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/21/USAT/93330412007-go-macro-recall.png?crop=1106,623,x0,y80&width=1106&height=623&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-21T14:27:00Z",
+        "content": "Several lots of granola bars are being recalled across the United States amid concerns the food may present a choking risk or cause a dental injury.\r\nThe U.S. Food and Drug Administration (FDA) on De\u2026 [+2519 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "Jared Blikre",
-        "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day - Yahoo Finance",
-        "description": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
-        "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/5095f363bb6d38562db4f0edec169e5ff0fdf14c9c91180d59af46f4c818ec4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F39c634e0-7a70-49f1-9abf-ce93b2815249",
-        "publishedAt": "2026-12-20T14:00:00Z",
-        "content": "In 1865, British economist William Stanley Jevons noticed that better steam engines didn't save Britain any coal. They made it burn more. Big Tech is now betting a huge swath of the US economy on the\u2026 [+4092 chars]"
+        "author": "Rani Molla",
+        "title": "Broadcom stock wavers after report reveals deeper financial ties to OpenAI - Yahoo Finance",
+        "description": "Reports that Broadcom has agreed to backstop billions in funding for OpenAI's Jalape\u00f1o chip have spooked investors amid the frontier AI company's extensive s...",
+        "url": "https://finance.yahoo.com/markets/stocks/article/broadcom-stock-wavers-after-report-reveals-deeper-financial-ties-to-openai-140544391.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/80369fd9d45f3d7e2d5e0e810c506d2b56fe57264d7e0afb956060fca2f771a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F19e6ac5c-c309-4815-826b-cf09e032342d",
+        "publishedAt": "2026-12-21T14:05:44Z",
+        "content": "Broadcom (AVGO) stock wavered in premarket trading on Monday, potentially bucking a broader tech rally after a report that the chipmaker is taking on more financial risk to help fund the rollout of O\u2026 [+1745 chars]"
+    },
+    {
+        "source": {
+            "id": "the-washington-post",
+            "name": "The Washington Post"
+        },
+        "author": "Elizabeth Dwoskin, Pranshu Verma, Andrew Ba Tran, Riley Beggin",
+        "title": "Inside Trump\u2019s rush to invest billions of taxpayer dollars in private companies - The Washington Post",
+        "description": "As top aides who came from Wall Street push the unconventional strategy, eight of the 42 firms in the Post analysis have ties to current or former administration  officials, advisers or their family members.",
+        "url": "https://www.washingtonpost.com/technology/2026/12/21/inside-trumps-rush-invest-billions-taxpayer-dollars-private-companies/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/D7PQ3N2PCRGV7JMDSELT4F2TNE.jpg&w=1440",
+        "publishedAt": "2026-12-21T13:52:19Z",
+        "content": "In August, the Pentagon said that it would pay $85 million to purchase shares in a nine-month-old company that had no website or publicly listed owner, whose corporate address, according to public re\u2026 [+58 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "Kitco",
+        "title": "Gold and silver prices ease as Treasury yields breach 5%, investors await PCE data \u2013 Kitco AM Report - Kitco",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNc3NJallGVFRBQUp4cmoxMGpHbE4yV3A2U0lMQ2V6WWIzVkJ0UEhRY0sxaXNSN1dvcWdCcGx2Mm9LMHM5UkZkZjkxVE5qd3A2RlNHX0RXTExUTVQ5RzZpTDRRR2pqQjBvQ2QxZFpvOTAzUlRlVHE0TGxBajRtWjZGVXlZbC1JOGN5Y2tDSWEteTlnRk9mdEIwcFdSbnM0dWtYX3B6cGpBX1BWMmY1d3ZpUEtVVEIzb3ctRlE?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-21T13:49:27Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "axios",
+            "name": "Axios"
+        },
+        "author": "Madison Mills",
+        "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI - Axios",
+        "description": "A handful of AI executives are increasingly deciding who gets access to the highest levels of frontier intelligence and at what price.",
+        "url": "https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models",
+        "urlToImage": "https://images.axios.com/eLXBYoxTgPPe22VoPe2X5jcXm_4=/0x0:1280x720/1366x768/2026/12/21/1797822288643.jpg",
+        "publishedAt": "2026-12-21T13:47:28Z",
+        "content": "OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners, proposals that some businesses see as coercive, sources told A\u2026 [+4481 chars]"
     }
 ]
