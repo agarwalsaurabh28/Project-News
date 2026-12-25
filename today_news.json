@@ -1,159 +1,81 @@
 [
     {
         "source": {
-            "id": "cbs-news",
-            "name": "CBS News"
+            "id": "usa-today",
+            "name": "USA Today"
         },
-        "author": "Josh  Boswell, Matt  Clark",
-        "title": "China's pursuit of $500 million in Nvidia chips hid in plain sight, corporate filings reveal - CBS News",
-        "description": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
-        "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
-        "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
-        "publishedAt": "2026-12-23T18:36:32Z",
-        "content": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China \u2014 and disclosed those arrangements in public filings, a CB\u2026 [+11786 chars]"
+        "author": "James Powel, Janet Loehrke, Doyle Rice, Julia Gomez, Dinah Voyles Pulver",
+        "title": "Christmas chaos: Winter storms delay over 3,000 flights. Live updates - USA Today",
+        "description": "Santa and his reindeer are already delivering presents across the globe, but those planning to fly in the U.S. may not be so lucky.",
+        "url": "https://www.usatoday.com/story/news/weather/2026/12/24/holiday-travel-winter-storms-weather-updates--live/93368564007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/24/USAT/93371206007-storms-dec-24-2026.jpg?crop=2019,1136,x0,y0&width=2019&height=1136&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-24T20:40:00Z",
+        "content": "3:40 pm ETShare this update\r\nRain on the Rose Parade again? Storm threatens New Year's tradition\r\nDinah Voyles Pulver\r\nCould rain interrupt Rose Bowl festivities in Pasadena for the second year in a \u2026 [+20147 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "New York Post"
+            "name": "Kstp.com"
         },
-        "author": "Andrea Palladino",
-        "title": "Pizza chain files for bankruptcy & admits \u2018ticking clock\u2019 - New York Post",
-        "description": "This beloved pizza chain kneads financial relief.",
-        "url": "https://nypost.com/2026/12/23/lifestyle/pizza-chain-files-for-bankruptcy-admits-ticking-clock/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-aian6ehbn-1798042034456.jpg?quality=75&strip=all&1798024048&w=1200",
-        "publishedAt": "2026-12-23T16:33:00Z",
-        "content": "This beloved pizza chain kneads financial relief.\r\nFlorida-based pizza franchise Rustic Doughworks LLC filed for Chapter 11 bankruptcy on Sunday as it faces crushing loan debt in the U.S. Bankruptcy \u2026 [+2971 chars]"
+        "author": "Sabrina Salguero Del Cid",
+        "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays - 5 EYEWITNESS NEWS",
+        "description": "A Delta Air Lines plane went off the paved surface at Minneapolis-St. Paul International Airport on Thursday morning amid snowy and slippery conditions.",
+        "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
+        "urlToImage": "https://kstp.com/wp-content/uploads/2026/12/DELTA-PLANE.png",
+        "publishedAt": "2026-12-24T19:18:45Z",
+        "content": "The plane was carrying 190 passengers and six crew members. At this time, no injuries have been reported, Delta says.\r\nWe\u2019re off the taxiway due to some icing, and we\u2019re slightly on the runway, Air T\u2026 [+791 chars]"
     },
     {
         "source": {
-            "id": "google-news",
-            "name": "Google News"
+            "id": "the-wall-street-journal",
+            "name": "The Wall Street Journal"
         },
-        "author": "CNBC",
-        "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia - CNBC",
+        "author": "WSJ",
+        "title": "Exclusive | New York City Mansion Sells for a Record-Breaking $136.25 Million - WSJ",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XUnpvNTZsRDZ1eVltaF9BeDlmcFlrZVdMaHpDbmlyelM0UXZZZ3pEN2d4VVBTT2k2REFBSUg1T2RhSktrdjFvZ1IxSDVLUE5OWExWTk1mUU5yclN2d2Mya1hOUHRqN3BvOGljM1pVTHFDMFo2UXfSAXtBVV95cUxQelpScFNGV00zX2xqX0pENXF5NEhmem1RNFlERDBXb1R2cHpSSEd0Y05pRGU2ZWVsWUlScUwySlRKRE5PZDRVcnN5Umt5N2FITU91a0tJdEJ0WnpXT0VwYmNTVWFyUWhlYURZMm9ZNzdpWjlReVdlQjNUazQ?oc=5",
+        "url": "https://www.wsj.com/real-estate/luxury-homes/manhattan-single-family-home-record-west-village-mansion-769550ca",
         "urlToImage": null,
-        "publishedAt": "2026-12-23T16:24:03Z",
+        "publishedAt": "2026-12-24T18:58:27Z",
         "content": null
     },
     {
         "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
+            "id": null,
+            "name": "CNBC"
         },
-        "author": "Matthew Perrone",
-        "title": "FDA will decide next year whether to approve the first psychedelic medicine for depression - AP News",
-        "description": "A federal decision on whether to approve the first psychedelic drug for depression won't happen until next year. Drugmaker Compass Pathways said Wednesday that U.S. health officials have set a target date of early July for its experimental drug, which is made\u2026",
-        "url": "https://apnews.com/article/psilocybin-fda-psychedelic-trump-compass-0dacb9435e033dd12be53dc57f7e5d71",
-        "urlToImage": "https://dims.apnews.com/dims4/default/065de56/2147483647/strip/true/crop/5713x3809+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F89%2F22%2F26b589d6d7322e645482d019c516%2F68c98137726649de98289dd8b6687fba",
-        "publishedAt": "2026-12-23T16:20:00Z",
-        "content": "WASHINGTON (AP) U.S. health regulators wont decide until next year whether to approve a closely watched depression drug made with psilocybin, the mind-altering ingredient from magic mushrooms. If app\u2026 [+3020 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Michael Sasso",
-        "title": "US New-Home Sales Slump to Slowest Pace in Four Years - Bloomberg.com",
-        "description": "Sales of new US homes retreated in November by more than expected to the lowest since September 2022, as persistently high mortgage rates deterred would-be buyers.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/id3jLKmBTVBg/v1/1200x800.jpg",
-        "publishedAt": "2026-12-23T16:16:49Z",
-        "content": "Sales of new US homes retreated in November by more than expected to the lowest since September 2022, as persistently high mortgage rates deterred would-be buyers.\r\nPurchases of new single-family hom\u2026 [+220 chars]"
-    },
-    {
-        "source": {
-            "id": "fortune",
-            "name": "Fortune"
-        },
-        "author": "Sydney Lake",
-        "title": "A Trump Account could make your kid a millionaire\u2014but financial experts warn of a catch - Fortune",
-        "description": "Four financial planners break down how much your kid could really make, where it fits with your 401(k), and the catch parents keep missing.",
-        "url": "https://fortune.com/article/trump-accounts-elon-musk-michael-dell-how-much-kids-make-millionaire/",
-        "urlToImage": "https://fortune.com/img-assets/wp-content/uploads/2026/07/GettyImages-2284592549-e1783684107326.jpg?resize=1200,600",
-        "publishedAt": "2026-12-23T15:43:00Z",
-        "content": "If youve opened the Trump Accounts app, the pitch for investing is hard to resist.\u00a0Enter a $250-a-year contribution, and the app shows the user would have $19,000 by age 18 or a whopping $878,000 by \u2026 [+11381 chars]"
-    },
-    {
-        "source": {
-            "id": "ars-technica",
-            "name": "Ars Technica"
-        },
-        "author": "Eric Berger",
-        "title": "Starship\u2019s triumph in Texas this week is a victory for NASA, too - Ars Technica",
-        "description": "Starship may be an absurd lunar lander, but NASA needs it to succeed.",
-        "url": "https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/",
-        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/starship-flight-16-1152x648.jpeg",
-        "publishedAt": "2026-12-23T15:34:47Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": "the-verge",
-            "name": "The Verge"
-        },
-        "author": "Robert Hart",
-        "title": "Claude is refusing to do a ton of math now - The Verge",
-        "description": "Mathematicians say Anthropic\u2019s new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "publishedAt": "2026-12-23T15:13:22Z",
-        "content": "<ul><li></li><li></li><li></li></ul>\r\nMathematicians say Anthropics new AI safeguards are rendering Opus 5.6 and Sonnet 5.6 useless for some research.\r\nMathematicians say Anthropics new AI safeguards\u2026 [+9989 chars]"
-    },
-    {
-        "source": {
-            "id": "ars-technica",
-            "name": "Ars Technica"
-        },
-        "author": "Jonathan M. Gitlin",
-        "title": "Slate's sub-$25k electric truck goes into production - Ars Technica",
-        "description": "Now it\u2019s time to see how many of those preorders turn into real orders.",
-        "url": "https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/",
-        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/slate-visit-chicago-intro-1152x648.jpg",
-        "publishedAt": "2026-12-23T14:41:35Z",
-        "content": null
+        "author": "Sean Conlon, Tobias Burns",
+        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates - CNBC",
+        "description": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
+        "publishedAt": "2026-12-24T18:39:00Z",
+        "content": "U.S. equities were higher on Thursday as investors bet a year-end comeback would continue during the few days before and after Christmas that are known for a seasonal Santa Claus rally for stocks.\r\nT\u2026 [+3022 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Yahoo Entertainment"
         },
-        "author": "By Ann Saphir",
-        "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Yahoo Finance",
-        "description": "By Ann Saphir Dec 23 (Reuters) - The US Federal Reserve will likely follow this month's interest-rate hike with two more in the first months of 2027, traders...",
-        "url": "https://finance.yahoo.com/economy/policy/articles/traders-bet-further-fed-rate-134340104.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/ee6337def16a5e78fe0c2ebee84c9b4a6dd1924f96bb0e3ef45c0e579c5bba12/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F890718f47abac64ea74d4444e7335a70.jpg_up.jpg",
-        "publishedAt": "2026-12-23T14:24:56Z",
-        "content": "By Ann Saphir\r\nDec 23 (Reuters) - The US Federal Reserve will likely follow this month's interest-rate hike with two more in the first months of 2027, traders bet on Wednesday, after government data \u2026 [+1500 chars]"
+        "author": "Ines Ferr\u00e9",
+        "title": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
+        "description": "Trump signaled that he'll sign the sweeping AI chips export bill.",
+        "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/b3405cbcd39f05eb00c20056fcc1c68153c40c36aee31ea83307910236b25f80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
+        "publishedAt": "2026-12-24T18:33:42Z",
+        "content": "President Trump signaled Thursday that he would sign, rather than veto, legislation tightening export controls on advanced\u00a0AI chips, following bipartisan scrutiny of how the administration handled al\u2026 [+1948 chars]"
     },
     {
         "source": {
-            "id": "google-news",
-            "name": "Google News"
+            "id": "the-wall-street-journal",
+            "name": "The Wall Street Journal"
         },
-        "author": "Fox News",
-        "title": "United flight to Las Vegas aborts landing when high winds rock aircraft - Fox News",
+        "author": "WSJ",
+        "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint - WSJ",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbVRSLXFCUldDZEgzZXBGS0kzZnZwd1pzN3M1MU4tY2xYZ1lRMFRXVlVnbXcyNGxRYmhaU3hnZzFTTFFBQXlIejBXUk5vTG5wckgydmZxUWpTaXZLUUxpVVh3NGxqdjByVWxxS1hzZDk3d0VfQkJodjRGak44eXF2M3FqaElieklNOHZfdXBqMHFsaUJv0gGaAUFVX3lxTFBMMDA2ckZyZlY4dzc4cVZvZDZFS1lIU2JHQWR0RFFxQUpMd082YUJWMEhDQml4eUQtcHpySElZRVRfaVMtZnpFMmdBRGIzOWF5elVMTkt5elVnc1pBVUl5UlVWSWlFTW95c2oxZDJwb0ItLV9ncUkwSHNEVEY3LVVMc2dROHlxR0pfTEpnTmZvMmFBWGdBdmpoX0E?oc=5",
+        "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
         "urlToImage": null,
-        "publishedAt": "2026-12-23T14:18:34Z",
+        "publishedAt": "2026-12-24T17:32:00Z",
         "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Seeking Alpha"
-        },
-        "author": "Jason Capul",
-        "title": "Top dividend picks for 2027: 20 stocks leading SA quant ratings - Seeking Alpha",
-        "description": "Dividend stocks are gaining attention as the S&P 500 (SP500) heads into year-end after pulling back from its earlier highs. Learn more here.",
-        "url": "https://seekingalpha.com/news/4686127-top-dividend-picks-for-2027-20-stocks-leading-sa-quant-ratings",
-        "urlToImage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1453917604/image_1453917604.jpg?io=getty-c-og",
-        "publishedAt": "2026-12-23T13:53:07Z",
-        "content": "Dividend stocks are gaining attention as the S&amp;P 500 (SP500) heads into year-end after pulling back from its earlier highs.\r\nThe index is up roughly +6.5% for the year after advancing through mos\u2026 [+47 chars]"
     },
     {
         "source": {
@@ -161,76 +83,180 @@
             "name": "Fox Business"
         },
         "author": "Eric Revell",
-        "title": "US economy grew at a 4.3% pace in third quarter - Fox Business",
-        "description": "The Commerce Department released its final reading of third-quarter GDP, finding that the economy grew at a rate of 4.3% in the three-month period covering July, August and September.",
-        "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final",
-        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2025/03/0/0/retail-sales-shopper-store.jpg?ve=1&tl=1",
-        "publishedAt": "2026-12-23T13:41:00Z",
-        "content": "The\u00a0U.S. economy\r\n grew at a steady pace in the third quarter, according to the Commerce Department's estimate.\r\nThe Bureau of Economic Analysis (BEA) on Wednesday released its final reading of\u00a0third\u2026 [+2535 chars]"
+        "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says - Fox Business",
+        "description": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve's 2% target.",
+        "url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/05/0/0/shoppers-in-shopping-mall.png?ve=1&tl=1",
+        "publishedAt": "2026-12-24T17:28:00Z",
+        "content": "A new economic forecast by the nonpartisan Congressional Budget Office (CBO) sees steady growth amid strong consumer spending and AI investment, as well as a stable labor market and inflation falling\u2026 [+4007 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Kaitlyn Huamani",
+        "title": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
+        "description": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas. He emphasizes the urgency of government intervention as AI development accelerates. Altman proposes a federal agency to regulate AI,\u2026",
+        "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
+        "urlToImage": "https://dims.apnews.com/dims4/default/764e6ca/2147483647/strip/true/crop/5353x3569+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fce%2Fdf%2F9627943e298f06983f6d199739e9%2F5976cf490f424eaabf4b2068f75abec7",
+        "publishedAt": "2026-12-24T17:18:00Z",
+        "content": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans \u2026 [+4112 chars]"
+    },
+    {
+        "source": {
+            "id": "nbc-news",
+            "name": "NBC News"
+        },
+        "author": "Steve Kopack",
+        "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
+        "description": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asse\u2026",
+        "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg",
+        "publishedAt": "2026-12-24T16:42:16Z",
+        "content": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair\u2026 [+3001 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
+            "name": "BBC News"
         },
-        "author": "Greg Iacurci",
-        "title": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more - CNBC",
-        "description": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-        "url": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108575694-1797881401732-gettyimages-1228081063-HOUSING_STARTS.jpeg?v=1797881448&w=1920&h=1080",
-        "publishedAt": "2026-12-23T13:15:02Z",
-        "content": "A contractor installs insulation in the roof of a home under construction in Park City, Utah, on Aug. 14, 2020.\r\nStates are starting to roll out energy rebate programs for residents again after a hia\u2026 [+9793 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Reshmi Basu, Tom Maloney, Amanda L. Gordon, Dorothy Ma",
-        "title": "Icahn Is Down $25 Billion, Deep in Debt and Spoiling for a Fight - Bloomberg.com",
-        "description": "The 90-year-old corporate raider is being squeezed by creditors, but he\u2019s pushing back.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iB1EehXqIHH8/v0/1200x800.jpg",
-        "publishedAt": "2026-12-23T13:00:32Z",
-        "content": "In what could be the final act of his six-decade career, Carl Icahn, the 90-year-old corporate raider who once terrorized boardrooms across America, is trying to fend off creditors threatening his ow\u2026 [+415 chars]"
+        "author": null,
+        "title": "Sale of Meta smart glasses banned in Netherlands - BBC",
+        "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+        "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
+        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-24T16:40:54Z",
+        "content": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the pro\u2026 [+8 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
+            "name": "Hollywood Reporter"
         },
-        "author": "Alex Harring",
-        "title": "Republicans are losing faith in the economy under Trump, surveys show - CNBC",
-        "description": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-        "url": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108413955-1792066509537-gettyimages-2299722149-AFP_D3CD3AW.jpeg?v=1793742846&w=1920&h=1080",
-        "publishedAt": "2026-12-23T13:00:01Z",
-        "content": "Republicans have grown increasingly unhappy with the economy in recent months, according to recent surveys.\r\nConsumer confidence among Republicans fell to its lowest in at least two years in December\u2026 [+2079 chars]"
+        "author": "Alex Weprin",
+        "title": "Amazon Dropped \u2018Artificial\u2019 After CEO Andy Jassy Watched It - The Hollywood Reporter",
+        "description": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
+        "url": "http://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
+        "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2025/02/GettyImages-2188101054.jpg?w=1296&h=730&crop=1",
+        "publishedAt": "2026-12-24T16:30:23Z",
+        "content": "Amazon MGM Studios decided to drop its high-profile tech-skewing film Artificial after CEO Andy Jassy watched a cut of Luca Guadagnino\u2019s biting movie, the Wall Street Journal reports. The WSJ says th\u2026 [+1912 chars]"
     },
     {
         "source": {
-            "id": "the-verge",
-            "name": "The Verge"
+            "id": "fox-news",
+            "name": "Fox News"
         },
-        "author": "Victoria Song",
-        "title": "Meta is \u2018glasslighting\u2019 me on smart glasses privacy - The Verge",
-        "description": "Meta did not clearly communicate a privacy feature that redacts bystander facial and audio data on its smart glasses, despite ongoing public backlash. Why?",
-        "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
-        "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-        "publishedAt": "2026-12-23T12:30:00Z",
-        "content": "<ul><li></li><li></li><li></li></ul>\r\nGiven the pervert glasses backlash, the obvious answer is embracing transparency. Meta seems to be choosing confusion.\r\nby\r\nVictoria SongClose\r\nSenior Reviewer, \u2026 [+13350 chars]"
+        "author": null,
+        "title": "America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes - Fox News",
+        "description": "A new Tasting Table ranking of fast-food soft-serve ice cream has snubbed Wendy's Frosty and Chick-fil-A's Icedream as warm East Coast weather boosts ice cream cravings.",
+        "url": "https://www.foxnews.com/food-drink/americas-best-soft-serve-ice-cream-named-from-200-calorie-cones-cherry-topped-sundaes",
+        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/FOX-NEWS-FOOD-BEST-SOFT-SERVE-3.jpg",
+        "publishedAt": "2026-12-24T16:15:05Z",
+        "content": "As unusually warm weather hits the East Coast this week, some ice cream lovers may be wondering where to grab the best soft serve and a new ranking just narrowed down the top national spots.\r\nTasting\u2026 [+2746 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "CNBC"
+            "name": "Yahoo Entertainment"
         },
-        "author": "Annika Kim Constantino",
-        "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race - CNBC",
-        "description": "J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
-        "url": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108576307-1797958743810-JJ_Photo_Springhouse_Scientist_0626.jpg?v=1797959150&w=1920&h=1080",
-        "publishedAt": "2026-12-23T12:00:01Z",
-        "content": "Johnson &amp; Johnson's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.\r\nFor decades, multiple myeloma has been a blood cancer defined by \u2026 [+9638 chars]"
+        "author": "Brian Sozzi",
+        "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
+        "description": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week.",
+        "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/bffbd282b68d38bd5acbe66541bbda50f9e1cbe771558d4817df5ef41967e4fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6712088b-75ae-46c5-a493-7d0b97552706",
+        "publishedAt": "2026-12-24T15:48:03Z",
+        "content": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week.\r\nThe embattled Nvidia (NVDA) CEO has spent years being treated like the smartest guy in the room. Invest\u2026 [+2286 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": null,
+        "title": "Here\u2019s what stores are open, and which ones are closed, on Christmas Day - AP News",
+        "description": "From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day \u2014 while others opt to cut back hours. But there\u2019s also a handful of businesses that will be open during the ho\u2026",
+        "url": "https://apnews.com/article/christmas-store-closings-retailers-holiday-76570c0bb03e54737b1150714e5f95d5",
+        "urlToImage": "https://dims.apnews.com/dims4/default/f4cd760/2147483647/strip/true/crop/3726x2484+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc3%2F81%2F42c83ab14a1775465b11ec5f48e3%2F1065054f474f4831b1f8fc9c97a8e1da",
+        "publishedAt": "2026-12-24T15:31:00Z",
+        "content": "NEW YORK (AP) From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day while others opt to cut back hours. \u2026 [+3227 chars]"
+    },
+    {
+        "source": {
+            "id": "google-news",
+            "name": "Google News"
+        },
+        "author": "New York Post",
+        "title": "\u2018Pure evil\u2019: Passenger gleefully pours soda on seatmate after he refuses to cover her dry cleaning - New York Post",
+        "description": null,
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQME5xU2VyVDRFZHhSN3RHTldWRUxTOFV3Z2RPbTZZWVVoeGNlZ1FFVFZBRVlKZU1EU1pMNFNwajdwblJUdm1wVkdXMDVTMldNQV94YnhvNnpLSlZlbEROUjJGYUZGaElLY0lFVGxRNDB0MVZ2LUFaX0VBT1RSMmgtQW1qNHBVM1RqaVJJRGdqb1JSMFNIdVhKcFJTS0paZ3BOOTZ2d2ctNEY0bFZwcENiZWZidFVKcGlpQjEyeldrQV8yV3l1d3RsYmZabWt2NkZWMlE?oc=5",
+        "urlToImage": null,
+        "publishedAt": "2026-12-24T14:38:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Inc."
+        },
+        "author": "Inc.com",
+        "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use - Inc.com",
+        "description": null,
+        "url": "https://www.inc.com/jason-aten/anthropic-just-released-2-new-versions-of-claude-heres-which-one-you-should-actually-use/91460296",
+        "urlToImage": null,
+        "publishedAt": "2026-12-24T14:01:05Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Avon, CT Patch"
+        },
+        "author": "Brian McCready",
+        "title": "45K CT Residents Lose Power On Christmas Eve As Numerous Road Closures Announced: Latest Updates - Patch",
+        "description": "A powerful storm is moving through Connecticut on Christmas Eve. Here is the live traffic and power outage situation.",
+        "url": "https://patch.com/connecticut/across-ct/several-crashes-tree-down-major-highway-thousands-lose-power-ct-due-powerful",
+        "urlToImage": "https://patch.com/img/cdn20/users/22729282/20261224/082004/styles/patch_image/public/patch-news-update-1___24081851620.jpg",
+        "publishedAt": "2026-12-24T13:20:05Z",
+        "content": "Rain is forecast to continue through the evening hours before tapering off early on Christmas. \r\nCurrent power outages by town:\r\nEversource is reporting 42,743 outages, and United Illuminating Co. is\u2026 [+583 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Ronn Blitzer, Mitch Picasso",
+        "title": "Florida pizza chain files for bankruptcy, blaming high-interest lenders - Fox Business",
+        "description": "Florida pizza chain Rustic Doughworks filed for Chapter 11 bankruptcy protection, with its owner blaming costly financing arrangements.",
+        "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/rustic-dough-works.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-24T13:07:00Z",
+        "content": "A Florida pizza chain has filed for Chapter 11 bankruptcy protection, with its owner blaming high-cost financing arrangements that drained roughly $1,500 a day from his business account.\r\nRustic Doug\u2026 [+3257 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Gizmodo.com"
+        },
+        "author": "Webb Wright",
+        "title": "2026 Was the Year AI Stopped Making Sense - Gizmodo",
+        "description": "The technology has always been a black box\u2014but never more so than it is today.",
+        "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
+        "urlToImage": "https://gizmodo.com/app/uploads/2026/12/dario-altman-go-1200x675.jpg",
+        "publishedAt": "2026-12-24T13:00:46Z",
+        "content": "One of the most famous moments in the history of artificial intelligence occurred in 2016, during a televised game of the board game Go between Go champion Lee Sedol and AlphaGo, an algorithm develop\u2026 [+10922 chars]"
+    },
+    {
+        "source": {
+            "id": "usa-today",
+            "name": "USA Today"
+        },
+        "author": "Madeline Mitchell, USA TODAY",
+        "title": "Her high school track coach became her dad when she was 18. Now, they're making up for lost time - Yahoo",
+        "description": "Tori Hope Petersen bounced around 12 different foster homes before her high school track coach unofficially adopted her. Now, she's a foster mom.",
+        "url": "https://www.usatoday.com/story/life/health-wellness/parenting-caregiving/2026/12/24/foster-homes-now-foster-mom/93280724007/",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/aa58b3e5dd9b7ca7e518c6c04efdb1f9e602ec9d6dc0e0302779831d30dfb221/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_life_698%2F686a2200d7c4412ba0062617cc782618.jpg",
+        "publishedAt": "2026-12-24T13:00:23Z",
+        "content": "Tori Hope Petersen, 30, is looking forward to continuing her family's holiday tradition of delivering homemade cookies to their neighbors while wearing Christmas-themed pajamas.\r\nIt's something she s\u2026 [+5706 chars]"
     }
 ]
