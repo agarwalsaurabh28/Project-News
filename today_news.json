@@ -1,185 +1,16 @@
 [
     {
         "source": {
-            "id": "usa-today",
-            "name": "USA Today"
-        },
-        "author": "James Powel, Janet Loehrke, Doyle Rice, Julia Gomez, Dinah Voyles Pulver",
-        "title": "Christmas chaos: Winter storms delay over 3,000 flights. Live updates - USA Today",
-        "description": "Santa and his reindeer are already delivering presents across the globe, but those planning to fly in the U.S. may not be so lucky.",
-        "url": "https://www.usatoday.com/story/news/weather/2026/12/24/holiday-travel-winter-storms-weather-updates--live/93368564007/",
-        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/24/USAT/93371206007-storms-dec-24-2026.jpg?crop=2019,1136,x0,y0&width=2019&height=1136&format=pjpg&auto=webp",
-        "publishedAt": "2026-12-24T20:40:00Z",
-        "content": "3:40 pm ETShare this update\r\nRain on the Rose Parade again? Storm threatens New Year's tradition\r\nDinah Voyles Pulver\r\nCould rain interrupt Rose Bowl festivities in Pasadena for the second year in a \u2026 [+20147 chars]"
-    },
-    {
-        "source": {
             "id": null,
-            "name": "Kstp.com"
+            "name": "Newsnationnow.com"
         },
-        "author": "Sabrina Salguero Del Cid",
-        "title": "Delta plane goes off runway at MSP amid snowy conditions, FAA notes delays - 5 EYEWITNESS NEWS",
-        "description": "A Delta Air Lines plane went off the paved surface at Minneapolis-St. Paul International Airport on Thursday morning amid snowy and slippery conditions.",
-        "url": "https://kstp.com/kstp-news/top-news/delta-plane-goes-off-runway-at-msp-amid-snowy-conditions/",
-        "urlToImage": "https://kstp.com/wp-content/uploads/2026/12/DELTA-PLANE.png",
-        "publishedAt": "2026-12-24T19:18:45Z",
-        "content": "The plane was carrying 190 passengers and six crew members. At this time, no injuries have been reported, Delta says.\r\nWe\u2019re off the taxiway due to some icing, and we\u2019re slightly on the runway, Air T\u2026 [+791 chars]"
-    },
-    {
-        "source": {
-            "id": "the-wall-street-journal",
-            "name": "The Wall Street Journal"
-        },
-        "author": "WSJ",
-        "title": "Exclusive | New York City Mansion Sells for a Record-Breaking $136.25 Million - WSJ",
+        "author": "NewsNation",
+        "title": "What fast food restaurants are open Christmas Day - NewsNation",
         "description": null,
-        "url": "https://www.wsj.com/real-estate/luxury-homes/manhattan-single-family-home-record-west-village-mansion-769550ca",
+        "url": "https://www.newsnationnow.com/us-news/holidays/fast-food-restaurants-open-christmas-day/",
         "urlToImage": null,
-        "publishedAt": "2026-12-24T18:58:27Z",
+        "publishedAt": "2026-12-25T17:25:25Z",
         "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "CNBC"
-        },
-        "author": "Sean Conlon, Tobias Burns",
-        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates - CNBC",
-        "description": "U.S. equities closed higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-        "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108561431-1796131269570-gettyimages-2307059170-AFP_D9373ZA.jpeg?v=1796131287&w=1920&h=1080",
-        "publishedAt": "2026-12-24T18:39:00Z",
-        "content": "U.S. equities were higher on Thursday as investors bet a year-end comeback would continue during the few days before and after Christmas that are known for a seasonal Santa Claus rally for stocks.\r\nT\u2026 [+3022 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Ines Ferr\u00e9",
-        "title": "Trump says he'll sign sweeping AI chips export bill: Report - Yahoo Finance",
-        "description": "Trump signaled that he'll sign the sweeping AI chips export bill.",
-        "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/b3405cbcd39f05eb00c20056fcc1c68153c40c36aee31ea83307910236b25f80/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F30f4f38c-4fce-493a-a36b-66f733a747b2",
-        "publishedAt": "2026-12-24T18:33:42Z",
-        "content": "President Trump signaled Thursday that he would sign, rather than veto, legislation tightening export controls on advanced\u00a0AI chips, following bipartisan scrutiny of how the administration handled al\u2026 [+1948 chars]"
-    },
-    {
-        "source": {
-            "id": "the-wall-street-journal",
-            "name": "The Wall Street Journal"
-        },
-        "author": "WSJ",
-        "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint - WSJ",
-        "description": null,
-        "url": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561",
-        "urlToImage": null,
-        "publishedAt": "2026-12-24T17:32:00Z",
-        "content": null
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Fox Business"
-        },
-        "author": "Eric Revell",
-        "title": "AI boom and consumer spending to drive steady US growth through 2029, CBO says - Fox Business",
-        "description": "The Congressional Budget Office projects PCE inflation easing from 3.7% at the end of 2026 to 2.1% in late 2029, nearing the Federal Reserve's 2% target.",
-        "url": "https://www.foxbusiness.com/economy/ai-boom-consumer-spending-drive-steady-us-growth-through-2029-cbo-says",
-        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/05/0/0/shoppers-in-shopping-mall.png?ve=1&tl=1",
-        "publishedAt": "2026-12-24T17:28:00Z",
-        "content": "A new economic forecast by the nonpartisan Congressional Budget Office (CBO) sees steady growth amid strong consumer spending and AI investment, as well as a stable labor market and inflation falling\u2026 [+4007 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": "Kaitlyn Huamani",
-        "title": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight - AP News",
-        "description": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas. He emphasizes the urgency of government intervention as AI development accelerates. Altman proposes a federal agency to regulate AI,\u2026",
-        "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f",
-        "urlToImage": "https://dims.apnews.com/dims4/default/764e6ca/2147483647/strip/true/crop/5353x3569+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fce%2Fdf%2F9627943e298f06983f6d199739e9%2F5976cf490f424eaabf4b2068f75abec7",
-        "publishedAt": "2026-12-24T17:18:00Z",
-        "content": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans \u2026 [+4112 chars]"
-    },
-    {
-        "source": {
-            "id": "nbc-news",
-            "name": "NBC News"
-        },
-        "author": "Steve Kopack",
-        "title": "Megaspeed is facing criminal charges in Singapore - NBC News",
-        "description": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asse\u2026",
-        "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
-        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261123-jensen-huang-mb-1513-c8c37b.jpg",
-        "publishedAt": "2026-12-24T16:42:16Z",
-        "content": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair\u2026 [+3001 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "BBC News"
-        },
-        "author": null,
-        "title": "Sale of Meta smart glasses banned in Netherlands - BBC",
-        "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-        "url": "https://www.bbc.com/news/articles/cqdrrd642v36o",
-        "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-        "publishedAt": "2026-12-24T16:40:54Z",
-        "content": "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the pro\u2026 [+8 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Hollywood Reporter"
-        },
-        "author": "Alex Weprin",
-        "title": "Amazon Dropped \u2018Artificial\u2019 After CEO Andy Jassy Watched It - The Hollywood Reporter",
-        "description": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
-        "url": "http://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
-        "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2025/02/GettyImages-2188101054.jpg?w=1296&h=730&crop=1",
-        "publishedAt": "2026-12-24T16:30:23Z",
-        "content": "Amazon MGM Studios decided to drop its high-profile tech-skewing film Artificial after CEO Andy Jassy watched a cut of Luca Guadagnino\u2019s biting movie, the Wall Street Journal reports. The WSJ says th\u2026 [+1912 chars]"
-    },
-    {
-        "source": {
-            "id": "fox-news",
-            "name": "Fox News"
-        },
-        "author": null,
-        "title": "America's best soft-serve ice cream named, from 200-calorie cones to cherry-topped sundaes - Fox News",
-        "description": "A new Tasting Table ranking of fast-food soft-serve ice cream has snubbed Wendy's Frosty and Chick-fil-A's Icedream as warm East Coast weather boosts ice cream cravings.",
-        "url": "https://www.foxnews.com/food-drink/americas-best-soft-serve-ice-cream-named-from-200-calorie-cones-cherry-topped-sundaes",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/FOX-NEWS-FOOD-BEST-SOFT-SERVE-3.jpg",
-        "publishedAt": "2026-12-24T16:15:05Z",
-        "content": "As unusually warm weather hits the East Coast this week, some ice cream lovers may be wondering where to grab the best soft serve and a new ranking just narrowed down the top national spots.\r\nTasting\u2026 [+2746 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Yahoo Entertainment"
-        },
-        "author": "Brian Sozzi",
-        "title": "Bradley Tusk wants Jensen Huang out, and Mohamed El-Erian says the Nvidia CEO should stop talking - Yahoo Finance",
-        "description": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/bffbd282b68d38bd5acbe66541bbda50f9e1cbe771558d4817df5ef41967e4fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6712088b-75ae-46c5-a493-7d0b97552706",
-        "publishedAt": "2026-12-24T15:48:03Z",
-        "content": "Jensen Huang continues to take heavy fire despite beginning his public apology tour this week.\r\nThe embattled Nvidia (NVDA) CEO has spent years being treated like the smartest guy in the room. Invest\u2026 [+2286 chars]"
-    },
-    {
-        "source": {
-            "id": "associated-press",
-            "name": "Associated Press"
-        },
-        "author": null,
-        "title": "Here\u2019s what stores are open, and which ones are closed, on Christmas Day - AP News",
-        "description": "From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day \u2014 while others opt to cut back hours. But there\u2019s also a handful of businesses that will be open during the ho\u2026",
-        "url": "https://apnews.com/article/christmas-store-closings-retailers-holiday-76570c0bb03e54737b1150714e5f95d5",
-        "urlToImage": "https://dims.apnews.com/dims4/default/f4cd760/2147483647/strip/true/crop/3726x2484+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fc3%2F81%2F42c83ab14a1775465b11ec5f48e3%2F1065054f474f4831b1f8fc9c97a8e1da",
-        "publishedAt": "2026-12-24T15:31:00Z",
-        "content": "NEW YORK (AP) From department stores to grocery stores, most retailers across the U.S. close early on Christmas Eve and shut their doors entirely on Christmas Day while others opt to cut back hours. \u2026 [+3227 chars]"
     },
     {
         "source": {
@@ -187,76 +18,245 @@
             "name": "Google News"
         },
         "author": "New York Post",
-        "title": "\u2018Pure evil\u2019: Passenger gleefully pours soda on seatmate after he refuses to cover her dry cleaning - New York Post",
+        "title": "Beloved supermarket chain stages comeback with returns to 12 locations in 3 states \u2014 including NJ - New York Post",
         "description": null,
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQME5xU2VyVDRFZHhSN3RHTldWRUxTOFV3Z2RPbTZZWVVoeGNlZ1FFVFZBRVlKZU1EU1pMNFNwajdwblJUdm1wVkdXMDVTMldNQV94YnhvNnpLSlZlbEROUjJGYUZGaElLY0lFVGxRNDB0MVZ2LUFaX0VBT1RSMmgtQW1qNHBVM1RqaVJJRGdqb1JSMFNIdVhKcFJTS0paZ3BOOTZ2d2ctNEY0bFZwcENiZWZidFVKcGlpQjEyeldrQV8yV3l1d3RsYmZabWt2NkZWMlE?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUE5SY3U3UlFpYlY5c3FVcS1qOHVqeG1VRFdnQ0Vwc1FlOWd4TkM3bDh3cG1pRHBiNW9kYVJRYmlqNFJPaGlpakNUa2lfSlFlZmRuZkFtdVpqYkc2U3pHTGtFQzVYUl81QlhXMjgzb0hldVoxQ3dYanBIYWtGYzhZSTdTSDJJcHQ3bzJjaXBMWENjQ3gwTzFIeQ?oc=5",
         "urlToImage": null,
-        "publishedAt": "2026-12-24T14:38:00Z",
+        "publishedAt": "2026-12-25T16:09:00Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Inc."
+            "name": "Viewfromthewing.com"
         },
-        "author": "Inc.com",
-        "title": "Anthropic Just Released 2 New Versions of Claude. Here's Which One You Should Actually Use - Inc.com",
+        "author": "Gary Leff",
+        "title": "American Airlines Pilot Was Offered An Empty Row Away From A Screaming Toddler \u2014 He Stayed To Hold Her Baby Brother Instead - View from the Wing",
+        "description": "After seven hours of delays, a mother traveling alone with two children was down to two diapers and a nearly dead phone. The off duty captain sitting beside her had a chance to get some sleep. He had a better idea.",
+        "url": "https://viewfromthewing.com/american-airlines-pilot-was-offered-an-empty-row-away-from-a-screaming-toddler-he-stayed-to-hold-her-baby-brother-instead/",
+        "urlToImage": "https://viewfromthewing.com/wp-content/uploads/2026/12/American-Airlines-Pilot-Holding-Baby-1200x675.jpg",
+        "publishedAt": "2026-12-25T15:04:18Z",
+        "content": "An American Airlines pilot was sitting on the aisle two rows from the back of a flight from Chicago to Dallas. It was after midnight and a woman with a screaming 3 year old and a baby had just shown \u2026 [+3434 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "TheStreet"
+        },
+        "author": "TheStreet",
+        "title": "Morgan Stanley drops strong verdict on SpaceX stock after milestone - TheStreet",
         "description": null,
-        "url": "https://www.inc.com/jason-aten/anthropic-just-released-2-new-versions-of-claude-heres-which-one-you-should-actually-use/91460296",
+        "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-keeps-target-after-spacex-stock-milestone",
         "urlToImage": null,
-        "publishedAt": "2026-12-24T14:01:05Z",
+        "publishedAt": "2026-12-25T12:07:00Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Avon, CT Patch"
+            "name": "Warhammer-community.com"
         },
-        "author": "Brian McCready",
-        "title": "45K CT Residents Lose Power On Christmas Eve As Numerous Road Closures Announced: Latest Updates - Patch",
-        "description": "A powerful storm is moving through Connecticut on Christmas Eve. Here is the live traffic and power outage situation.",
-        "url": "https://patch.com/connecticut/across-ct/several-crashes-tree-down-major-highway-thousands-lose-power-ct-due-powerful",
-        "urlToImage": "https://patch.com/img/cdn20/users/22729282/20261224/082004/styles/patch_image/public/patch-news-update-1___24081851620.jpg",
-        "publishedAt": "2026-12-24T13:20:05Z",
-        "content": "Rain is forecast to continue through the evening hours before tapering off early on Christmas. \r\nCurrent power outages by town:\r\nEversource is reporting 42,743 outages, and United Illuminating Co. is\u2026 [+583 chars]"
+        "author": null,
+        "title": "Christmas Day Reveal \u2013 The Warhound Titan, now in plastic - Warhammer Community",
+        "description": "See the largest plastic Warhammer miniature ever.",
+        "url": "https://www.warhammer-community.com/articles/lhed7nqy/christmas-day-reveal-the-warhound-titan-now-in-plastic",
+        "urlToImage": "https://assets.warhammer-community.com/articles/0-2026/december/wc-21-12/2-share-r2iaygjnkl.jpg",
+        "publishedAt": "2026-12-25T12:01:44Z",
+        "content": "\u00a9 Copyright Games Workshop Limited 2026. GW, Games Workshop, Citadel, White Dwarf, Space Marine, 40K, Warhammer, Warhammer 40,000, the Aquila Double-headed Eagle logo, Warhammer Age of Sigmar, Battle\u2026 [+1391 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Fox Business"
+            "name": "CNBC"
         },
-        "author": "Ronn Blitzer, Mitch Picasso",
-        "title": "Florida pizza chain files for bankruptcy, blaming high-interest lenders - Fox Business",
-        "description": "Florida pizza chain Rustic Doughworks filed for Chapter 11 bankruptcy protection, with its owner blaming costly financing arrangements.",
-        "url": "https://www.foxbusiness.com/lifestyle/florida-pizza-chain-files-bankruptcy-blaming-high-interest-lenders",
-        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/rustic-dough-works.jpg?ve=1&tl=1",
-        "publishedAt": "2026-12-24T13:07:00Z",
-        "content": "A Florida pizza chain has filed for Chapter 11 bankruptcy protection, with its owner blaming high-cost financing arrangements that drained roughly $1,500 a day from his business account.\r\nRustic Doug\u2026 [+3257 chars]"
+        "author": "Samantha Subin",
+        "title": "AI is accelerating cyberattacks. The playbook looks familiar - CNBC",
+        "description": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+        "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+        "publishedAt": "2026-12-25T12:00:01Z",
+        "content": "Artificial intelligence is supercharging cyberattacks, which are hitting the business world daily, shuttering everything from retirement accounts to assembly lines and refrigerators at a French super\u2026 [+3417 chars]"
+    },
+    {
+        "source": {
+            "id": "the-verge",
+            "name": "The Verge"
+        },
+        "author": "Elizabeth Lopatto",
+        "title": "Jensen Huang and the dark side of the founder myth - The Verge",
+        "description": "Jensen Huang\u2019s return to Nvidia was cheered on by people who think founders are indispensible. Now we\u2019re seeing the risk of not letting a suit run the show.",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+        "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+        "publishedAt": "2026-12-25T12:00:00Z",
+        "content": "<ul><li></li><li></li><li></li></ul>\r\nJensen Huang stars as the key man risk!\r\nJensen Huang stars as the key man risk!\r\nby\r\nElizabeth LopattoClose\r\nPosts from this author will be added to your daily \u2026 [+14878 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Diana Li, Yujing Liu",
+        "title": "China\u2019s Central Bank Flags Bond-Market Risks After Yields Slide - Bloomberg.com",
+        "description": "China\u2019s central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors \u2014 a sign of growing unease after a rally pushed yields to a record low.",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iFhEE64QLgdo/v1/1200x800.jpg",
+        "publishedAt": "2026-12-25T11:06:16Z",
+        "content": "Chinas central bank highlighted risks in the bond market, saying it would closely monitor irrational trading by major investors a sign of growing unease after a rally pushed yields to a record low.\r\n\u2026 [+210 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Navalnews.com"
+        },
+        "author": "Kosuke Takahashi",
+        "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans - Naval News",
+        "description": "Japan's FY2027 draft defense budget reaches a record \u00a513.39T ($82.7B), funding VLS submarine plans, hypersonic missile R&D, and three new JMSDF ships.",
+        "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+        "urlToImage": "https://www.navalnews.com/wp-content/uploads/2026/12/VLS-submarine.jpeg",
+        "publishedAt": "2026-12-25T10:38:12Z",
+        "content": "On December 25, 2026, the cabinet of Japanese Prime Minister Sanae Takaichi approved a record 13.39 trillion yen ($82.7 billion) defense budget proposal for fiscal year 2027 (FY2027), which begins in\u2026 [+7061 chars]"
+    },
+    {
+        "source": {
+            "id": "cbs-news",
+            "name": "CBS News"
+        },
+        "author": "Mary  Cunningham",
+        "title": "What's open and closed on Christmas Day 2026? Today's hours for restaurants, post offices, banks and more. - CBS News",
+        "description": "Many U.S. businesses are closed on Christmas Day, so it's best to plan ahead if you need to step out. Here's what to know.",
+        "url": "https://www.cbsnews.com/news/whats-open-closed-christmas-day-2026/",
+        "urlToImage": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/b243971d-66bb-47e5-8efc-295c1e30b3f3/thumbnail/1200x630/b677b14dcfdf2f3748bcf1d188978499/gettyimages-2311263858.jpg",
+        "publishedAt": "2026-12-25T10:00:12Z",
+        "content": "There's no place like home for the holidays, especially on Christmas, when store closures give people an extra excuse to stay in.\r\nIf you do need to dash out, it's important to check store hours, as \u2026 [+2442 chars]"
+    },
+    {
+        "source": {
+            "id": "al-jazeera-english",
+            "name": "Al Jazeera English"
+        },
+        "author": "Al Jazeera Staff",
+        "title": "Trump set to sign bill seeking AI chip curbs on China: What we know - Al Jazeera",
+        "description": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know",
+        "urlToImage": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+        "publishedAt": "2026-12-25T09:03:34Z",
+        "content": "United States President Donald Trump says he will sign a bill tightening restrictions on exports of advanced chips and chipmaking equipment, prompting strong reactions from China amid the Nvidia scan\u2026 [+4413 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Elaine Kurtenbach",
+        "title": "Shares fall in Japan and China after US stocks finish a second straight winning week - AP News",
+        "description": "Shares have fallen in Tokyo and Shanghai, with most Asian markets off for the Christmas holiday. U.S. and European markets also will be closed Friday. Oil trading was closed, while the U.S. dollar slipped against the Japanese yen. On Thursday, the S&P 500 cli\u2026",
+        "url": "https://apnews.com/article/stocks-markets-trade-japan-china-christmas-trump-479c58d8cc02b7e8fdba1d3caa8e09d1",
+        "urlToImage": "https://dims.apnews.com/dims4/default/70d7c23/2147483647/strip/true/crop/5699x3799+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1a%2Fde%2Fa48768eb75dd2c585fdcbaf92f7f%2Fc82a9e7a8dca47f4a84219203507e352",
+        "publishedAt": "2026-12-25T08:47:00Z",
+        "content": "BANGKOK (AP) Shares fell Friday in quiet Christmas trading in Tokyo and Shanghai after U.S. stocks finished a second straight winning week.\r\nMost Asian markets were closed for the Christmas holiday. \u2026 [+2336 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Italpassion.fr"
+        },
+        "author": "Alexandre Filluzeau",
+        "title": "Chef Gordon Ramsay took delivery of his new 880 hp V6 \u2018Atelier\u2019 Ferrari\u2014once again bearing the number 25 - ItalPassion",
+        "description": "Gordon Ramsay ends 2026 with three new cars in his collection. After receiving a Ford Mustang GTD and a Ford GT Mk IV in",
+        "url": "https://www.italpassion.fr/en/ferrari/chef-gordon-ramsay-had-his-new-880-ch-v6-ferrari-from-atelier-encore-delivered-bearing-the-number-25/",
+        "urlToImage": "https://www.italpassion.fr/wp-content/uploads/2026/12/296-ramsay-0.jpg",
+        "publishedAt": "2026-12-25T08:17:19Z",
+        "content": "Gordon Ramsay is ending 2026 with three new cars in his collection. After receiving a Ford Mustang GTD and a Ford GT Mk IV in December, the famous British chef has just received a Ferrari. And not ju\u2026 [+3339 chars]"
     },
     {
         "source": {
             "id": null,
             "name": "Gizmodo.com"
         },
-        "author": "Webb Wright",
-        "title": "2026 Was the Year AI Stopped Making Sense - Gizmodo",
-        "description": "The technology has always been a black box\u2014but never more so than it is today.",
-        "url": "https://gizmodo.com/2026-was-the-year-ai-stopped-making-sense-2000853651",
-        "urlToImage": "https://gizmodo.com/app/uploads/2026/12/dario-altman-go-1200x675.jpg",
-        "publishedAt": "2026-12-24T13:00:46Z",
-        "content": "One of the most famous moments in the history of artificial intelligence occurred in 2016, during a televised game of the board game Go between Go champion Lee Sedol and AlphaGo, an algorithm develop\u2026 [+10922 chars]"
+        "author": "Jody Serrano",
+        "title": "OpenAI Shares Images From the Wedding Held by Its AI Agents - Gizmodo",
+        "description": "The company's AI agents created a game called 'Heart of the Lake' where they could hold their wedding. 71 pairs of agents exchanged rings.",
+        "url": "https://gizmodo.com/openai-shares-images-from-its-ai-agents-big-polyamorous-wedding-where-71-couples-got-hitched-2000856680",
+        "urlToImage": "https://gizmodo.com/app/uploads/2026/12/OpenAI-Agent-Wedding-1200x675.jpg",
+        "publishedAt": "2026-12-25T06:46:39Z",
+        "content": "If you thought OpenAIs recent report detailing an impromptu wedding organized by its AI agentswhich also trained a small model they called Daughter\u201dwas weird, take a deep breath. It turns out there a\u2026 [+4369 chars]"
     },
     {
         "source": {
-            "id": "usa-today",
-            "name": "USA Today"
+            "id": null,
+            "name": "Top Gear"
         },
-        "author": "Madeline Mitchell, USA TODAY",
-        "title": "Her high school track coach became her dad when she was 18. Now, they're making up for lost time - Yahoo",
-        "description": "Tori Hope Petersen bounced around 12 different foster homes before her high school track coach unofficially adopted her. Now, she's a foster mom.",
-        "url": "https://www.usatoday.com/story/life/health-wellness/parenting-caregiving/2026/12/24/foster-homes-now-foster-mom/93280724007/",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/aa58b3e5dd9b7ca7e518c6c04efdb1f9e602ec9d6dc0e0302779831d30dfb221/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_life_698%2F686a2200d7c4412ba0062617cc782618.jpg",
-        "publishedAt": "2026-12-24T13:00:23Z",
-        "content": "Tori Hope Petersen, 30, is looking forward to continuing her family's holiday tradition of delivering homemade cookies to their neighbors while wearing Christmas-themed pajamas.\r\nIt's something she s\u2026 [+5706 chars]"
+        "author": "Top Gear",
+        "title": "Merry Christmas from TopGear.com! Here are 25 images that defined our 2026 - Top Gear",
+        "description": "It\u2019s been a year of exclusive first drives and epic road trips, and we\u2019ve relished every moment\u2026",
+        "url": "https://www.topgear.com/car-news/supercars/merry-christmas-topgearcom-here-are-25-images-defined-our-2026",
+        "urlToImage": "https://www.topgear.com/sites/default/files/images/news-article/2026/12/805297e36d512261ee81ca0d5d7192e7/14_3.jpg?w=1280&h=720",
+        "publishedAt": "2026-12-25T05:03:21Z",
+        "content": "Its been a year of exclusive first drives and epic road trips, and weve relished every momentThe most wonderful time to talk cars: Merry Christmas from everyone at TopGear.com! Firstly, wed like to t\u2026 [+1052 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Landon Mion",
+        "title": "United co-pilot becomes 'incapacitated' mid-flight; flight attendant assists in Denver landing - Fox Business",
+        "description": "A United Airlines co-pilot was \"incapacitated\" mid-flight from Boston to Denver, forcing a flight attendant to join the flight deck for landing.",
+        "url": "https://www.foxbusiness.com/fox-news-travel/united-co-pilot-incapacitated-mid-flight-denver-landing",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2022/11/0/0/United-2.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-25T05:00:58Z",
+        "content": "A United Airlines co-pilot became \"incapacitated\" mid-flight on a trip from Boston to Denver ahead of Christmas, forcing a flight attendant to step into the cockpit and assist the captain during the \u2026 [+1955 chars]"
+    },
+    {
+        "source": {
+            "id": "the-hill",
+            "name": "The Hill"
+        },
+        "author": "Mira Bhakta",
+        "title": "Trump directs administration to explore ways to curb white-collar job offshoring - The Hill",
+        "description": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various White House officials, including Commerce Sec\u2026",
+        "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
+        "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=1280",
+        "publishedAt": "2026-12-25T03:02:00Z",
+        "content": "Skip to content\r\nPresident Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo.\r\nTh\u2026 [+2291 chars]"
+    },
+    {
+        "source": {
+            "id": "bloomberg",
+            "name": "Bloomberg"
+        },
+        "author": "Min-Jeong Lee, Mark Chediak, Yasutaka Tamura",
+        "title": "Masayoshi Son's $500 Billion Data Center Bet Tested by Unit IPO Pause - Bloomberg.com",
+        "description": "Stalled SB Energy listing complicates bankrolling of Ohio data center project.",
+        "url": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iApO4DedXTos/v0/1200x675.jpg",
+        "publishedAt": "2026-12-25T02:03:00Z",
+        "content": "SoftBank Group Corp. founder Masayoshi Son joined US Commerce Secretary Howard Lutnick in March to break ground on a $500 billion Ohio data center, both celebrating the speed at which one of the worl\u2026 [+660 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Landon Mion",
+        "title": "Frozen raw cat food recalled in 17 states and DC over salmonella risk - Fox Business",
+        "description": "One lot of Rawr Chicken Eats frozen raw cat food sold in 17 states and Washington, D.C., is being recalled over possible salmonella contamination.",
+        "url": "https://www.foxbusiness.com/economy/frozen-raw-cat-food-recalled-17-states-dc-salmonella-risk",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/cat-eating-bowl-food.png?ve=1&tl=1",
+        "publishedAt": "2026-12-25T01:31:57Z",
+        "content": "Frozen raw cat food is facing a recall in 17 states and Washington, D.C., over possible salmonella contamination, according to officials.\r\nCalifornia-based Like A Lion issued the recall for one lot o\u2026 [+4179 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "24/7 Wall St."
+        },
+        "author": "Jeremy Phillips",
+        "title": "'A Lot of Cards Are Canceled,' Jamie Dimon Says of a 10% Credit Card Rate Cap. Here's the Math for a 68-Year-Old Who Pays in Full and Her Son Who Carries a Balance - 24/7 Wall St.",
+        "description": "Jamie Dimon says a 10% cap on credit card rates means 'a lot of cards are canceled.' Here is the cap in dollars for a son with the average $6,678 balance and a 68-year-old mother who pays in full.",
+        "url": "https://247wallst.com/investing/2026/12/24/a-lot-of-cards-are-canceled-jamie-dimon-says-of-a-10-credit-card-rate-cap-heres-the-math-for-a-68-year-old-who-pays-in-full-and-her-son-who-carries-a-balance/",
+        "urlToImage": "https://247wallst.com/wp-content/uploads/2021/08/imageForEntry83-AzH.jpg",
+        "publishedAt": "2026-12-25T01:17:00Z",
+        "content": "At the lower end, a lot of cards are canceled, which means those people will end up going to payday lenders, Jamie Dimon said of a 10% cap on credit card interest rates, in remarks to Texas reporters\u2026 [+6398 chars]"
     }
 ]
