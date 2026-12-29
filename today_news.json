@@ -2,184 +2,132 @@
     {
         "source": {
             "id": null,
-            "name": "Viewfromthewing.com"
+            "name": "Bring Me The News"
         },
-        "author": "Gary Leff",
-        "title": "Delta Pilots Report Near Mid-Air Collision \u2014 They Climb To Avoid A Private Jet, Then It Starts Climbing Too - View from the Wing",
-        "description": "Delta pilots reported a near midair collision with 112 people on board. Both planes received collision avoidance instructions. But while Delta was climbing to get out of the way, the private jet climbed another 250 feet despite a level-off advisory.",
-        "url": "https://viewfromthewing.com/delta-pilots-report-near-mid-air-collision-they-climb-to-avoid-a-private-jet-then-it-starts-climbing-too/",
-        "urlToImage": "https://viewfromthewing.com/wp-content/uploads/2026/12/Delta-N124DU-Duncan-Kirk-1200x675.jpg",
-        "publishedAt": "2026-12-27T21:11:14Z",
-        "content": "A Delta Air Lines pilot told air traffic on Sunday: We were within 700 feet. Were gonna check, but it was pretty close. \r\nDelta flight 2970 from Minneapolis to Dallas Fort Worth was almost exactly 70\u2026 [+4500 chars]"
-    },
-    {
-        "source": {
-            "id": "techcrunch",
-            "name": "TechCrunch"
-        },
-        "author": "Anthony Ha",
-        "title": "Elizabeth Holmes has a new legal team - TechCrunch",
-        "description": "Elizabeth Holmes\u2019 longtime law firm says it's withdrawing as the Theranos founder\u2019s legal counsel.",
-        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-        "urlToImage": "https://techcrunch.com/wp-content/uploads/2022/11/elizabeth-holmes-sentence-1.jpg?resize=1200,800",
-        "publishedAt": "2026-12-27T20:46:37Z",
-        "content": "Elizabeth Holmes longtime law firm filed paperwork this week to withdraw as the Theranos founders legal counsel.\r\nThe New York Times reports that the filing did not give a reason for the withdrawal, \u2026 [+907 chars]"
+        "author": "Bring Me The News",
+        "title": "Dive bar in southern Minnesota to close as owners assess its future - Bring Me The News",
+        "description": null,
+        "url": "https://bringmethenews.com/minnesota-lifestyle/dive-bar-in-southern-minnesota-to-close-as-owners-assess-its-future",
+        "urlToImage": null,
+        "publishedAt": "2026-12-28T18:00:00Z",
+        "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "New York Post"
+            "name": "Deadline"
         },
-        "author": "Kevin Downs, Jorge Fitz-Gibbon",
-        "title": "Exclusive | Outrageous shoplifter who stole from same NYC Starbucks three straight days strikes again: video - New York Post",
-        "description": "An outrageously brazen shoplifter who ripped off the same Starbucks in Long Island City three straight days last week struck again Sunday \u2014 strolling out with yet another bag of illicit goods.",
-        "url": "https://nypost.com/2026/12/27/us-news/shoplifter-who-stole-from-same-nyc-starbucks-3-straight-days-strikes-again-video/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/comp-KevinCDowns_ShopLifter_410832.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-12-27T19:07:54Z",
-        "content": "An outrageously brazen shoplifter who ripped off the same Starbucks in Long Island City three straight days last week struck again Sunday strolling out with yet another bag of illicit goods without a\u2026 [+1891 chars]"
+        "author": "Anthony D'Alessandro",
+        "title": "Box Office Christmas: AMC Theatres Had 6.2M+ Admissions, Record Revenue - Deadline",
+        "description": "AMC established new all-time domestic and global revenue records on each of Christmas Eve, Christmas Day, and the day after Christmas.",
+        "url": "http://deadline.com/2026/12/box-office-christmas-records-amc-theatres-1237259220/",
+        "urlToImage": "https://deadline.com/wp-content/uploads/2026/12/AMC-Entertainment.jpg?w=1024",
+        "publishedAt": "2026-12-28T17:45:00Z",
+        "content": "After the industry recorded the second-best Christmas Day of $102M, and the second biggest Christmas weekend ever of $275.2M, AMC is reporting new all-time domestic and global revenues for the holida\u2026 [+2427 chars]"
     },
     {
         "source": {
-            "id": "fox-news",
-            "name": "Fox News"
+            "id": "the-hill",
+            "name": "The Hill"
+        },
+        "author": "Max Rego",
+        "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+        "description": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia. \u201cWe should pay the lowest Interest Rates in the World because almost all of these countries that\u2026",
+        "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+        "urlToImage": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26315155021189-e1796739336284.jpg?w=1280",
+        "publishedAt": "2026-12-28T17:42:00Z",
+        "content": "Skip to content\r\nPresident Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U.S. than China or Russia.\r\n\u201cWe should pay the\u2026 [+1740 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Jared Blikre",
+        "title": "Rare earth stocks jump on China's threat of an export ban. History has a 2027 warning. - Yahoo Finance",
+        "description": "Rare earth stocks jumped again on China's threats, but history says those rallies rarely last.",
+        "url": "https://finance.yahoo.com/markets/article/rare-earth-stocks-jump-on-chinas-threat-of-an-export-ban-history-has-a-2027-warning-171144000.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/713eb048fe885c9719f49dbfcd16209866f12485ef9b0bc5fc45a1bb7240faba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F0b59f54a-84c5-447d-956d-2f692ad5e0c2",
+        "publishedAt": "2026-12-28T17:08:11Z",
+        "content": "Your phone, your car, and the Pentagon's fighter jets all run on a handful of obscure rare earth metals most people couldn't name. China controls nearly all of them, so whenever Beijing threatens to \u2026 [+4398 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "KSHB"
+        },
+        "author": "Sean Hirshberg",
+        "title": "FAA investigating close call between private plane and Delta flight in Kansas City airspace - KSHB 41 Kansas City",
+        "description": "The FAA is investigating after a private Cessna descended without clearance and conflicted with a Delta flight over Kansas City airspace.",
+        "url": "https://www.kshb.com/news/local-news/faa-investigating-close-call-between-private-plane-and-delta-flight-in-kansas-city-airspace",
+        "urlToImage": "https://ewscripps.brightspotcdn.com/dims4/default/9703f7b/2147483647/strip/true/crop/1024x538+0+73/resize/1200x630!/quality/90/?url=https%3A%2F%2Fewscripps.brightspotcdn.com%2F68%2F67%2F6a9150e84f96bb3f8095ad18b0e6%2Fap26039051645286.jpg",
+        "publishedAt": "2026-12-28T17:05:40Z",
+        "content": "KANSAS CITY, Mo. The Federal Aviation Administration is investigating a close call between a private plane and a commercial Delta flight over Kansas City airspace.\r\nAccording to the FAA, a private Ce\u2026 [+1376 chars]"
+    },
+    {
+        "source": {
+            "id": "usa-today",
+            "name": "USA Today"
+        },
+        "author": "Betty Lin-Fisher",
+        "title": "Will gas prices rise after US strikes Cuba? What to know - USA Today",
+        "description": "The U.S. attack on Cuba raises questions about gas prices. Here's what drivers should know.",
+        "url": "https://www.usatoday.com/story/money/2026/12/28/us-invasion-cuba-gas-prices/93395499007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/28/USAT/93396745007-gas-prices-cuba.JPG?crop=1919,1081,x0,y179&width=1919&height=1081&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-28T16:51:00Z",
+        "content": "Will a U.S. strike on Cuba send gas prices higher?\r\nNot really.\r\n\"U.S. attacks on Cuba are not likely to have a significant impact on oil and gasoline/diesel prices for now, though it adds low level,\u2026 [+2125 chars]"
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Sophia Mitrokostas",
+        "title": "Chefs share the 6 sandwiches you should always order at a restaurant \u2014 and 5 you can probably skip - Business Insider",
+        "description": "When ordering sandwiches at a restaurant, here are the best ones to pick, like a club, and which you should skip, like fried fish, according to chefs.",
+        "url": "https://www.businessinsider.com/best-sandwiches-to-get-restaurant-which-skip-chefs-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b3290383b3f4da208658a19?width=1200&format=jpeg",
+        "publishedAt": "2026-12-28T16:39:00Z",
+        "content": "Stephen Parker, corporate executive chef at New York's Lot 15, said that his all-time favorite and go-to sandwich order is a club.\u00a0\r\nThis classic sandwich is usually made with sliced chicken, turkey,\u2026 [+366 chars]"
+    },
+    {
+        "source": {
+            "id": "business-insider",
+            "name": "Business Insider"
+        },
+        "author": "Ben Shimkus",
+        "title": "Elon Musk once mocked Chinese EV maker BYD. Its exec has a 3-word response. - Business Insider",
+        "description": "In 2011, Elon Musk laughed when an interviewer asked if he saw BYD as competition. 15 years later, it's the world's EV-sales leader.",
+        "url": "https://www.businessinsider.com/byd-exec-stella-li-responds-elon-musk-comment-electric-vehicles-2026-12#article",
+        "urlToImage": "https://i.insider.com/6b32767e616bd8d572a46711?width=1200&format=jpeg",
+        "publishedAt": "2026-12-28T16:16:00Z",
+        "content": "Stella Li has a three-word response to Elon Musk's once viral jab.\r\n\"I don't care,\" Li, BYD's executive vice president, repeated three times during an interview with \"60 Minutes\" that aired on Sunday\u2026 [+1797 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "OregonLive"
+        },
+        "author": "OregonLive.com",
+        "title": "\u2018So sad it ended this way\u2019: Portland doughnut mainstay abruptly shuts down after 14 years - OregonLive.com",
+        "description": null,
+        "url": "https://www.oregonlive.com/retail/2026/12/so-sad-it-ended-this-way-portland-doughnut-mainstay-abruptly-shuts-down-after-14-years.html",
+        "urlToImage": null,
+        "publishedAt": "2026-12-28T15:42:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Piratewires.com"
         },
         "author": null,
-        "title": "The nation\u2019s debt tab now costs more than defending the country \u2014 and it\u2019s still growing - Fox News",
-        "description": "Washington spent $1.05 trillion on net interest in fiscal 2026, outpacing national defense, as the $40.8 trillion debt reshapes the federal budget.",
-        "url": "https://www.foxnews.com/politics/nations-debt-tab-costs-more-than-defending-country-still-growing",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/11/f-35a-jet.png",
-        "publishedAt": "2026-12-27T18:30:55Z",
-        "content": "Washington is spending more to pay interest on its $40.8 trillion debt than it does on national defense, a sign of how years of borrowing are reshaping the federal budget.\r\nIn fiscal year 2026, the f\u2026 [+2045 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Gizmodo.com"
-        },
-        "author": "Mike Pearl",
-        "title": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger - Gizmodo",
-        "description": "Since June of 2023 at Altman's Napa Valley home, there\u2019s been a declared $14 million in construction on two residences, a utility building, and solar and backup power.",
-        "url": "https://gizmodo.com/sam-altman-further-bolsters-the-doomsday-prepper-part-of-his-personal-brand-2000856810",
-        "urlToImage": "https://gizmodo.com/app/uploads/2026/12/prepper-cans-bunker-1200x675.jpg",
-        "publishedAt": "2026-12-27T18:17:46Z",
-        "content": "A new report from the New York Times finds that OpenAI CEO Sam Altman is adding more probable doomsday prepper stuff to his Napa Valley compound, and that his non-rich neighbors don\u2019t know about it, \u2026 [+4197 chars]"
-    },
-    {
-        "source": {
-            "id": "fox-news",
-            "name": "Fox News"
-        },
-        "author": null,
-        "title": "McDonald's plans to test extended operating hours and a simplified late-night menu in 2027 - Fox News",
-        "description": "McDonald's will test extended late-night hours and a streamlined menu with Big Macs and Chicken McNuggets at select U.S. restaurants starting early 2027.",
-        "url": "https://www.foxnews.com/food-drink/mcdonalds-plans-text-extended-operating-hours-simplified-late-night-menu-2027",
-        "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/mcdonalds-exterior-nighttime.png",
-        "publishedAt": "2026-12-27T18:12:01Z",
-        "content": "McDonalds customers across the U.S. may soon be able to enjoy a Big Mac and Chicken McNuggets well into the night as the fast-food chain plans to test extended operating hours and a streamlined late-\u2026 [+2118 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "John Ballard",
-        "title": "Why Micron Stock Could Soar in 2027 - Yahoo Finance",
-        "description": "Memory could remain in short supply longer than what is priced into the stock.",
-        "url": "https://www.fool.com/investing/2026/12/27/why-micron-stock-could-soar-in-2027/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa9f9845231dafeef4d0a920a4e62bf0d71355585-5932x3789.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-27T18:05:02Z",
-        "content": "Memory could remain in short supply longer than what is priced into the stock.\r\nByJohn BallardDec 27, 2026 at 12:45PM EST\r\nKey Points\r\n<ul><li>Micron fell after Congress passed a bill tightening expo\u2026 [+4215 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Eatingwell.com"
-        },
-        "author": "https://www.facebook.com/EatingWell/",
-        "title": "Never Buy Canned Tomatoes If You See This Ingredient - EatingWell",
-        "description": "Avoid canned tomatoes with calcium chloride for better flavor and texture. Learn why choosing the right canned tomatoes can improve your recipes.",
-        "url": "https://www.eatingwell.com/canned-tomatoes-red-flag-12364495",
-        "urlToImage": "https://www.eatingwell.com/thmb/oNPiK-RXPGzNz1k6OO7fIgFT-cw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Never-Buy-Canned-Tomatoes-If-You-See-This-5c8d506e0a4c475c8cc6c517b49d9059.jpg",
-        "publishedAt": "2026-12-27T18:00:00Z",
-        "content": "Canned tomatoes are a weeknight-dinner heroconvenient, versatile and essential for making everything from quick spaghetti sauces\u00a0to a creamy tomato soup. Youre probably already checking the can for t\u2026 [+6039 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Geoffrey Seiler, The Motley Fool",
-        "title": "Will the Stock Market Crash in 2027? What History Says. - Yahoo Finance",
-        "description": "While some investors are expecting a market crash, I would not bet on it.",
-        "url": "https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/1f3d0c18c87e886b1e9069910f54011f24174824e95fe3896c6f71191b2be36f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotleyfool.com%2Fccbdd05c405731fb48dab7a3e59bea6b.jpg",
-        "publishedAt": "2026-12-27T17:05:01Z",
-        "content": "While it looked touch-and-go there for a while in mid-December, the S&amp;P 500 (SNPINDEX:^GSPC) is once again set to finish with positive gains for the fourth consecutive year and the 16th time in 1\u2026 [+5981 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Patrick Sanders",
-        "title": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now - The Motley Fool",
-        "description": "Three companies that start with the same letter were highly profitable long before generative AI took off.",
-        "url": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F96abdd070e37c1de484f4a343cb08a04dfc608ae-2119x1414.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-27T17:00:03Z",
-        "content": "Three companies that start with the same letter were highly profitable long before generative AI took off. \r\nByPatrick SandersDec 27, 2026 at 12:00PM EST\r\nKey Points\r\n<ul><li>Alphabet says AI usage d\u2026 [+5336 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Financial Times"
-        },
-        "author": null,
-        "title": "AI debt insurance cost surges to record level - Financial Times",
-        "description": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6\\\\u003d1",
-        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2F369fbde0-ea6e-4131-8f8c-479a4f8c865f.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-        "publishedAt": "2026-12-27T17:00:00Z",
-        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "PetaPixel"
-        },
-        "author": "Pesala Bandara",
-        "title": "Photographer Loses Lawsuit Against Amazon Over Sellers Using His Images Without Permission - PetaPixel",
-        "description": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent. The court found that Amazon was not directly responsible for the infringement because photos had been uploaded by independent sel\u2026",
-        "url": "https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/",
-        "urlToImage": "https://petapixel.com/assets/uploads/2026/12/photographer-amazon-lawsuit.jpg",
-        "publishedAt": "2026-12-27T16:47:31Z",
-        "content": "A photographer has lost his copyright lawsuit against Amazon over his images allegedly being used by sellers without his consent.\r\nPhotographer Barry Rosen sued Amazon in 2024, accusing the company o\u2026 [+2803 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "New York Post"
-        },
-        "author": "Andrea Palladino",
-        "title": "Disney pulls the plug on spousal insurance for 200,000 employees - New York Post",
-        "description": "Disney is pulling the plug on some of its health insurance policies.",
-        "url": "https://nypost.com/2026/12/27/lifestyle/disney-cuts-health-insurance-for-working-spouses-of-us-employees/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/newspress-collage-daygdghuh-1798389152713.jpg?quality=75&strip=all&1798371177&w=1200",
-        "publishedAt": "2026-12-27T16:42:00Z",
-        "content": "Disney is pulling the plug on some of its health insurance policies.\r\nMajor health insurance changes are looming for Walt Disney Co. workers as the media giant prepares to overhaul its coverage optio\u2026 [+3306 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "KCRA Sacramento"
-        },
-        "author": "Cecil Hannibal",
-        "title": "Two Northern California Chevys restaurants to permanently close - SFGATE",
-        "description": "A popular Mexican restaurant chain is closing multiple locations across the Sacramento region. Chevys on the River served its last customers on Christmas.",
-        "url": "https://www.kcra.com/article/sacramento-chevys-on-the-river-closes/74795213",
-        "urlToImage": "https://s.hdnux.com/photos/01/70/23/47/31537650/3/rawImage.jpg",
-        "publishedAt": "2026-12-27T15:16:09Z",
-        "content": "A combo plate at the Chevys in Sacramento.\r\nSpanky B. via Yelp/Courtesy\r\nThis story originally appeared on KCRA.\r\nSACRAMENTO, Calif. A popular Mexican restaurant chain is closing multiple locations a\u2026 [+994 chars]"
+        "title": "11 Titans of Industry Share Their 2027 Predictions - Pirate Wires",
+        "description": "joe lonsdale, palmer luckey, trae stephens, and eight other business legends predict the future of tech,",
+        "url": "https://www.piratewires.com/p/2027-predictions-according-to-titans-of-industry",
+        "urlToImage": "https://substack-post-media.s3.amazonaws.com/public/island-site-images/5931581/a4b1c4a4-5a21-4ada-8e85-3716cb4f3488.jpeg",
+        "publishedAt": "2026-12-28T15:38:23Z",
+        "content": "A lot happened this year, to put it mildly.\r\n<ul><li>The companies building AI said it might end humanity.\r\n</li><li>Data centers stirred up a rare degree of unbridled, bipartisan hatred.\r\n</li><li>D\u2026 [+898 chars]"
     },
     {
         "source": {
@@ -187,63 +135,102 @@
             "name": "TheStreet"
         },
         "author": "TheStreet",
-        "title": "A $2,700 engagement ring gap is shaking up the jewelry business - TheStreet",
+        "title": "Elon Musk has a blunt response to troubling new report on Anthropic - TheStreet",
         "description": null,
-        "url": "https://www.thestreet.com/latest-news/a-2700-engagement-ring-gap-is-shaking-up-the-jewelry-business",
+        "url": "https://www.thestreet.com/technology/elon-musk-has-a-blunt-response-to-troubling-new-report-on-anthropic",
         "urlToImage": null,
-        "publishedAt": "2026-12-27T15:07:00Z",
+        "publishedAt": "2026-12-28T15:33:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": "ars-technica",
+            "name": "Ars Technica"
+        },
+        "author": "John Timmer",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident - Ars Technica",
+        "description": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "urlToImage": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg",
+        "publishedAt": "2026-12-28T15:13:05Z",
         "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Seeking Alpha"
+            "name": "New York Post"
         },
-        "author": "Mott Capital Management",
-        "title": "A 2027 Liquidity Storm Could Trigger The First Bear Market Since 2022 - Seeking Alpha",
-        "description": "The bear case for markets: Treasury expects $800 billion in net marketable borrowing in Q1 2027, up from $618 billion in Q4.",
-        "url": "https://seekingalpha.com/article/4980407-a-2027-liquidity-storm-could-trigger-the-first-bear-market-since-2022",
-        "urlToImage": "https://static.seekingalpha.com/cdn/s3/uploads/getty_images/1451451810/image_1451451810.jpg?io=getty-c-og",
-        "publishedAt": "2026-12-27T15:00:00Z",
-        "content": "Analysts Disclosure: I/we have no stock, option or similar derivative position in any of the companies mentioned, and no plans to initiate any such positions within the next 72 hours. I wrote this ar\u2026 [+2865 chars]"
+        "author": "Andrea Palladino",
+        "title": "Popular frozen pizza brand recalls 55,000 pounds of product after customers find pieces of plastic - New York Post",
+        "description": "Check your freezers \u2013 your frozen pizza may come with a deadly risk.",
+        "url": "https://nypost.com/2026/12/28/lifestyle/massive-frozen-pizza-recall-issued-over-contamination-and-health-risk/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153198458.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-12-28T15:02:00Z",
+        "content": "Check your freezers \u2013 your frozen pizza may come with a deadly risk.\r\nHome Run Inn Pizza is recalling 55,103 pounds of a frozen sausage and pepperoni pizza product that is suspected to be contaminate\u2026 [+3102 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Visual Capitalist"
+            "name": "Whec.com"
         },
-        "author": "Dorothy Neufeld",
-        "title": "Ranked: America\u2019s Most Dangerous Cars to Drive - Visual Capitalist",
-        "description": "Three brands account for 60% of the 20 models with America\u2019s highest driver death rates. See how fatality rates vary across popular models.",
-        "url": "https://www.visualcapitalist.com/ranked-the-cars-with-the-highest-driver-death-rates-in-america/",
-        "urlToImage": "https://www.visualcapitalist.com/wp-content/uploads/2026/11/Deadliest-Cars_V1_02-share.webp",
-        "publishedAt": "2026-12-27T14:56:54Z",
-        "content": "Where Are the Worlds Best Restaurants in 2026?\r\nKey Takeaways\r\n<ul><li>The worlds best restaurant in 2026, Asador Etxebarri, is located in a small village in Spains Basque Country.</li><li>Bangkok ha\u2026 [+6375 chars]"
+        "author": "Taylor Liberti",
+        "title": "January in New York: Minimum wage, asthma inhaler and child social media laws change - WHEC.com",
+        "description": "Several changes across New York state are scheduled to take effect Jan. 1, including a minimum wage increase for home care aides and new insurance requirements for some asthma inhalers.",
+        "url": "https://www.whec.com/top-news/january-in-new-york-minimum-wage-asthma-inhaler-and-child-social-media-laws-change/",
+        "urlToImage": "https://www.whec.com/wp-content/uploads/2026/04/Screenshot-2026-04-27-112835.png",
+        "publishedAt": "2026-12-28T14:03:46Z",
+        "content": "NEW YORK STATE Several changes across New York state are scheduled to take effect Jan. 1, including a minimum wage increase for home care aides and new insurance requirements for some asthma inhalers\u2026 [+640 chars]"
     },
     {
         "source": {
-            "id": "axios",
-            "name": "Axios"
+            "id": null,
+            "name": "Viewfromthewing.com"
         },
-        "author": "Ina Fried",
-        "title": "AI is done waiting for your prompts, heralding a new era - Axios",
-        "description": "OpenAI, Google, Microsoft and Meta say they're building agents that know when to stay quiet",
-        "url": "https://www.axios.com/2026/12/27/proactive-ai-agents-prompts",
-        "urlToImage": "https://images.axios.com/3F2sQH3hUBPCcXtzXliJG4vu2Fs=/0x0:1920x1080/1366x768/2026/12/16/1797446033342.jpeg",
-        "publishedAt": "2026-12-27T13:55:38Z",
-        "content": "For the first several years of the generative AI boom, humans have largely been responsible for initiating every interaction. Increasingly, though, AI will be the one starting the conversation.\r\nWhy \u2026 [+4222 chars]"
+        "author": "Gary Leff",
+        "title": "Bilt Is Ending Rent Day Double Points After 4 Years \u2014 January 1 Is Your Last Chance - View from the Wing",
+        "description": "Bilt is ending one of its original Rent Day benefits after more than four years. January 1 is the last opportunity to earn up to 6 points per dollar, and there's a way to get around the usual 1,000 bonus point cap.",
+        "url": "https://viewfromthewing.com/bilt-is-ending-rent-day-double-points-after-4-years-january-1-is-your-last-chance/",
+        "urlToImage": "https://viewfromthewing.com/wp-content/uploads/2026/01/3-bilt-cards-1536x1152.jpg",
+        "publishedAt": "2026-12-28T14:00:36Z",
+        "content": "Bilt buried the news at the very end of their January 1 Rent Day announcement. \u201cLast chance to earn double points with your Bilt Card!\u201d\r\nJanuary\u2019s Rent Day is pretty disappointing. There\u2019s no airline\u2026 [+4151 chars]"
     },
     {
         "source": {
-            "id": "google-news",
-            "name": "Google News"
+            "id": null,
+            "name": "Islands.com"
         },
-        "author": "Marcus on AI | Substack",
-        "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting - Marcus on AI | Substack",
-        "description": null,
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBTTcyeU4wZThvODBBY0FHMGJfblpmRnU1Z3NNeDhxekxxSVRrV3U4Z1JjQkhQVDVnd0Q5X2V6blRlNDY0LWZGejJWZUxhbGtnZTc0eS1FSGtHZFlBOEJ3ZFl6SzdHa0hJLXlEM3hOUzEtMld0NEcwSzhDOA?oc=5",
-        "urlToImage": null,
-        "publishedAt": "2026-12-27T13:40:20Z",
-        "content": null
+        "author": "Kirtana Menon",
+        "title": "Gen Xers Are Leaving Denver And Moving To 'America's Mountain City' With Lake Access Over 8 Hours Away - https://www.islands.com/",
+        "description": "Both mountain towns, Salt Lake City is an appealing alternative to the Mile-High City, with better access to ski resorts, lake fun, and a lower cost of living.",
+        "url": "https://www.islands.com/2353945/salt-lake-city-gen-xers-leaving-denver-moving-americas-mountain-city-over-8-hours-away/",
+        "urlToImage": "https://www.islands.com/img/gallery/gen-xers-are-leaving-denver-and-moving-to-americas-mountain-city-with-lake-access-over-8-hours-away/l-intro-1797950635.jpg",
+        "publishedAt": "2026-12-28T14:00:00Z",
+        "content": "While boomers are usually the generation associated with retirement lifestyles, the next generation is also preparing for some major life changes. Older Gen Xers born between 1965 and 1980 are rapidl\u2026 [+1642 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Allrecipes.com"
+        },
+        "author": "https://www.facebook.com/allrecipes",
+        "title": "Jersey Mike\u2019s Is Releasing a Brand-New Sub\u2014and We Tried It Early - Allrecipes",
+        "description": "Jersey Mike\u2019s new Grilled Turkey Bacon Ranch sub pairs grilled turkey, bacon, ranch, lettuce, and tomato for a limited time nationwide.",
+        "url": "https://www.allrecipes.com/new-jersey-mikes-grilled-turkey-bacon-ranch-12378107",
+        "urlToImage": "https://www.allrecipes.com/thmb/yeOSoRALz9_RoR_0JTFYJClCsR4=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/ar-jersey-mikes-batch-3-ar-adobe-2x1-d8dbeee7173b4046a48f2d71075f0177.jpg",
+        "publishedAt": "2026-12-28T13:30:00Z",
+        "content": "No matter the time of year or day of the week, its practically impossible to pass up a sub sandwich. Whether its a pool day sub, a picnic sandwich, a tailgating snack, or simply a weekday lunch, subs\u2026 [+2699 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "CNBC"
+        },
+        "author": "Deena Zaidi",
+        "title": "From AI bets to oil shocks: turbulent 2026 in six charts - CNBC",
+        "description": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
+        "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/107173133-1672756548639-gettyimages-1245889002-AFP_336B2XQ.jpeg?v=1701362786&w=1920&h=1080",
+        "publishedAt": "2026-12-28T13:26:30Z",
+        "content": "A trader reacts on the floor of the New York Stock Exchange at the closing bell on December 30, 2022 in New York.\r\nWall Street spent much of 2026 testing the limits of its conviction in artificial in\u2026 [+3455 chars]"
     }
 ]
