@@ -1,29 +1,120 @@
 [
     {
         "source": {
-            "id": "the-washington-post",
-            "name": "The Washington Post"
+            "id": "nbc-news",
+            "name": "NBC News"
         },
-        "author": "Ethan Beck",
-        "title": "Harry Potter series breaks viewership records for HBO - The Washington Post",
-        "description": "\u201cPhilosopher\u2019s Stone\u201d beat out \u201cHouse of the Dragon.\u201d",
-        "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/29/harry-potter-series-breaks-viewership-records-hbo/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://cloudfront-us-east-1.images.arcpublishing.com/wapo/SGTUS7TMU5Z7LYW7P4TWX6LGYQ.jpg&w=1440",
-        "publishedAt": "2026-12-29T21:20:57Z",
-        "content": "Harry Potter and the Philosophers Stone notched 46.8 million viewers in the shows first three days available, marking the biggest series premiere ever for HBO and HBO Max. It surpassed the Game of Th\u2026 [+34 chars]"
+        "author": "David K. Li, Lindsay Good",
+        "title": "Accident-prone California roller coaster shuttered and slated for demolition - NBC News",
+        "description": "Six Flags Magic Mountain will demolish a notorious roller coaster just outside of Los Angeles, months after it was shut down in the wake of escalating safety concerns, county building records showed.",
+        "url": "https://www.nbcnews.com/news/us-news/accident-prone-california-roller-coaster-shuttered-slated-demolition-rcna617056",
+        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-09/260923-six-flags-magic-mountain-x2-roller-coaster-vl-344p-c2a819.jpg",
+        "publishedAt": "2026-12-30T19:29:34Z",
+        "content": "Six Flags Magic Mountain will demolish a notorious roller coaster just outside of Los Angeles, months after it was shut down in the wake of escalating safety concerns, county building records showed.\u2026 [+1550 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Airlive.net"
+            "name": "New York Post"
         },
-        "author": "AIRLIVE contibutors",
-        "title": "Frontier pilots just received message about '5 or 6 bombs on board' while airborne en route to LaGuardia - airlive",
-        "description": "The crew of a Frontier Airlines flight to New York LaGuardia were told by air traffic control that five or six bombs were reported to be on board their aircraft, a threat the airline\u2019s operations centre assessed as not credible as the flight continued to its \u2026",
-        "url": "https://airlive.net/incident/2026/12/29/frontier-pilots-just-received-message-about-5-or-6-bombs-on-board-while-airborne-en-route-to-laguardia/",
-        "urlToImage": "https://airlive.net/wp-content/uploads/2026/12/n360fr.webp",
-        "publishedAt": "2026-12-29T21:07:13Z",
-        "content": "NEW YORK Frontier Airlines flight F92652 from Detroit (DTW) was about half an hour from landing at New York LaGuardia Airport (LGA) on Tuesday 29 December 2026 when its crew contacted the airline\u2019s d\u2026 [+2237 chars]"
+        "author": "Ariel Zilber",
+        "title": "A-Rod's ex-financial adviser killed herself after turning down tens of millions from JPMorgan in poaching dispute: report - New York Post",
+        "description": "Gwen Campbell, a single mother of two who managed $1.1 billion for celebrity clients, died by suicide at her San Francisco home in 2025. She was 56.",
+        "url": "https://nypost.com/2026/12/30/business/a-rods-ex-financial-adviser-killed-herself-after-turning-down-tens-of-millions-from-jpmorgan-in-poaching-dispute-report/",
+        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/153321727.jpg?quality=75&strip=all&w=1200",
+        "publishedAt": "2026-12-30T19:02:00Z",
+        "content": "Alex Rodriguezs former financial adviser killed herself four years after she rejected a settlement offer worth tens of millions of dollars from JPMorgan over allegations that the Wall Street giant tr\u2026 [+7935 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Rani Molla",
+        "title": "Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok - Yahoo Finance",
+        "description": "SpaceX and Tesla engineers were told last month they could no longer use Anthropic's AI after the Claude maker discovered that SpaceX employees had been secr...",
+        "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/da8088cc09a9ae30c1774537c6491de2c7d62cb7d85b4d2b711272a6e75528c8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F925f61b7-8833-4e23-a959-b42abce1947e",
+        "publishedAt": "2026-12-30T18:50:59Z",
+        "content": "Elon Musk said Wednesday that Tesla (TSLA) signed a long-term deal last week to use Anthropic's (ANT) AI following what he described as a data ownership dispute that prompted him to \"briefly\" cut off\u2026 [+3161 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Fox Business"
+        },
+        "author": "Eric Revell",
+        "title": "Millions of Americans to get a pay bump in days \u2014 states with minimum wage increases for 2027 - Fox Business",
+        "description": "An Economic Policy Institute analysis finds 16 states raising minimum wages Jan. 1, 2027, boosting pay for 6.6 million workers by an average $645 a year.",
+        "url": "https://www.foxbusiness.com/economy/millions-americans-get-pay-bump-days-states-minimum-wage-increases-2027",
+        "urlToImage": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2021/12/0/0/State-Minimum-Wage-Tips.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-30T17:24:00Z",
+        "content": "More than a dozen states are set to raise their minimum wages starting in the new year, giving a pay boost to millions of American workers, a new analysis finds.\r\nA report by the Economic Policy Inst\u2026 [+2493 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "NPR"
+        },
+        "author": "Luke Garrett",
+        "title": "Hacker steals Google's powerful AI code, feds search for attacker - NPR",
+        "description": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
+        "urlToImage": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7593x4271+0+395/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F0d%2F26%2F8b36db0b4d6cb005c48292ceb165%2Fap26343571520430.jpg",
+        "publishedAt": "2026-12-30T17:16:54Z",
+        "content": "Google one of the top AI companies in the world was attacked by a hacker who stole secret artificial intelligence(AI) code. The company said the attacker took software that helps power Google's top-t\u2026 [+1934 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Forbes"
+        },
+        "author": "Forbes",
+        "title": "Meta AI Chief Alexandr Wang Reportedly Called Humans \u2018Retards\u2019\u2014Said AI Will Replace Us - Forbes",
+        "description": null,
+        "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/billionaire-meta-ai-chief-apologizes-for-calling-humans-retards-at-private-retreat/",
+        "urlToImage": null,
+        "publishedAt": "2026-12-30T16:04:00Z",
+        "content": null
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Yahoo Entertainment"
+        },
+        "author": "Brian Sozzi",
+        "title": "Rubrik CEO warns companies could perish as AI cyberattacks trigger a 2027 reckoning - Yahoo Finance",
+        "description": "A top warning from a major player in the cybersecurity industry.",
+        "url": "https://finance.yahoo.com/markets/article/rubrik-ceo-warns-companies-could-perish-as-ai-cyberattacks-trigger-a-2027-reckoning-160326588.html",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/116a603f0b5d04d5819c6f5f885d4b8ed9740aa6538a2f29ceb0535ee7f33101/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fd63ec70b-34a2-4fc3-82aa-edf20d8de8da",
+        "publishedAt": "2026-12-30T16:03:26Z",
+        "content": "Some companies may not survive the next cyberattack.\r\nThat is the blunt warning from Rubrik (RBRK) CEO Bipul Sinha, who believes 2027 will bring a cybersecurity reckoning as AI enables hackers to mov\u2026 [+2450 chars]"
+    },
+    {
+        "source": {
+            "id": "associated-press",
+            "name": "Associated Press"
+        },
+        "author": "Colleen Barry",
+        "title": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019 - AP News",
+        "description": "Kering CEO Luca de Meo has apologized for comments made to Gucci employees, describing luxury consumers as being \u201cmilked like cows.\u201d The remarks made earlier this month sparked backlash after being leaked. De Meo acknowledged taking loyal customers for grante\u2026",
+        "url": "https://apnews.com/article/gucci-fashion-backlash-kering-2b8f056d8d72305d4ad6ffeb197b8954",
+        "urlToImage": "https://dims.apnews.com/dims4/default/5cfc6be/2147483647/strip/true/crop/4977x3318+0+0/resize/1200x800!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F8d%2Fe5%2F209dada739087ad8fc4539888606%2Fc95f3eb98b5e42fdb669b483fc2111f5",
+        "publishedAt": "2026-12-30T16:01:00Z",
+        "content": "MILAN (AP) Kering CEO Luca de Meo apologized Wednesday for telling Gucci employees that big-spending luxury consumers were milked like cows, acknowledging that the company had taken its most loyal cu\u2026 [+3430 chars]"
+    },
+    {
+        "source": {
+            "id": null,
+            "name": "Electrek"
+        },
+        "author": "Fred Lambert",
+        "title": "China revives EV subsidies of nearly $2,000 and cuts off gas cars - Electrek",
+        "description": "China EV subsidies are back for 2027: buyers get 6% off, up to 13,000 yuan, with no old car to trade in. Gas cars lose their support.",
+        "url": "http://electrek.co/2026/12/30/china-ev-subsidies-2027-gas-cars-cut-off/",
+        "urlToImage": "https://electrek.co/wp-content/uploads/sites/3/2025/05/BYD-sales-EV-Shanghai.jpg?quality=82&strip=all&resize=1200,628",
+        "publishedAt": "2026-12-30T15:50:00Z",
+        "content": "A BYD BEV on display at the Shanghai Auto Show / Credit: Scooter Doll \r\nChina will pay people to buy an electric car again in 2027, even if they don\u2019t have an old one to trade in. The subsidy covers \u2026 [+3983 chars]"
     },
     {
         "source": {
@@ -31,193 +122,115 @@
             "name": "Motley Fool"
         },
         "author": "Daniel Sparks",
-        "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock. - The Motley Fool",
-        "description": "The timing of the Chinese memory chip company's expansion could prove particularly challenging for its U.S. rival.",
-        "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9f7af6d820205f23287901b0bca2a0eee7e79fed-2000x1200.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-29T20:43:01Z",
-        "content": "The timing of the Chinese memory chip company's expansion could prove particularly challenging for its U.S. rival.\r\nByDaniel SparksDec 29, 2026 at 3:43PM EST\r\nKey Points\r\n<ul><li>The Pentagon's desig\u2026 [+5842 chars]"
+        "title": "Prediction: Here's Where Nvidia Stock Will Be at the End of 2028 If Its Best AI Chips Stay Off-Limits to China - The Motley Fool",
+        "description": "The chipmaker's pricing power could have a much bigger impact on the stock than the new export restrictions.",
+        "url": "https://www.fool.com/investing/2026/12/30/prediction-here-s-where-nvidia-stock-will-be-at-the-end-of-2028-if-its-best-ai-chips-stay-off-limits-to-china/",
+        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F74372854f62bf251461904d7211cf8a30d4d81e8-1280x720.png&w=1200&op=resize",
+        "publishedAt": "2026-12-30T15:43:02Z",
+        "content": "The chipmaker's pricing power could have a much bigger impact on the stock than the new export restrictions.\r\nByDaniel SparksDec 30, 2026 at 10:43AM EST\r\nKey Points\r\n<ul><li>Nvidia's last four quarte\u2026 [+6061 chars]"
+    },
+    {
+        "source": {
+            "id": "the-wall-street-journal",
+            "name": "The Wall Street Journal"
+        },
+        "author": "WSJ",
+        "title": "Stock Market Today: Nasdaq Edges Up Ahead of Fed Minutes - WSJ",
+        "description": null,
+        "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-30-2026",
+        "urlToImage": null,
+        "publishedAt": "2026-12-30T15:41:00Z",
+        "content": null
     },
     {
         "source": {
             "id": null,
-            "name": "Yahoo Entertainment"
+            "name": "The-independent.com"
         },
-        "author": "Paige Oamek",
-        "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped - Yahoo Finance",
-        "description": "Judge halts CFTC approval of single-stock perpetuals at Coinbase, Kalshi, and Bitnomial.",
-        "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html",
-        "urlToImage": "https://s.yimg.com/lo/mysterio/api/15cd79a25ca63b9013b775975fbb3eb65fe092a7a9bcd45e2beb1e8f0f36f5d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fea026e04-d81c-4581-bbee-c2c19742c4fc",
-        "publishedAt": "2026-12-29T20:13:01Z",
-        "content": "A New York federal judge on Tuesday put on hold regulatory approvals for single-stock perpetuals at Coinbase (COIN), Kalshi, and Kraken-owned Bitnomial. (Disclosure: Yahoo Finance has a partnership w\u2026 [+2884 chars]"
+        "author": "Iain Withers",
+        "title": "Banks reinstate manual checks and tighten cyber defences after wave of attacks - The Independent",
+        "description": "Customers have been warned of potential disruptions as banks patch defences",
+        "url": "https://www.the-independent.com/tech/banks-cyberattacks-hackers-defences-manual-checks-b3110221.html",
+        "urlToImage": "https://static.the-independent.com/2026/12/30/15/06/iStock-1415838837.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+        "publishedAt": "2026-12-30T15:31:00Z",
+        "content": "Banks across the globe are scrambling to shore up their cyber defenses after an unprecedented wave of cyberattacks disrupted financial services over the year-end holidays.\r\nThe measures, taken across\u2026 [+3240 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "New York Post"
+            "name": "CNBC"
         },
-        "author": "Katherine Donlevy",
-        "title": "Here\u2019s when \u2018worst ever\u2019 NYC\u2019s Rockefeller Center pedestrian chaos will end - New York Post",
-        "description": "The tourist hub has been constantly jam-packed with tourists this past week who are being forced to squeeze through gun-scanning gates in an unmoving mass that has backed all the way up onto Sixth \u2026",
-        "url": "https://nypost.com/2026/12/29/us-news/heres-when-worst-ever-nycs-rockefeller-center-pedestrian-chaos-will-end/",
-        "urlToImage": "https://nypost.com/wp-content/uploads/sites/2/2026/12/rockafeller-madness-comp.jpg?quality=75&strip=all&w=1200",
-        "publishedAt": "2026-12-29T19:37:56Z",
-        "content": "The Midtown Madness created by millions of tree-gawking tourists cramming into Rockefeller Center could last at least another week.\r\nThe NYPD will keep strict safety protocols, including bag checks a\u2026 [+2881 chars]"
+        "author": "Amelia Lucas",
+        "title": "Restaurant bankruptcies hit record high in 2026 - CNBC",
+        "description": "Restaurant bankruptcies hit a high in 2026, with at least 790 filings, according to BankruptcyData.",
+        "url": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108579193-1798646794990-108579193-1798646599748-gettyimages-1401412908-285561final.jpeg?v=1798646814&w=1920&h=1080",
+        "publishedAt": "2026-12-30T14:42:56Z",
+        "content": "Closed sign at Great Falls, Cascade County, Montana.\r\nRestaurant bankruptcies hit a record high in 2026, as consumers dine out less frequently and borrowing costs rise.\r\nAt least 790 restaurants file\u2026 [+6091 chars]"
     },
     {
         "source": {
-            "id": null,
-            "name": "Financial Times"
+            "id": "usa-today",
+            "name": "USA Today"
         },
-        "author": null,
-        "title": "Top luxury customers \u2018must have some kind of illness,\u2019 Kering chief says at Gucci event - Financial Times",
-        "description": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
-        "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6\\\\u003d1",
-        "urlToImage": "https://images.ft.com/v3/image/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Feaf5516f-c6a6-4727-b7e1-b9ec1e4b1b49.jpg?source=next-barrier-page&fit=scale-down&quality=highest&width=700&dpr=1",
-        "publishedAt": "2026-12-29T19:28:17Z",
-        "content": "Then $75 per month. Complete digital access to quality FT journalism on any device. Cancel anytime during your trial."
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "The Points Guy"
-        },
-        "author": "Sean Cudahy",
-        "title": "TSA eases 2 PreCheck snafus, expands Touchless ID to more airlines - The Points Guy",
-        "description": "The TSA is bringing TSA PreCheck Touchless ID to more airlines, while easing two of the biggest headaches faced by PreCheck members.",
-        "url": "https://thepointsguy.com/news/tsa-precheck-changes-digital-id-touchless-lanes",
-        "urlToImage": "https://media.thepointsguy.com/images/msjy4xtu/production/c27c9416431176a49705a46e7b7a7cf2edf223a5-1600x1067.jpg?w=2048&fm=webp&q=75&fit=max",
-        "publishedAt": "2026-12-29T19:20:50Z",
-        "content": "Big changes are coming to TSA PreCheck.\r\nThe Transportation Security Administration just announced a handful of updates that will affect millions of travelers who use the expedited security lanes at \u2026 [+4561 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Danny Vena, CPA",
-        "title": "SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027 - The Motley Fool",
-        "description": "The chipmaker has fallen on hard times, but things might be looking up.",
-        "url": "https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5d25ae3ceb7a8df3e0b6d2b9551943871e9fe702-1806x1208.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-29T18:36:51Z",
-        "content": "The chipmaker has fallen on hard times, but things might be looking up.\r\nByDanny Vena, CPADec 29, 2026 at 1:36PM EST\r\nKey Points\r\n<ul><li>Recent news reports suggested that Nvidia was offering discou\u2026 [+4734 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Barron's"
-        },
-        "author": "Callum Keown",
-        "title": "IonQ Delivers a Big Moment for Quantum Stocks - Barron's",
-        "description": "IonQ stock rises following news it will be joining the S&P MidCap 400 Index in January.",
-        "url": "https://www.barrons.com/articles/ionq-stock-quantum-computing-0751b74a",
-        "urlToImage": "https://images.barrons.com/im-86695570/social",
-        "publishedAt": "2026-12-29T18:28:00Z",
-        "content": "Quantum computers may be years, or even decades away, but there are gains to be made in the here and now for the stocks.\r\nCopyright \u00a92026Dow Jones &amp; Company, Inc. All Rights Reserved. 87990cbe856\u2026 [+20 chars]"
-    },
-    {
-        "source": {
-            "id": "nbc-news",
-            "name": "NBC News"
-        },
-        "author": "Kyle Krikorian",
-        "title": "Starbucks planning new food items in a bid to boost afternoon sales - NBC News",
-        "description": "Starbucks said Tuesday it will soon be testing a new array of food items, including pizza-inspired bites and revamped sandwiches, in an effort to boost its afternoon sales.",
-        "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
-        "urlToImage": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261229-starbucks-Egg-Bites-ew-1255p-96c927.jpg",
-        "publishedAt": "2026-12-29T18:17:21Z",
-        "content": "Starbucks said Tuesday it will soon be testing a new array of food items, including pizza-inspired bites and revamped sandwiches, in an effort to boost its afternoon sales.\r\nSome of the new items cou\u2026 [+1925 chars]"
+        "author": "Owen Carry",
+        "title": "I got AI slop for Christmas. Apparently, I'm not the only one - USA Today",
+        "description": "Many young people got AI-generated Christmas gifts, and they took to social media to showcase their gifts \u2212 along with some negative reviews.",
+        "url": "https://www.usatoday.com/story/life/culture/2026/12/30/ai-slop-christmas-gifts-viral-spark-conversation/93409422007/",
+        "urlToImage": "https://www.usatoday.com/gcdn/authoring/authoring-images/2026/12/29/USAT/93413689007-1000004846.jpeg?crop=816,459,x6,y571&width=816&height=459&format=pjpg&auto=webp",
+        "publishedAt": "2026-12-30T14:34:00Z",
+        "content": "Christmas was slop-py this year.\r\nAcross the country, some present-openers found AI-generated gifts under their trees, and many of them took to social media to showcase their gifts along with some ne\u2026 [+3953 chars]"
     },
     {
         "source": {
             "id": "the-washington-post",
             "name": "The Washington Post"
         },
-        "author": "Todd C. Frankel",
-        "title": "In a first, top Asian automakers set to outsell Detroit\u2019s Big Three in U.S. - The Washington Post",
-        "description": "Toyota, Honda and Hyundai combined are projected to have narrowly beat out GM, Ford and Stellantis this year.",
-        "url": "https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/",
-        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/XTCSD62R37ULE4NNEYBDIX422U_size-normalized.jpg&w=1440",
-        "publishedAt": "2026-12-29T18:00:00Z",
-        "content": "The traditional Detroit Big Three automakers General Motors, Ford and Stellantis are set to quietly lose their decades-long position atop the U.S. auto market.\r\nWhile the Detroit Big Three long ago l\u2026 [+262 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Loren Grush",
-        "title": "SpaceX Asks to Launch Satellite Network for Moon Communications - Bloomberg.com",
-        "description": "SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services for operations happening on and near the lunar surface.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i4sOlAwc6YB0/v0/1200x800.jpg",
-        "publishedAt": "2026-12-29T16:51:30Z",
-        "content": "SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services for operations happening on and near the lunar surface.\r\nThe\u2026 [+264 chars]"
-    },
-    {
-        "source": {
-            "id": "bloomberg",
-            "name": "Bloomberg"
-        },
-        "author": "Jeff Stone, Julia Love",
-        "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com",
-        "description": "Alphabet Inc.\u2019s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successful cyberattacks of its kind on a major AI developer.",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code",
-        "urlToImage": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ia7ROp18cZxA/v0/1200x800.jpg",
-        "publishedAt": "2026-12-29T16:31:22Z",
-        "content": "Alphabet Inc.s Google said a hacker breached a cloud-testing environment that hosted its Gemini artificial intelligence models and stole copies of their code, marking one of the first known successfu\u2026 [+450 chars]"
+        "author": "Elazar Sontag",
+        "title": "3 of the worst restaurant trends of 2026 - The Washington Post",
+        "description": "These were the least appetizing parts of dining out that our food critic endured this year.",
+        "url": "https://www.washingtonpost.com/food/2026/12/30/3-worst-restaurant-trends-2026/",
+        "urlToImage": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https%3A%2F%2Fcloudfront-us-east-1.images.arcpublishing.com%2Fwapo%2FXQQ5AAKFK5F2ZMVQXZ7KK7552M.jpg&w=1200",
+        "publishedAt": "2026-12-30T14:26:15Z",
+        "content": "The House Ways and Means Committee urged the federal government on Tuesday to close the organization that coordinates organ donations in New Jersey, after investigating allegations that the group ski\u2026 [+2890 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Internet"
+            "name": "CNBC"
         },
-        "author": "The Hacker News",
-        "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code - The Hacker News",
-        "description": "Anthropic removes a Claude Desktop device fingerprinting module after disclosure and disables similar data collection on iOS and Android.",
-        "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-        "urlToImage": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9nyTdbG-fq6iN5KJYG5VZmL4FCPyFjr8IciYaIbJXtyMvm75GKZdDnmhAh7hpwJCGgQye9VvOEPAQIQniiY8ITckTKISSJrhALWcckerUxpDhWfmYGTCc0PcDA5mWI5yJ9BMSnu3dQH2hM6k61Q02YPti5cJ7j7BCfSFJGWspFBKkDETuPxgUDB2FMBoS/s1600/claude-ai.jpg",
-        "publishedAt": "2026-12-29T16:11:00Z",
-        "content": null
+        "author": "Oliver Renick",
+        "title": "Bombshell court ruling takes down one of crypto\u2019s hottest trades - CNBC",
+        "description": "A New York federal judge stayed approvals for single-stock perpetual futures at Kalshi, Coinbase Derivatives and Bitnomial while a legal challenge proceeds.",
+        "url": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+        "urlToImage": "https://image.cnbcfm.com/api/v1/image/108579095-1798636289263-gettyimages-2293925202-TSCHNEIDER_72430_Hyperliquid_P8900885.jpeg?v=1798636332&w=1920&h=1080",
+        "publishedAt": "2026-12-30T13:15:01Z",
+        "content": "The biggest market-structure story in the derivatives world got a big year-end jolt Tuesday, when a Federal judge ordered a halt to single-stock perpetuals trading on Kalshi, Coinbase and Kraken-back\u2026 [+2203 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Futurism"
+            "name": "24/7 Wall St."
         },
-        "author": "Joe Wilkins",
-        "title": "It Turns Out That in the Real World, People Are Getting Staggeringly Bad AI Health Advice for a Reason So Stupid That It Will Cause You Pain - Futurism",
-        "description": "Researchers found the medical advice given by agreeable AI chatbots becomes dangerous with very little pushback.",
-        "url": "https://futurism.com/artificial-intelligence/bad-ai-health-advice-chatbot-engagement",
-        "urlToImage": "https://futurism.com/wp-content/uploads/2026/12/bad-ai-health-advice-chatbot-engagement.jpg?quality=85&w=1200",
-        "publishedAt": "2026-12-29T15:31:00Z",
-        "content": "Sign up to see the future, today\r\nCan\u2019t-miss innovations from the bleeding edge of science and tech\r\nWhile millions of people have turned to AI for medical advice in the absence of affordable healthc\u2026 [+2531 chars]"
+        "author": "Omor Ibne Ehsan",
+        "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined - Yahoo Finance",
+        "description": "SpaceX's biggest revenue engine now runs on two customers who can walk away on 90 days' notice, while a quieter business still earns the profits. Which one i...",
+        "url": "https://247wallst.com/investing/2026/12/30/spacex-now-makes-more-from-ai-than-from-rockets-and-starlink-combined/",
+        "urlToImage": "https://s.yimg.com/lo/mysterio/api/be27ddcaaef5505669b3073d907a6757dfb0624e2cbd9ef5bde723539d48e8e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2F24_7_wall_st__718%2Fcef4aee9f299454724ab832cfda02652.jpg",
+        "publishedAt": "2026-12-30T13:07:57Z",
+        "content": "Quick Read\r\n<ul><li>SPCX's AI segment generated $7.6 billion, 52% of revenue, but Starlink still earned over five times the AI segment's operating income.\r\n</li><li>Anthropic supplied 34.5% of revenu\u2026 [+4903 chars]"
     },
     {
         "source": {
             "id": null,
-            "name": "Hollywood Reporter"
+            "name": "Newsnationnow.com"
         },
-        "author": "Alex Weprin",
-        "title": "Six Flags Magic Mountain to Demolish X2 Coaster After Brain Injury Claims Forced Its Closure - The Hollywood Reporter",
-        "description": "The theme park giant said that it would \"permanently retire\" X2 in September.",
-        "url": "http://www.hollywoodreporter.com/business/business-news/six-flags-magic-mountain-demolish-x2-coaster-brain-injury-1236786670/",
-        "urlToImage": "https://www.hollywoodreporter.com/wp-content/uploads/2026/08/GettyImages-81804814-H-2026.jpg?w=1296&h=730&crop=1",
-        "publishedAt": "2026-12-29T15:10:03Z",
-        "content": "Six Flags Magic Mountain will demolish the X2 roller coaster that was at the center of a firestorm earlier this year after multiple brain injury claims were made by riders of the attraction. \r\nThe th\u2026 [+1005 chars]"
-    },
-    {
-        "source": {
-            "id": null,
-            "name": "Motley Fool"
-        },
-        "author": "Bram Berkowitz",
-        "title": "Prediction: This Will Be the Best-Performing \"Magnificent Seven\" Stock in 2027 - The Motley Fool",
-        "description": "The artificial intelligence-driven \"Magnificent Seven\" struggled in the final few months of 2026.",
-        "url": "https://www.fool.com/investing/2026/12/29/prediction-this-will-be-the-best-performing-magnificent-seven-stock-in-2027/",
-        "urlToImage": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd1e8618524b3f1567fa2dd32c582870af90ce060-6240x4160.jpg&w=1200&op=resize",
-        "publishedAt": "2026-12-29T15:05:32Z",
-        "content": "The artificial intelligence-driven \"Magnificent Seven\" struggled in the final few months of 2026.\r\nByBram BerkowitzDec 29, 2026 at 10:05AM EST\r\nKey Points\r\n<ul><li>Investors have grown skeptical of t\u2026 [+5837 chars]"
+        "author": "Alaina Papazian",
+        "title": "Rideshare driver charged Florida senior $26K for ride home: Police - NewsNation",
+        "description": "What should have been a $17.97 Uber ride home ended up costing her $26,522.50.",
+        "url": "https://www.newsnationnow.com/crime/rideshare-driver-charged-florida-senior-26k-for-ride-home-police/",
+        "urlToImage": "https://www.newsnationnow.com/wp-content/uploads/sites/108/2026/12/Cantu-FEATURE.jpg?w=1280",
+        "publishedAt": "2026-12-30T11:48:37Z",
+        "content": "BRADENTON, Fla. (WFLA) An Uber driver was arrested after police said he targeted a 90-year-old Bradenton woman to steal thousands of dollars from her by overcharging her for a ride home from the hair\u2026 [+1719 chars]"
     }
 ]
